@@ -441,7 +441,7 @@ function siteSheet(code) {
 /* ---------- lease renewal and rent payments ---------- */
 function leaseAdd(code) {
   const a = LA[code]; if (!a) return '';
-  const RS = {renewed:['Renewed','تم التجديد','ok'], in_progress:['Renewal in progress','التجديد جارٍ','info'], exit_planned:['Exit planned','إخلاء مخطط','warn'], expired:['Expired, not renewed','منتهي بدون تجديد','bad'], unknown:['Renewal not confirmed','التجديد غير مؤكد','']};
+  const RS = {renewed:['Renewed','تم التجديد','ok'], in_progress:['Renewal in progress','التجديد جارٍ','info'], exit_planned:['Exit planned','إخلاء مخطط','warn'], expired:['Expired, not renewed','منتهي بدون تجديد','bad'], unknown:['Renewal not confirmed','التجديد غير مؤكد',''], not_due:['In force, no renewal due yet','ساري ولم يحن التجديد','ok'], no_lease:['Inside the client site, no lease','داخل موقع العميل بدون عقد','']};
   const PS = {paid:['Paid','مدفوع','ok'], approved_not_paid:['Approved, not paid','معتمد ولم يُدفع','warn'], pending_approval:['Pending approval','بانتظار الاعتماد','warn'], not_invoiced:['Not invoiced','لم تصدر فاتورة',''], unknown:['Not confirmed','غير مؤكد','']};
   const r = a.renewal || {}, rs = RS[r.state] || RS.unknown;
   const inst = (a.instalments || []).map(x => { const p = PS[x.status] || PS.unknown; return `<tr><td style="white-space:nowrap">${dt(x.due)}</td><td class="num">${money(x.amount_sar)}</td><td>${bdg(L(p[0], p[1]), p[2])}${has(x.days_late) && x.days_late > 0 ? ' ' + bdg(nf(x.days_late) + L(' days late',' يوم تأخير'), 'bad') : ''}</td><td style="white-space:nowrap">${has(x.paid_on) ? dt(x.paid_on) : ''}</td></tr>`; }).join('');
