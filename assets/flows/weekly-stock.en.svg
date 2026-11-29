@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1205 606" width="1205" height="606">
+  <title id="title">Weekly stock and free stock report</title>
+  <desc id="description">Storekeepers send weekly movement balances, and supervision follows up on missing sites and queries negative quantities. The weekly package should show receipts, issues, returns and cancelled purchases. The SLA also calls for a free-stock list and deliveries from that stock by project. The records establish individual surplus lists. Network-wide weekly circulation of a separate list remains unverified.</desc>
+  <rect width="1205" height="606" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Weekly stock and free stock report</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Show what moved, what can be reused and which sites have reported.</tspan>
+  </text>
+  <rect x="1046.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="1062.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1062.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="1076.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="158" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+  </text>
+  <rect x="20" y="219" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="282" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Warehouse</tspan>
+  </text>
+  <text x="34" y="298" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">supervisor</tspan>
+  </text>
+  <rect x="20" y="351" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="422" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Logistics Manager</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M349 148 L389 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L389 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M757 280 L797 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M757 280 L797 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="5">
+      <title>3 → 5</title>
+    </path>
+    <path d="M553 148 L581 148 L581 280 L593 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 148 L581 148 L581 280 L593 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M757 280 L769 280 L769 148 L797 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M757 280 L769 280 L769 148 L797 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="4">
+      <title>3 → 4</title>
+    </path>
+    <path d="M797 148 L785 148 L785 221 L675 221 L675 230" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M797 148 L785 148 L785 221 L675 221 L675 230" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="3">
+      <title>4 → 3</title>
+    </path>
+    <path d="M961 280 L989 280 L989 412 L1001 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M961 280 L989 280 L989 412 L1001 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <rect x="763.33" y="283" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="777" y="296.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Yes</tspan>
+    </text>
+    <rect x="737.79" y="182.56" width="26.21" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="750.89" y="195.96" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">No</tspan>
+    </text>
+    <rect x="790" y="187.91" width="54.46" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="817.23" y="201.31" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Recheck</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="storekeeper">
+    <title>1. Enter receipts, issues and returns</title>
+    <rect x="185" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="202" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="202" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="267" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Enter receipts, issues</tspan>
+    </text>
+    <text x="267" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and returns</tspan>
+    </text>
+    <rect x="210.61" y="181" width="112.79" height="19" rx="7" fill="#E3F2F8" />
+    <text x="267" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Movement sheet</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. Send site balance and supporting records</title>
+    <rect x="389" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="406" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <circle cx="538" cy="119" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="538" y="123.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="471" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Send site balance and</tspan>
+    </text>
+    <text x="471" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">supporting records</tspan>
+    </text>
+    <rect x="411.78" y="181" width="118.44" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Weekly inventory</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="supervisor">
+    <title>3. Complete and balanced?</title>
+    <path d="M593 280 L675 240 L757 280 L675 320 Z" stroke="#C8102E" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="675" cy="240" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="675" y="244.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <circle cx="730.76" cy="248.8" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="730.76" y="253.1" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="675" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Complete and</tspan>
+    </text>
+    <text x="675" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">balanced?</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="storekeeper">
+    <title>4. Correct entries or supply missing sheet</title>
+    <rect x="797" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="814" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="814" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <text x="879" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Correct entries or</tspan>
+    </text>
+    <text x="879" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">supply missing sheet</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="supervisor">
+    <title>5. Compile free stock and project reuse</title>
+    <rect x="797" y="251" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="814" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="814" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <circle cx="946" cy="251" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="946" y="255.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="879" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Compile free stock and</tspan>
+    </text>
+    <text x="879" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">project reuse</tspan>
+    </text>
+    <rect x="831.08" y="313" width="95.84" height="19" rx="7" fill="#E3F2F8" />
+    <text x="879" y="327" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Free stock list</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="logistics">
+    <title>6. Review movements, returns and avoided purchases</title>
+    <rect x="1001" y="377" width="164" height="70" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1018" cy="377" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1018" y="381.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="1083" y="400.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Review movements,</tspan>
+    </text>
+    <text x="1083" y="416.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">returns and avoided</tspan>
+    </text>
+    <text x="1083" y="432.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">purchases</tspan>
+    </text>
+    <rect x="1032.82" y="451" width="100.36" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1083" y="465" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Weekly report</tspan>
+    </text>
+  </g>
+  <text x="20" y="508" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="524" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="31" y="534" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 2  ·  13 Nov 2025</tspan>
+  </text>
+  <text x="31" y="556" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Asfan was omitted when the site laptop failed.</tspan>
+  </text>
+  <rect x="412.33" y="524" width="3" height="56" rx="1.5" fill="#C8102E" />
+  <text x="423.33" y="534" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 3  ·  3 May 2026</tspan>
+  </text>
+  <text x="423.33" y="556" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Returned items had been entered again as issues at Asir</tspan>
+  </text>
+  <text x="423.33" y="572" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Modon-2.</tspan>
+  </text>
+  <rect x="804.67" y="524" width="3" height="56" rx="1.5" fill="#C8102E" />
+  <text x="815.67" y="534" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 5  ·  7 Apr 2026</tspan>
+  </text>
+  <text x="815.67" y="556" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Individual surplus lists were found. Weekly coverage across</tspan>
+  </text>
+  <text x="815.67" y="572" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">all warehouses remains unverified.</tspan>
+  </text>
+</svg>

@@ -1,0 +1,330 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1472 892" width="1472" height="892">
+  <title id="title">Facility safety and security checks</title>
+  <desc id="description">The signed warehouse procedure assigns monthly extinguisher and tank checks to the storekeeper and requires round-the-clock CCTV with at least 60 days of recordings. The August instruction adds a daily feed check, a maintenance calendar and licence-renewal reporting. EHS reported quarterly tours at four locations, while the Dammam correspondence shows why a finding can stay open after the storekeeper replies. A specialist repair needs a result that the inspection team can verify.</desc>
+  <rect width="1472" height="892" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Facility safety and security checks</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Keep fire protection, surveillance and operating licences ready for use.</tspan>
+  </text>
+  <rect x="1313.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="1329.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1329.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="1343.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="150" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Warehouse</tspan>
+  </text>
+  <text x="34" y="166" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">supervisor</tspan>
+  </text>
+  <rect x="20" y="219" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="290" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+  </text>
+  <rect x="20" y="351" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="422" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Security / QEHS</tspan>
+  </text>
+  <rect x="20" y="483" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="483" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="546" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Site / Project</tspan>
+  </text>
+  <text x="34" y="562" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">team</tspan>
+  </text>
+  <rect x="20" y="615" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="615" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="678" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Specialist</tspan>
+  </text>
+  <text x="34" y="694" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">maintenance</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M512.29 412 L553.14 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M512.29 412 L553.14 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="5">
+      <title>3 → 5</title>
+    </path>
+    <path d="M1247.71 412 L1288.57 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1247.71 412 L1288.57 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="8" data-target="9">
+      <title>8 → 9</title>
+    </path>
+    <path d="M328.43 148 L357.29 148 L357.29 280 L369.29 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M328.43 148 L357.29 148 L357.29 280 L369.29 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M512.29 280 L541.14 280 L541.14 412 L553.14 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M512.29 280 L541.14 280 L541.14 412 L553.14 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="5">
+      <title>2 → 5</title>
+    </path>
+    <path d="M512.29 544 L541.14 544 L541.14 412 L553.14 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M512.29 544 L541.14 544 L541.14 412 L553.14 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="5">
+      <title>4 → 5</title>
+    </path>
+    <path d="M328.43 148 L340.43 148 L340.43 412 L369.29 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M328.43 148 L340.43 148 L340.43 412 L369.29 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="3">
+      <title>1 → 3</title>
+    </path>
+    <path d="M696.14 412 L725 412 L725 148 L737 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M696.14 412 L725 412 L725 148 L737 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <path d="M1063.86 676 L1092.71 676 L1092.71 412 L1104.71 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1063.86 676 L1092.71 676 L1092.71 412 L1104.71 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="7" data-target="8">
+      <title>7 → 8</title>
+    </path>
+    <path d="M256.93 188 L256.93 544 L369.29 544" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M256.93 188 L256.93 544 L369.29 544" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="4">
+      <title>1 → 4</title>
+    </path>
+    <path d="M880 148 L1092.71 148 L1092.71 412 L1104.71 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M880 148 L1092.71 148 L1092.71 412 L1104.71 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="8">
+      <title>6 → 8</title>
+    </path>
+    <path d="M880 148 L892 148 L892 676 L920.86 676" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M880 148 L892 148 L892 676 L920.86 676" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="7">
+      <title>6 → 7</title>
+    </path>
+    <path d="M696.14 412 L708.14 412 L708.14 364 L1276.57 364 L1276.57 412 L1288.57 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M696.14 412 L708.14 412 L708.14 364 L1276.57 364 L1276.57 412 L1288.57 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="9">
+      <title>5 → 9</title>
+    </path>
+    <rect x="362.29" y="205" width="54.46" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="389.52" y="218.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Monthly</tspan>
+    </text>
+    <rect x="297.92" y="271" width="37.51" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="316.67" y="284.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Daily</tspan>
+    </text>
+    <rect x="730" y="271" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="743.67" y="284.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Yes</tspan>
+    </text>
+    <rect x="261.93" y="357" width="56.72" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="290.29" y="370.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Renewal</tspan>
+    </text>
+    <rect x="952.35" y="127" width="68.02" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="986.36" y="140.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Site action</tspan>
+    </text>
+    <rect x="897" y="403" width="75.93" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="934.97" y="416.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Fire systems</tspan>
+    </text>
+    <rect x="973.04" y="343" width="38.64" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="992.36" y="356.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Clear</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="supervisor">
+    <title>1. Which check is due?</title>
+    <path d="M185.43 148 L256.93 108 L328.43 148 L256.93 188 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="256.93" cy="108" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="256.93" y="112.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="256.93" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Which</tspan>
+    </text>
+    <text x="256.93" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">check</tspan>
+    </text>
+    <text x="256.93" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">is due?</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. Check extinguishers and tank levels · Monthly</title>
+    <rect x="369.29" y="251" width="143" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="386.29" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="386.29" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <text x="440.79" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Check extinguishers</tspan>
+    </text>
+    <text x="440.79" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and tank levels</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="security">
+    <title>3. Check CCTV feed and recording coverage · Daily feed check in August instruction</title>
+    <rect x="369.29" y="377" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="386.29" cy="377" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="386.29" y="381.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <text x="440.79" y="400.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Check CCTV feed</tspan>
+    </text>
+    <text x="440.79" y="416.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and recording</tspan>
+    </text>
+    <text x="440.79" y="432.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">coverage</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="site">
+    <title>4. Review licences and renewal dates</title>
+    <rect x="369.29" y="515" width="143" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="386.29" cy="515" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="386.29" y="519.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <text x="440.79" y="540.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Review licences and</tspan>
+    </text>
+    <text x="440.79" y="556.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">renewal dates</tspan>
+    </text>
+    <rect x="390.61" y="577" width="100.36" height="19" rx="7" fill="#E3F2F8" />
+    <text x="440.79" y="591" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Permit register</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="security">
+    <title>5. Any overdue check or defect?</title>
+    <path d="M553.14 412 L624.64 369 L696.14 412 L624.64 455 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="624.64" cy="369" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="624.64" y="373.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <text x="624.64" y="400.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Any</tspan>
+    </text>
+    <text x="624.64" y="416.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">overdue check or</tspan>
+    </text>
+    <text x="624.64" y="432.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">defect?</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="supervisor">
+    <title>6. Assign site or specialist corrective work</title>
+    <rect x="737" y="113" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="754" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="754" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="808.5" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Assign site or</tspan>
+    </text>
+    <text x="808.5" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">specialist corrective</tspan>
+    </text>
+    <text x="808.5" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">work</tspan>
+    </text>
+    <rect x="769.06" y="187" width="78.89" height="19" rx="7" fill="#E3F2F8" />
+    <text x="808.5" y="201" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Action log</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="maintenance">
+    <title>7. Service the fire system and report the result</title>
+    <rect x="920.86" y="641" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="937.86" cy="641" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="937.86" y="645.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <circle cx="1048.86" cy="641" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="1048.86" y="645.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="992.36" y="664.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Service the fire</tspan>
+    </text>
+    <text x="992.36" y="680.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">system and report</tspan>
+    </text>
+    <text x="992.36" y="696.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">the result</tspan>
+    </text>
+    <rect x="942.18" y="715" width="100.36" height="19" rx="7" fill="#E3F2F8" />
+    <text x="992.36" y="729" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Service report</tspan>
+    </text>
+  </g>
+  <g id="step-8" data-lane="security">
+    <title>8. Verify repair and record closure</title>
+    <rect x="1104.71" y="383" width="143" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="1121.71" cy="383" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1121.71" y="387.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">8</tspan>
+    </text>
+    <circle cx="1232.71" cy="383" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="1232.71" y="387.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="1176.21" y="408.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Verify repair and</tspan>
+    </text>
+    <text x="1176.21" y="424.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">record closure</tspan>
+    </text>
+    <rect x="1136.77" y="445" width="78.89" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1176.21" y="459" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Action log</tspan>
+    </text>
+  </g>
+  <g id="step-9" data-lane="security">
+    <title>9. File inspection outcome</title>
+    <rect x="1288.57" y="383" width="143" height="58" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1305.57" cy="383" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1305.57" y="387.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">9</tspan>
+    </text>
+    <text x="1360.07" y="408.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">File inspection</tspan>
+    </text>
+    <text x="1360.07" y="424.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">outcome</tspan>
+    </text>
+    <rect x="1309.89" y="445" width="100.36" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1360.07" y="459" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Inspection log</tspan>
+    </text>
+  </g>
+  <text x="20" y="772" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="788" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="31" y="798" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 7  ·  16 Jul 2026</tspan>
+  </text>
+  <text x="31" y="820" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Contractor fire-system visits and maintenance were reported incomplete.</tspan>
+  </text>
+  <rect x="742" y="788" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="753" y="798" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 8  ·  21 Jul 2026</tspan>
+  </text>
+  <text x="753" y="820" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">A Dammam alarm finding still required the firefighting maintenance team.</tspan>
+  </text>
+  <text x="20" y="854" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 2  ·  Monthly</tspan>
+  </text>
+  <text x="20" y="873" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 3  ·  Daily feed check in August instruction</tspan>
+  </text>
+</svg>

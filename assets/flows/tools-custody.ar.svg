@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar" viewBox="0 0 1205 722" width="1205" height="722">
+  <title id="title">صرف الأدوات ونقل العهدة</title>
+  <desc id="description">يسمّي نموذج صرف الأدوات صاحب العهدة ويوثّق الكمية وتوقيع الاستلام وتاريخ الإرجاع. يوقّع الأمين على الاسترجاع ويطابق الأدوات المفتوحة. عند تغيير الأمين يطلب P-002 جرد المستودع المعني بضوابط الجرد السنوي ثم تسليم العهدة للأمين المستلم. في مارس وثّق فريق حفر الباطن استلام المواد والأدوات بعد الفحص.</desc>
+  <rect width="1205" height="722" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="1180" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="1168" y="36" direction="ltr" text-anchor="end" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫صرف الأدوات ونقل العهدة‬</tspan>
+  </text>
+  <text x="1168" y="58" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫تحديد من يحمل عهدة الأداة حتى إرجاعها أو نقلها بتوقيع.‬</tspan>
+  </text>
+  <rect x="20" y="18" width="112" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="116" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="116" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="102" y="37" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫تعطّل موثّق‬</tspan>
+  </text>
+  <rect x="20" y="87" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="158" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫أمين المستودع‬</tspan>
+  </text>
+  <rect x="20" y="219" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="282" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫الموقع / فريق‬</tspan>
+  </text>
+  <text x="1171" y="298" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫المشروع‬</tspan>
+  </text>
+  <rect x="20" y="351" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="422" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫فريق الجرد‬</tspan>
+  </text>
+  <rect x="20" y="483" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="483" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="554" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫مشرف المستودعات‬</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M856 148 L816 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M856 148 L816 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M652 148 L624 148 L624 280 L612 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M652 148 L624 148 L624 280 L612 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M448 280 L420 280 L420 148 L408 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M448 280 L420 280 L420 148 L408 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="4">
+      <title>3 → 4</title>
+    </path>
+    <path d="M652 412 L624 412 L624 544 L612 544" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M652 412 L624 412 L624 544 L612 544" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <path d="M856 148 L844 148 L844 412 L816 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M856 148 L844 148 L844 412 L816 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="5">
+      <title>1 → 5</title>
+    </path>
+    <path d="M448 544 L216 544 L216 148 L204 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M448 544 L216 544 L216 148 L204 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="7">
+      <title>6 → 7</title>
+    </path>
+    <rect x="824.5" y="127" width="23" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="836" y="140.4" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫لا‬</tspan>
+    </text>
+    <rect x="811.66" y="271" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="825.33" y="284.4" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫نعم‬</tspan>
+    </text>
+    <rect x="306.46" y="523" width="51.07" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="332" y="536.4" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫تسليم‬</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="storekeeper">
+    <title>1. تغيّر أمين العهدة؟</title>
+    <path d="M1020 148 L938 108 L856 148 L938 188 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="938" cy="108" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="938" y="112.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="938" y="152.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫تغيّر أمين العهدة؟‬</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. سجّل اسم المستلم والأداة والكمية والتاريخ</title>
+    <rect x="652" y="113" width="164" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="799" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="799" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <text x="734" y="136.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫سجّل اسم المستلم‬</tspan>
+    </text>
+    <text x="734" y="152.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫والأداة والكمية‬</tspan>
+    </text>
+    <text x="734" y="168.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫والتاريخ‬</tspan>
+    </text>
+    <rect x="696.82" y="187" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="734" y="201" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="site">
+    <title>3. وقّع على العهدة وأعد الأداة للمستودع</title>
+    <rect x="448" y="251" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="595" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="595" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <text x="530" y="276.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫وقّع على العهدة وأعد‬</tspan>
+    </text>
+    <text x="530" y="292.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫الأداة للمستودع‬</tspan>
+    </text>
+    <rect x="492.81" y="313" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="530" y="327" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="storekeeper">
+    <title>4. وقّع الاسترجاع وطابق العهد المفتوحة</title>
+    <rect x="244" y="119" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="391" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="391" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <circle cx="259" cy="119" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="259" y="123.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="326" y="144.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫وقّع الاسترجاع وطابق‬</tspan>
+    </text>
+    <text x="326" y="160.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫العهد المفتوحة‬</tspan>
+    </text>
+    <rect x="288.81" y="181" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="326" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="committee">
+    <title>5. اجرد المستودع المعني ووقّع الكشوف</title>
+    <rect x="652" y="383" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="799" cy="383" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="799" y="387.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <text x="734" y="408.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫اجرد المستودع المعني‬</tspan>
+    </text>
+    <text x="734" y="424.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫ووقّع الكشوف‬</tspan>
+    </text>
+    <rect x="687.21" y="445" width="93.58" height="19" rx="7" fill="#E3F2F8" />
+    <text x="734" y="459" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫كشوف الجرد‬</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="supervisor">
+    <title>6. تحقق من تأهيل الأمين المستلم</title>
+    <rect x="448" y="515" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="595" cy="515" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="595" y="519.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <circle cx="463" cy="515" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="463" y="519.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="530" y="540.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫تحقق من تأهيل الأمين‬</tspan>
+    </text>
+    <text x="530" y="556.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫المستلم‬</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="storekeeper">
+    <title>7. يوقّع الأمينان على نقل العهدة</title>
+    <rect x="40" y="119" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="187" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="187" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <text x="122" y="144.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫يوقّع الأمينان على‬</tspan>
+    </text>
+    <text x="122" y="160.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫نقل العهدة‬</tspan>
+    </text>
+    <rect x="84.82" y="181" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="122" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-303</tspan>
+    </text>
+  </g>
+  <text x="1185" y="640" direction="ltr" text-anchor="end" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫مواضع التعطّل في التطبيق‬</tspan>
+  </text>
+  <rect x="1182" y="656" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="1174" y="666" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫الخطوة 4  ·  2 نوفمبر 2025‬</tspan>
+  </text>
+  <text x="1174" y="688" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫وصل طلب إخلاء طرف وعهدة الأدوات لا تزال مسجلة على الموظف.‬</tspan>
+  </text>
+  <rect x="593.5" y="656" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="585.5" y="666" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫الخطوة 6  ·  3 مايو 2026‬</tspan>
+  </text>
+  <text x="585.5" y="688" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫البديل المقترح في ينبع لم يكن أمين مستودع مؤهلًا.‬</tspan>
+  </text>
+</svg>

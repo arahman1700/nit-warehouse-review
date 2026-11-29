@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="ar" xml:lang="ar" viewBox="0 0 1205 606" width="1205" height="606">
+  <title id="title">التقرير الأسبوعي للمخزون والمواد المتاحة</title>
+  <desc id="description">يرفع الأمناء أرصدة الحركة أسبوعيًا، ويتابع المشرف المواقع المتأخرة ويستفسر عن الأرصدة السالبة. يشمل التقرير الوارد والمنصرف والمرتجع وطلبات الشراء الملغاة. وتطلب SLA بيان المواد المتاحة وما صُرف منها لكل مشروع. توجد كشوف فائض فعلية، ويبقى انتظام إرسال كشف مستقل أسبوعيًا لكل المواقع بحاجة إلى إثبات.</desc>
+  <rect width="1205" height="606" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="1180" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="1168" y="36" direction="ltr" text-anchor="end" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫التقرير الأسبوعي للمخزون والمواد المتاحة‬</tspan>
+  </text>
+  <text x="1168" y="58" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫معرفة حركة المواد والمتاح لإعادة الاستخدام والمواقع التي رفعت بياناتها.‬</tspan>
+  </text>
+  <rect x="20" y="18" width="112" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="116" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="116" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="102" y="37" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫تعطّل موثّق‬</tspan>
+  </text>
+  <rect x="20" y="87" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="158" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫أمين المستودع‬</tspan>
+  </text>
+  <rect x="20" y="219" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="290" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫مشرف المستودعات‬</tspan>
+  </text>
+  <rect x="20" y="351" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="1040" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="1171" y="422" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫مدير اللوجستيات‬</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M856 148 L816 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M856 148 L816 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M448 280 L408 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M448 280 L408 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="5">
+      <title>3 → 5</title>
+    </path>
+    <path d="M652 148 L624 148 L624 280 L612 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M652 148 L624 148 L624 280 L612 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M448 280 L436 280 L436 148 L408 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M448 280 L436 280 L436 148 L408 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="4">
+      <title>3 → 4</title>
+    </path>
+    <path d="M408 148 L420 148 L420 219 L530 219 L530 228" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M408 148 L420 148 L420 219 L530 219 L530 228" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="3">
+      <title>4 → 3</title>
+    </path>
+    <path d="M244 280 L216 280 L216 412 L204 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M244 280 L216 280 L216 412 L204 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <rect x="414.33" y="283" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="428" y="296.4" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫نعم‬</tspan>
+    </text>
+    <rect x="441" y="182.56" width="23" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="452.5" y="195.96" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫لا‬</tspan>
+    </text>
+    <rect x="472.69" y="198" width="42.03" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="493.7" y="211.4" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫مراجعة‬</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="storekeeper">
+    <title>1. سجّل الوارد والمنصرف والمرتجع</title>
+    <rect x="856" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1003" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1003" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="938" y="144.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫سجّل الوارد والمنصرف‬</tspan>
+    </text>
+    <text x="938" y="160.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫والمرتجع‬</tspan>
+    </text>
+    <rect x="890.08" y="181" width="95.84" height="19" rx="7" fill="#E3F2F8" />
+    <text x="938" y="195" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫كشف الحركة‬</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. ارفع رصيد الموقع ومستندات الحركة</title>
+    <rect x="652" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="799" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="799" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <circle cx="667" cy="119" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="667" y="123.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="734" y="144.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫ارفع رصيد الموقع‬</tspan>
+    </text>
+    <text x="734" y="160.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫ومستندات الحركة‬</tspan>
+    </text>
+    <rect x="676.48" y="181" width="115.05" height="19" rx="7" fill="#E3F2F8" />
+    <text x="734" y="195" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫الجرد الأسبوعي‬</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="supervisor">
+    <title>3. الكشوف مكتملة ومتوازنة؟</title>
+    <path d="M612 280 L530 238 L448 280 L530 322 Z" stroke="#C8102E" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="530" cy="238" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="530" y="242.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <circle cx="474.24" cy="247.24" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="474.24" y="251.54" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="530" y="268.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫الكشوف‬</tspan>
+    </text>
+    <text x="530" y="284.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫مكتملة‬</tspan>
+    </text>
+    <text x="530" y="300.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫ومتوازنة؟‬</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="storekeeper">
+    <title>4. صحّح القيود أو أرسل الكشف الناقص</title>
+    <rect x="244" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="391" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="391" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <text x="326" y="144.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫صحّح القيود أو أرسل‬</tspan>
+    </text>
+    <text x="326" y="160.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫الكشف الناقص‬</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="supervisor">
+    <title>5. جمّع المواد المتاحة وما استفاد منه كل مشروع</title>
+    <rect x="244" y="251" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="391" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="391" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <circle cx="259" cy="251" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="259" y="255.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="326" y="276.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫جمّع المواد المتاحة وما‬</tspan>
+    </text>
+    <text x="326" y="292.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫استفاد منه كل مشروع‬</tspan>
+    </text>
+    <rect x="259.44" y="313" width="133.13" height="19" rx="7" fill="#E3F2F8" />
+    <text x="326" y="327" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫كشف المواد المتاحة‬</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="logistics">
+    <title>6. راجع الحركة والمرتجعات والمشتريات المتجنبة</title>
+    <rect x="40" y="377" width="164" height="70" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="187" cy="377" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="187" y="381.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="122" y="400.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫راجع الحركة‬</tspan>
+    </text>
+    <text x="122" y="416.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫والمرتجعات‬</tspan>
+    </text>
+    <text x="122" y="432.5" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫والمشتريات المتجنبة‬</tspan>
+    </text>
+    <rect x="53.18" y="451" width="137.65" height="19" rx="7" fill="#E3F2F8" />
+    <text x="122" y="465" direction="rtl" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="rtl" unicode-bidi="embed">‫التقرير الأسبوعي‬</tspan>
+    </text>
+  </g>
+  <text x="1185" y="508" direction="ltr" text-anchor="end" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫مواضع التعطّل في التطبيق‬</tspan>
+  </text>
+  <rect x="1182" y="524" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="1174" y="534" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫الخطوة 2  ·  13 نوفمبر 2025‬</tspan>
+  </text>
+  <text x="1174" y="556" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫غاب مستودع عسفان عن التقرير بعد تعطل جهاز الموقع.‬</tspan>
+  </text>
+  <rect x="789.67" y="524" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="781.67" y="534" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫الخطوة 3  ·  3 مايو 2026‬</tspan>
+  </text>
+  <text x="781.67" y="556" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫سُجّلت مواد مرتجعة كصرف مرة أخرى في مدن عسير 2.‬</tspan>
+  </text>
+  <rect x="397.33" y="524" width="3" height="56" rx="1.5" fill="#C8102E" />
+  <text x="389.33" y="534" direction="ltr" text-anchor="end" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="rtl" unicode-bidi="embed">‫الخطوة 5  ·  7 أبريل 2026‬</tspan>
+  </text>
+  <text x="389.33" y="556" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫وُجدت كشوف فائض لمواقع محددة، وبقيت التغطية‬</tspan>
+  </text>
+  <text x="389.33" y="572" direction="ltr" text-anchor="end" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="rtl" unicode-bidi="embed">‫الأسبوعية لجميع المستودعات دون إثبات.‬</tspan>
+  </text>
+</svg>

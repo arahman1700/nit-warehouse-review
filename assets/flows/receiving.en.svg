@@ -1,0 +1,287 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1472 731" width="1472" height="731">
+  <title id="title">Receiving and inspection</title>
+  <desc id="description">The storekeeper checks the shipment and posts initial receipt. Quality inspects and tags the goods before final acceptance. Damage during unloading stops the work, and a quantity mismatch requires an NCR signed by the delivering party, while QC records damage or shortage on the OSD. After QC acceptance, the storekeeper signs the delivery note and the supervisor files it with the RFIM and MRRV. Three initial receipts needed quantity checks in November 2025.</desc>
+  <rect width="1472" height="731" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Receiving and inspection</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Keep uninspected or damaged goods out of usable stock.</tspan>
+  </text>
+  <rect x="1313.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="1329.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1329.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="1343.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="158" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+  </text>
+  <rect x="20" y="219" width="1432" height="141" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="141" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="294.5" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Quality inspection</tspan>
+  </text>
+  <rect x="20" y="360" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="360" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="423" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Warehouse</tspan>
+  </text>
+  <text x="34" y="439" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">supervisor</tspan>
+  </text>
+  <rect x="20" y="492" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="492" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="563" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Procurement</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M328.43 148 L369.29 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M328.43 148 L369.29 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M512.29 148 L553.14 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M512.29 148 L553.14 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M696.14 148 L725 148 L725 284.5 L737 284.5" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M696.14 148 L725 148 L725 284.5 L737 284.5" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="4">
+      <title>3 → 4</title>
+    </path>
+    <path d="M880 284.5 L908.86 284.5 L908.86 148 L920.86 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M880 284.5 L908.86 284.5 L908.86 148 L920.86 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="5">
+      <title>4 → 5</title>
+    </path>
+    <path d="M1063.86 148 L1092.71 148 L1092.71 421 L1104.71 421" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1063.86 148 L1092.71 148 L1092.71 421 L1104.71 421" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <path d="M880 284.5 L892 284.5 L892 210 L1084.71 210 L1084.71 148 L1104.71 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M880 284.5 L892 284.5 L892 210 L1084.71 210 L1084.71 148 L1104.71 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="7">
+      <title>4 → 7</title>
+    </path>
+    <path d="M1247.71 148 L1276.57 148 L1276.57 553 L1288.57 553" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1247.71 148 L1276.57 148 L1276.57 553 L1288.57 553" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="7" data-target="8">
+      <title>7 → 8</title>
+    </path>
+    <path d="M512.29 148 L524.29 148 L524.29 100 L1092.71 100 L1092.71 148 L1104.71 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M512.29 148 L524.29 148 L524.29 100 L1092.71 100 L1092.71 148 L1104.71 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="7">
+      <title>2 → 7</title>
+    </path>
+    <rect x="519.04" y="151" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="532.71" y="164.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Yes</tspan>
+    </text>
+    <rect x="913.86" y="230.45" width="47.68" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="937.7" y="243.85" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Accept</tspan>
+    </text>
+    <rect x="967.34" y="213" width="42.03" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="988.36" y="226.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Reject</tspan>
+    </text>
+    <rect x="1281.57" y="341.5" width="43.16" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="1303.15" y="354.9" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Notify</tspan>
+    </text>
+    <rect x="795.39" y="103" width="26.21" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="808.5" y="116.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">No</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="storekeeper">
+    <title>1. Check PO, delivery note, quantity and condition</title>
+    <rect x="185.43" y="113" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="202.43" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="202.43" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <circle cx="313.43" cy="113" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="313.43" y="117.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="256.93" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Check PO, delivery</tspan>
+    </text>
+    <text x="256.93" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">note, quantity and</tspan>
+    </text>
+    <text x="256.93" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">condition</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. Delivery matches?</title>
+    <path d="M369.29 148 L440.79 108 L512.29 148 L440.79 188 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="440.79" cy="108" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="440.79" y="112.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <text x="440.79" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Delivery</tspan>
+    </text>
+    <text x="440.79" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">matches?</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="storekeeper">
+    <title>3. Post initial receipt and hold for QC</title>
+    <rect x="553.14" y="119" width="143" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="570.14" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="570.14" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <circle cx="681.14" cy="119" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="681.14" y="123.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="624.64" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Post initial receipt</tspan>
+    </text>
+    <text x="624.64" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and hold for QC</tspan>
+    </text>
+    <rect x="603.64" y="181" width="42" height="19" rx="7" fill="#E3F2F8" />
+    <text x="624.64" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">DN</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="security">
+    <title>4. QC accepts in Oracle?</title>
+    <path d="M737 284.5 L808.5 244.5 L880 284.5 L808.5 324.5 Z" stroke="#C8102E" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="808.5" cy="244.5" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="808.5" y="248.9" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <circle cx="857.12" cy="253.3" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="857.12" y="257.6" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="808.5" y="281" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">QC accepts</tspan>
+    </text>
+    <text x="808.5" y="297" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">in Oracle?</tspan>
+    </text>
+    <rect x="748.15" y="328.5" width="120.7" height="19" rx="7" fill="#E3F2F8" />
+    <text x="808.5" y="342.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">RFIM / FRM-207</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="storekeeper">
+    <title>5. Post final receipt and sign the delivery note</title>
+    <rect x="920.86" y="113" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="937.86" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="937.86" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <text x="992.36" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Post final receipt</tspan>
+    </text>
+    <text x="992.36" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and sign the delivery</tspan>
+    </text>
+    <text x="992.36" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">note</tspan>
+    </text>
+    <rect x="971.36" y="187" width="42" height="19" rx="7" fill="#E3F2F8" />
+    <text x="992.36" y="201" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">DN</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="supervisor">
+    <title>6. File MRRV with signed note and QC report</title>
+    <rect x="1104.71" y="386" width="143" height="70" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1121.71" cy="386" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1121.71" y="390.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="1176.21" y="409.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">File MRRV with</tspan>
+    </text>
+    <text x="1176.21" y="425.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">signed note and QC</tspan>
+    </text>
+    <text x="1176.21" y="441.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">report</tspan>
+    </text>
+    <rect x="1148.63" y="460" width="55.16" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1176.21" y="474" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">MRRV</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="storekeeper">
+    <title>7. Hold goods and record NCR with QC’s OSD</title>
+    <rect x="1104.71" y="113" width="143" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1121.71" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1121.71" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <text x="1176.21" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Hold goods and</tspan>
+    </text>
+    <text x="1176.21" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">record NCR with</tspan>
+    </text>
+    <text x="1176.21" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">QC’s OSD</tspan>
+    </text>
+    <rect x="1130.55" y="187" width="91.32" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1176.21" y="201" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">OSD / NCR</tspan>
+    </text>
+  </g>
+  <g id="step-8" data-lane="procurement">
+    <title>8. Seek supplier corrective action</title>
+    <rect x="1288.57" y="524" width="143" height="58" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1305.57" cy="524" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1305.57" y="528.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">8</tspan>
+    </text>
+    <text x="1360.07" y="549.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Seek supplier</tspan>
+    </text>
+    <text x="1360.07" y="565.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">corrective action</tspan>
+    </text>
+    <rect x="1318.37" y="586" width="83.41" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1360.07" y="600" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">NCR / DN</tspan>
+    </text>
+  </g>
+  <text x="20" y="649" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="665" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="31" y="675" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 1  ·  28 Sep 2025</tspan>
+  </text>
+  <text x="31" y="697" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Logistics could not see the PO while approval was pending.</tspan>
+  </text>
+  <rect x="501.33" y="665" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="512.33" y="675" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 3  ·  1 Nov 2025</tspan>
+  </text>
+  <text x="512.33" y="697" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Three initial receipts had quantity mismatches.</tspan>
+  </text>
+  <rect x="982.67" y="665" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="993.67" y="675" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 4  ·  5 Oct 2026</tspan>
+  </text>
+  <text x="993.67" y="697" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">The manager confirmed only initial receipt and item coding in Oracle.</tspan>
+  </text>
+</svg>

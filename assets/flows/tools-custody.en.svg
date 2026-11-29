@@ -1,0 +1,233 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1205 722" width="1205" height="722">
+  <title id="title">Tool issue and custody</title>
+  <desc id="description">The tools-issued form names the holder and records quantity, receipt signature and return date. The storekeeper signs the return and clears outstanding tools. When the storekeeper changes, P-002 requires a count of that store under the annual-count rules, followed by a handover to the incoming custodian. The Hafar Al Batin team documented an inspected handover in March.</desc>
+  <rect width="1205" height="722" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Tool issue and custody</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Identify the holder of each tool until return or transfer of signed custody.</tspan>
+  </text>
+  <rect x="1046.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="1062.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1062.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="1076.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="158" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+  </text>
+  <rect x="20" y="219" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="282" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Site / Project</tspan>
+  </text>
+  <text x="34" y="298" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">team</tspan>
+  </text>
+  <rect x="20" y="351" width="1165" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="422" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Count team</tspan>
+  </text>
+  <rect x="20" y="483" width="1165" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="483" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="546" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Warehouse</tspan>
+  </text>
+  <text x="34" y="562" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">supervisor</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M349 148 L389 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L389 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M553 148 L581 148 L581 280 L593 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 148 L581 148 L581 280 L593 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M757 280 L785 280 L785 148 L797 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M757 280 L785 280 L785 148 L797 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="4">
+      <title>3 → 4</title>
+    </path>
+    <path d="M553 412 L581 412 L581 544 L593 544" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 412 L581 412 L581 544 L593 544" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <path d="M349 148 L361 148 L361 412 L389 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L361 148 L361 412 L389 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="5">
+      <title>1 → 5</title>
+    </path>
+    <path d="M757 544 L989 544 L989 148 L1001 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M757 544 L989 544 L989 148 L1001 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="7">
+      <title>6 → 7</title>
+    </path>
+    <rect x="355.89" y="127" width="26.21" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="369" y="140.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">No</tspan>
+    </text>
+    <rect x="366" y="271" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="379.67" y="284.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Yes</tspan>
+    </text>
+    <rect x="840.12" y="523" width="65.76" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="873" y="536.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Handover</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="storekeeper">
+    <title>1. Storekeeper changing?</title>
+    <path d="M185 148 L267 108 L349 148 L267 188 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="267" cy="108" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="267" y="112.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="267" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+    </text>
+    <text x="267" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">changing?</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="storekeeper">
+    <title>2. Enter holder, tool, quantity and date</title>
+    <rect x="389" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="406" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <text x="471" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Enter holder, tool,</tspan>
+    </text>
+    <text x="471" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">quantity and date</tspan>
+    </text>
+    <rect x="433.81" y="181" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="site">
+    <title>3. Sign for the tool and return it after use</title>
+    <rect x="593" y="251" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="610" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="610" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <text x="675" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Sign for the tool and</tspan>
+    </text>
+    <text x="675" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">return it after use</tspan>
+    </text>
+    <rect x="637.82" y="313" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="675" y="327" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="storekeeper">
+    <title>4. Sign return and clear outstanding tools</title>
+    <rect x="797" y="119" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="814" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="814" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <circle cx="946" cy="119" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="946" y="123.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="879" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Sign return and clear</tspan>
+    </text>
+    <text x="879" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">outstanding tools</tspan>
+    </text>
+    <rect x="841.82" y="181" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="879" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-501</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="committee">
+    <title>5. Count the affected store and sign sheets</title>
+    <rect x="389" y="383" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="406" cy="383" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="387.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <text x="471" y="408.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Count the affected store</tspan>
+    </text>
+    <text x="471" y="424.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and sign sheets</tspan>
+    </text>
+    <rect x="425.34" y="445" width="91.32" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="459" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Count sheets</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="supervisor">
+    <title>6. Confirm qualified incoming custodian</title>
+    <rect x="593" y="515" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="610" cy="515" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="610" y="519.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <circle cx="742" cy="515" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="742" y="519.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="675" y="540.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Confirm qualified</tspan>
+    </text>
+    <text x="675" y="556.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">incoming custodian</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="storekeeper">
+    <title>7. Both custodians sign the handover</title>
+    <rect x="1001" y="119" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1018" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1018" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <text x="1083" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Both custodians sign</tspan>
+    </text>
+    <text x="1083" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">the handover</tspan>
+    </text>
+    <rect x="1045.82" y="181" width="74.37" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1083" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">FRM-303</tspan>
+    </text>
+  </g>
+  <text x="20" y="640" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="656" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="31" y="666" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 4  ·  2 Nov 2025</tspan>
+  </text>
+  <text x="31" y="688" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">A clearance request reached the supervisor with tools still on the employee’s record.</tspan>
+  </text>
+  <rect x="608.5" y="656" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="619.5" y="666" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 6  ·  3 May 2026</tspan>
+  </text>
+  <text x="619.5" y="688" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Yanbu’s proposed replacement was not a qualified storekeeper.</tspan>
+  </text>
+</svg>

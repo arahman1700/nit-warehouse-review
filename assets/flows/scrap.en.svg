@@ -1,0 +1,299 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1472 986" width="1472" height="986">
+  <title id="title">Scrap and surplus disposal</title>
+  <desc id="description">Quality and the storekeeper endorse the site’s monthly scrap report and keep the material secured pending collection. On the quarterly sale route the committee inspects the lot and Logistics obtains at least three offers for award at the highest price. The unit head approves below SAR 50,000 and the Business Leader above SAR 50,000, with the exact boundary awaiting clarification. Finance traces payment, and the store matches the load to its weighbridge ticket and exit record. In July 2026 the Qalah load arrived without a weight voucher.</desc>
+  <rect width="1472" height="986" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Scrap and surplus disposal</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Keep custody and sale proceeds traceable from classification to exit.</tspan>
+  </text>
+  <rect x="1313.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="1329.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="1329.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="1343.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="150" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Site / Project</tspan>
+  </text>
+  <text x="34" y="166" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">team</tspan>
+  </text>
+  <rect x="20" y="219" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="282" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Scrap sale</tspan>
+  </text>
+  <text x="34" y="298" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">committee</tspan>
+  </text>
+  <rect x="20" y="351" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="422" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Storekeeper</tspan>
+  </text>
+  <rect x="20" y="483" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="483" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="554" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Logistics Manager</tspan>
+  </text>
+  <rect x="20" y="615" width="1432" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="615" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="686" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Operations</tspan>
+  </text>
+  <rect x="20" y="747" width="1432" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="747" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="818" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Finance</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M305.44 148 L334.31 148 L334.31 280 L346.31 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M305.44 148 L334.31 148 L334.31 280 L346.31 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M466.31 280 L495.19 280 L495.19 412 L507.19 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M466.31 280 L495.19 280 L495.19 412 L507.19 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="4">
+      <title>2 → 4</title>
+    </path>
+    <path d="M627.19 412 L656.06 412 L656.06 280 L668.06 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M627.19 412 L656.06 412 L656.06 280 L668.06 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="5">
+      <title>4 → 5</title>
+    </path>
+    <path d="M948.94 544 L977.81 544 L977.81 676 L989.81 676" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M948.94 544 L977.81 544 L977.81 676 L989.81 676" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="7">
+      <title>6 → 7</title>
+    </path>
+    <path d="M1109.81 676 L1138.69 676 L1138.69 808 L1150.69 808" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1109.81 676 L1138.69 676 L1138.69 808 L1150.69 808" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="7" data-target="8">
+      <title>7 → 8</title>
+    </path>
+    <path d="M788.06 280 L816.94 280 L816.94 544 L828.94 544" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M788.06 280 L816.94 280 L816.94 544 L828.94 544" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="6">
+      <title>5 → 6</title>
+    </path>
+    <path d="M466.31 280 L478.31 280 L478.31 676 L507.19 676" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M466.31 280 L478.31 280 L478.31 676 L507.19 676" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M1270.69 808 L1299.56 808 L1299.56 412 L1311.56 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M1270.69 808 L1299.56 808 L1299.56 412 L1311.56 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="8" data-target="9">
+      <title>8 → 9</title>
+    </path>
+    <rect x="500.19" y="337" width="32.99" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="516.68" y="350.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Sale</tspan>
+    </text>
+    <rect x="1143.69" y="733" width="94.01" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="1190.69" y="746.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Sale approved</tspan>
+    </text>
+    <rect x="483.31" y="469" width="27.34" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="496.98" y="482.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Yes</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="site">
+    <title>1. Classify, secure and report monthly</title>
+    <rect x="185.44" y="113" width="120" height="70" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="202.44" cy="113" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="202.44" y="117.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <circle cx="290.44" cy="113" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="290.44" y="117.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="245.44" y="136.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Classify, secure</tspan>
+    </text>
+    <text x="245.44" y="152.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and report</tspan>
+    </text>
+    <text x="245.44" y="168.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">monthly</tspan>
+    </text>
+    <rect x="199.21" y="187" width="92.45" height="19" rx="7" fill="#E3F2F8" />
+    <text x="245.44" y="201" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Scrap report</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="committee">
+    <title>2. Waste for disposal?</title>
+    <path d="M346.31 280 L406.31 240 L466.31 280 L406.31 320 Z" stroke="#2E3192" fill="#FFFFFF" stroke-width="1.8" />
+    <circle cx="406.31" cy="240" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406.31" y="244.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <text x="406.31" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Waste for</tspan>
+    </text>
+    <text x="406.31" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">disposal?</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="operations">
+    <title>3. Unit head approves site disposal memo</title>
+    <rect x="507.19" y="641" width="120" height="70" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="524.19" cy="641" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="524.19" y="645.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <text x="567.19" y="664.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Unit head</tspan>
+    </text>
+    <text x="567.19" y="680.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">approves site</tspan>
+    </text>
+    <text x="567.19" y="696.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">disposal memo</tspan>
+    </text>
+    <rect x="513.05" y="715" width="108.27" height="19" rx="7" fill="#E3F2F8" />
+    <text x="567.19" y="729" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Disposal memo</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="storekeeper">
+    <title>4. Weigh scrap cables at receipt</title>
+    <rect x="507.19" y="383" width="120" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="524.19" cy="383" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="524.19" y="387.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <circle cx="612.19" cy="383" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="612.19" y="387.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="567.19" y="408.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Weigh scrap</tspan>
+    </text>
+    <text x="567.19" y="424.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">cables at receipt</tspan>
+    </text>
+    <rect x="520.4" y="445" width="93.58" height="19" rx="7" fill="#E3F2F8" />
+    <text x="567.19" y="459" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Weight ticket</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="committee">
+    <title>5. Inspect lot and sign sale memo</title>
+    <rect x="668.06" y="251" width="120" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="685.06" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="685.06" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <text x="728.06" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Inspect lot and</tspan>
+    </text>
+    <text x="728.06" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">sign sale memo</tspan>
+    </text>
+    <rect x="686.36" y="313" width="83.41" height="19" rx="7" fill="#E3F2F8" />
+    <text x="728.06" y="327" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Sale memo</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="logistics">
+    <title>6. Estimate value and obtain at least three bids</title>
+    <rect x="828.94" y="509" width="120" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="845.94" cy="509" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="845.94" y="513.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="888.94" y="532.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Estimate value</tspan>
+    </text>
+    <text x="888.94" y="548.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and obtain at</tspan>
+    </text>
+    <text x="888.94" y="564.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">least three bids</tspan>
+    </text>
+    <rect x="867.01" y="583" width="43.86" height="19" rx="7" fill="#E3F2F8" />
+    <text x="888.94" y="597" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Bids</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="operations">
+    <title>7. Obtain approval by sale value</title>
+    <rect x="989.81" y="647" width="120" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1006.81" cy="647" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1006.81" y="651.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <text x="1049.81" y="672.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Obtain approval</tspan>
+    </text>
+    <text x="1049.81" y="688.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">by sale value</tspan>
+    </text>
+  </g>
+  <g id="step-8" data-lane="finance">
+    <title>8. Document payment to NIT</title>
+    <rect x="1150.69" y="779" width="120" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1167.69" cy="779" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1167.69" y="783.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">8</tspan>
+    </text>
+    <text x="1210.69" y="804.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Document</tspan>
+    </text>
+    <text x="1210.69" y="820.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">payment to NIT</tspan>
+    </text>
+    <rect x="1177.46" y="841" width="66.46" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1210.69" y="855" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Voucher</tspan>
+    </text>
+  </g>
+  <g id="step-9" data-lane="storekeeper">
+    <title>9. Release the paid lot against its gate pass</title>
+    <rect x="1311.56" y="377" width="120" height="70" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="1328.56" cy="377" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="1328.56" y="381.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">9</tspan>
+    </text>
+    <text x="1371.56" y="400.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Release the paid</tspan>
+    </text>
+    <text x="1371.56" y="416.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">lot against its</tspan>
+    </text>
+    <text x="1371.56" y="432.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">gate pass</tspan>
+    </text>
+    <rect x="1332.12" y="451" width="78.89" height="19" rx="7" fill="#E3F2F8" />
+    <text x="1371.56" y="465" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Gate pass</tspan>
+    </text>
+  </g>
+  <text x="20" y="904" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="920" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="31" y="930" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 1  ·  10 Aug 2026</tspan>
+  </text>
+  <text x="31" y="952" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">The Buhaiyrat team was asked for photos and a signed scrap report.</tspan>
+  </text>
+  <rect x="742" y="920" width="3" height="40" rx="1.5" fill="#C8102E" />
+  <text x="753" y="930" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 4  ·  23 Jul 2026</tspan>
+  </text>
+  <text x="753" y="952" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Qalah cable scrap reached the receiving point without a weight voucher.</tspan>
+  </text>
+</svg>

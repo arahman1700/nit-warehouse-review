@@ -1,0 +1,363 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Futura PT&quot;,&quot;DIN Next Arabic&quot;,sans-serif" font-size="13" fill="#203366" role="img" aria-labelledby="title description" lang="en" xml:lang="en" viewBox="0 0 1001 1245" width="1001" height="1245">
+  <title id="title">Theft or loss and escalation</title>
+  <desc id="description">Notify area Security first, with the project, Logistics Manager and Supply Chain Manager, and request CCTV and a full count immediately. At a project store the Site Manager investigates with Safety, while at a main warehouse the Warehouse Supervisor prepares the report. Record part numbers, quantities and costs, collect team signatures, alert HR and Legal immediately if anyone is suspected, and submit the complete investigation to the Business Leader. Significant risks or delays also require written notice within 24 hours of detection. Security notifications, QEHS pilferage reports, police references and insurance claims each prove a different action, with police and insurance deadlines unspecified in the signed theft clause.</desc>
+  <rect width="1001" height="1245" fill="#FFFFFF" />
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#718399" />
+    </marker>
+  </defs>
+  <rect x="20" y="17" width="5" height="42" fill="#80D1E9" rx="2" />
+  <text x="37" y="36" direction="ltr" text-anchor="start" font-weight="600" font-size="21" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Theft or loss and escalation</tspan>
+  </text>
+  <text x="37" y="58" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Secure evidence, establish the loss and obtain a documented investigation decision.</tspan>
+  </text>
+  <rect x="842.56" y="18" width="138.44" height="29" fill="#FFF8F8" stroke="#EBC3CA" rx="14" />
+  <circle cx="858.56" cy="32" r="8" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+  <text x="858.56" y="36.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+    <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+  </text>
+  <text x="872.56" y="37" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Documented gap</tspan>
+  </text>
+  <rect x="20" y="87" width="961" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="87" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="150" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Site / Project</tspan>
+  </text>
+  <text x="34" y="166" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">team</tspan>
+  </text>
+  <rect x="20" y="219" width="961" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="219" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="274" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Site manager /</tspan>
+  </text>
+  <text x="34" y="290" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Warehouse</tspan>
+  </text>
+  <text x="34" y="306" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">supervisor</tspan>
+  </text>
+  <rect x="20" y="351" width="961" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="351" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="422" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Security / QEHS</tspan>
+  </text>
+  <rect x="20" y="483" width="961" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="483" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="554" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Count team</tspan>
+  </text>
+  <rect x="20" y="615" width="961" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="615" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="686" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Business Leader</tspan>
+  </text>
+  <rect x="20" y="747" width="961" height="132" fill="#FAFCFD" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="747" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="818" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Logistics Manager</tspan>
+  </text>
+  <rect x="20" y="879" width="961" height="132" fill="#FFFFFF" stroke="#B3B3B3" stroke-width="0.75" />
+  <rect x="20" y="879" width="145" height="132" fill="#80D1E9" fill-opacity="0.36" stroke="#B3B3B3" stroke-width="0.75" />
+  <text x="34" y="950" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Police / Insurance</tspan>
+  </text>
+  <g id="connectors">
+    <path d="M349 148 L389 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L389 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="6">
+      <title>1 → 6</title>
+    </path>
+    <path d="M349 148 L361 148 L361 280 L389 280" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L361 148 L361 280 L389 280" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="2">
+      <title>1 → 2</title>
+    </path>
+    <path d="M553 280 L581 280 L581 148 L593 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 280 L581 280 L581 148 L593 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="2" data-target="3">
+      <title>2 → 3</title>
+    </path>
+    <path d="M267 177 L267 412 L389 412" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M267 177 L267 412 L389 412" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="4">
+      <title>1 → 4</title>
+    </path>
+    <path d="M553 412 L573 412 L573 148 L593 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 412 L573 412 L573 148 L593 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="4" data-target="3">
+      <title>4 → 3</title>
+    </path>
+    <path d="M349 148 L369 148 L369 544 L389 544" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L369 148 L369 544 L389 544" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="5">
+      <title>1 → 5</title>
+    </path>
+    <path d="M553 544 L565 544 L565 148 L593 148" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M553 544 L565 544 L565 148 L593 148" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="5" data-target="3">
+      <title>5 → 3</title>
+    </path>
+    <path d="M757 148 L785 148 L785 676 L797 676" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M757 148 L785 148 L785 676 L797 676" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="3" data-target="7">
+      <title>3 → 7</title>
+    </path>
+    <path d="M349 148 L377 148 L377 808 L389 808" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L377 148 L377 808 L389 808" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="8">
+      <title>1 → 8</title>
+    </path>
+    <path d="M471 177 L471 232 L777 232 L777 676 L797 676" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M471 177 L471 232 L777 232 L777 676 L797 676" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="6" data-target="7">
+      <title>6 → 7</title>
+    </path>
+    <path d="M349 148 L361 148 L361 940 L389 940" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+    <path d="M349 148 L361 148 L361 940 L389 940" fill="none" stroke="#718399" stroke-width="1.45" stroke-linejoin="round" marker-end="url(#arrow)" data-source="1" data-target="9">
+      <title>1 → 9</title>
+    </path>
+    <rect x="790" y="403" width="68.02" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="824.01" y="416.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Signed file</tspan>
+    </text>
+    <rect x="281.38" y="581.2" width="90.62" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="326.69" y="594.6" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Significant risk</tspan>
+    </text>
+    <rect x="267.64" y="535" width="88.36" height="18" rx="5" fill="#FFFFFF" stroke="#D7E1E8" stroke-width="0.7" />
+    <text x="311.82" y="548.4" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">As applicable</tspan>
+    </text>
+  </g>
+  <g id="step-1" data-lane="site">
+    <title>1. Alert Security, project, Logistics and SCM · Immediately, by the end of the working day at the latest</title>
+    <rect x="185" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="202" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="202" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">1</tspan>
+    </text>
+    <text x="267" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Alert Security, project,</tspan>
+    </text>
+    <text x="267" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Logistics and SCM</tspan>
+    </text>
+  </g>
+  <g id="step-2" data-lane="supervisor">
+    <title>2. Open site or main-store investigation</title>
+    <rect x="389" y="251" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="406" cy="251" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="255.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">2</tspan>
+    </text>
+    <circle cx="538" cy="251" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="538" y="255.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="471" y="276.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Open site or main-store</tspan>
+    </text>
+    <text x="471" y="292.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">investigation</tspan>
+    </text>
+    <rect x="424.77" y="313" width="92.45" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="327" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Investigation</tspan>
+    </text>
+  </g>
+  <g id="step-3" data-lane="site">
+    <title>3. Itemise losses and collect team signatures</title>
+    <rect x="593" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="610" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="610" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">3</tspan>
+    </text>
+    <text x="675" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Itemise losses and</tspan>
+    </text>
+    <text x="675" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">collect team signatures</tspan>
+    </text>
+    <rect x="628.77" y="181" width="92.45" height="19" rx="7" fill="#E3F2F8" />
+    <text x="675" y="195" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Investigation</tspan>
+    </text>
+  </g>
+  <g id="step-4" data-lane="security">
+    <title>4. Request CCTV and attach security evidence · Immediately</title>
+    <rect x="389" y="377" width="164" height="70" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="406" cy="377" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="381.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">4</tspan>
+    </text>
+    <text x="471" y="400.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Request CCTV and</tspan>
+    </text>
+    <text x="471" y="416.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">attach security</tspan>
+    </text>
+    <text x="471" y="432.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">evidence</tspan>
+    </text>
+    <rect x="416.87" y="451" width="108.27" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="465" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Pilferage report</tspan>
+    </text>
+  </g>
+  <g id="step-5" data-lane="committee">
+    <title>5. Count all stock and attach the report · Immediately</title>
+    <rect x="389" y="515" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="406" cy="515" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="519.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">5</tspan>
+    </text>
+    <circle cx="538" cy="515" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="538" y="519.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="471" y="540.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Count all stock and</tspan>
+    </text>
+    <text x="471" y="556.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">attach the report</tspan>
+    </text>
+    <rect x="425.34" y="577" width="91.32" height="19" rx="7" fill="#E3F2F8" />
+    <text x="471" y="591" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Count sheets</tspan>
+    </text>
+  </g>
+  <g id="step-6" data-lane="site">
+    <title>6. Alert HR and Legal if anyone is suspected · Immediately on suspicion</title>
+    <rect x="389" y="119" width="164" height="58" rx="9" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="406" cy="119" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="123.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">6</tspan>
+    </text>
+    <text x="471" y="144.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Alert HR and Legal if</tspan>
+    </text>
+    <text x="471" y="160.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">anyone is suspected</tspan>
+    </text>
+  </g>
+  <g id="step-7" data-lane="business">
+    <title>7. Approve completed investigation</title>
+    <rect x="797" y="647" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="814" cy="647" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="814" y="651.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">7</tspan>
+    </text>
+    <circle cx="946" cy="647" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="946" y="651.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="879" y="672.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Approve completed</tspan>
+    </text>
+    <text x="879" y="688.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">investigation</tspan>
+    </text>
+    <rect x="832.77" y="709" width="92.45" height="19" rx="7" fill="#E3F2F8" />
+    <text x="879" y="723" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Investigation</tspan>
+    </text>
+  </g>
+  <g id="step-8" data-lane="logistics">
+    <title>8. Escalate significant risk in writing · Within 24 hours of detection</title>
+    <rect x="389" y="779" width="164" height="58" rx="15" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.8" />
+    <circle cx="406" cy="779" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="783.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">8</tspan>
+    </text>
+    <text x="471" y="804.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Escalate significant risk</tspan>
+    </text>
+    <text x="471" y="820.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">in writing</tspan>
+    </text>
+  </g>
+  <g id="step-9" data-lane="external">
+    <title>9. Track police record and insurer acknowledgement</title>
+    <rect x="389" y="905" width="164" height="70" rx="15" fill="#FFFFFF" stroke="#C8102E" stroke-width="1.8" />
+    <circle cx="406" cy="905" r="9.6" fill="#FFFFFF" stroke="#2E3192" stroke-width="1.35" />
+    <text x="406" y="909.4" direction="ltr" text-anchor="middle" font-weight="600" font-size="13" fill="#2E3192">
+      <tspan direction="ltr" unicode-bidi="embed">9</tspan>
+    </text>
+    <circle cx="538" cy="905" r="9" fill="#C8102E" stroke="#FFFFFF" stroke-width="1" />
+    <text x="538" y="909.3" direction="ltr" text-anchor="middle" font-weight="700" font-size="13" fill="#FFFFFF">
+      <tspan direction="ltr" unicode-bidi="embed">!</tspan>
+    </text>
+    <text x="471" y="928.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">Track police record</tspan>
+    </text>
+    <text x="471" y="944.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">and insurer</tspan>
+    </text>
+    <text x="471" y="960.5" direction="ltr" text-anchor="middle" font-weight="400" font-size="13" fill="#203366">
+      <tspan direction="ltr" unicode-bidi="embed">acknowledgement</tspan>
+    </text>
+  </g>
+  <text x="20" y="1036" direction="ltr" text-anchor="start" font-weight="600" font-size="15" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Where the process broke</tspan>
+  </text>
+  <rect x="20" y="1052" width="3" height="72" rx="1.5" fill="#C8102E" />
+  <text x="31" y="1062" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 2  ·  Sep 2026</tspan>
+  </text>
+  <text x="31" y="1084" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">The Al Murjan pilferage templates</tspan>
+  </text>
+  <text x="31" y="1100" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">did not identify an individual</tspan>
+  </text>
+  <text x="31" y="1116" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">preparer or signature.</tspan>
+  </text>
+  <rect x="263.25" y="1052" width="3" height="72" rx="1.5" fill="#C8102E" />
+  <text x="274.25" y="1062" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 5  ·  13 Sep 2026</tspan>
+  </text>
+  <text x="274.25" y="1084" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">The Al Murjan file describes a</tspan>
+  </text>
+  <text x="274.25" y="1100" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">stock check but lacks verified</tspan>
+  </text>
+  <text x="274.25" y="1116" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">signed full-count reconciliation.</tspan>
+  </text>
+  <rect x="506.5" y="1052" width="3" height="56" rx="1.5" fill="#C8102E" />
+  <text x="517.5" y="1062" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 7  ·  29 Nov 2026</tspan>
+  </text>
+  <text x="517.5" y="1084" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">None of the reviewed files</tspan>
+  </text>
+  <text x="517.5" y="1100" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">established final closure.</tspan>
+  </text>
+  <rect x="749.75" y="1052" width="3" height="72" rx="1.5" fill="#C8102E" />
+  <text x="760.75" y="1062" direction="ltr" text-anchor="start" font-weight="600" font-size="13" fill="#C8102E">
+    <tspan direction="ltr" unicode-bidi="embed">Step 9  ·  29 Nov 2026</tspan>
+  </text>
+  <text x="760.75" y="1084" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">The internally completed Jubail</tspan>
+  </text>
+  <text x="760.75" y="1100" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">claim had no verified insurer</tspan>
+  </text>
+  <text x="760.75" y="1116" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">receipt or settlement.</tspan>
+  </text>
+  <text x="20" y="1150" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 1  ·  Immediately, by the end of the working day at the latest</tspan>
+  </text>
+  <text x="20" y="1169" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 4  ·  Immediately</tspan>
+  </text>
+  <text x="20" y="1188" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 5  ·  Immediately</tspan>
+  </text>
+  <text x="20" y="1207" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 6  ·  Immediately on suspicion</tspan>
+  </text>
+  <text x="20" y="1226" direction="ltr" text-anchor="start" font-weight="400" font-size="13" fill="#203366">
+    <tspan direction="ltr" unicode-bidi="embed">Step 8  ·  Within 24 hours of detection</tspan>
+  </text>
+</svg>

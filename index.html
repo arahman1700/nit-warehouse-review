@@ -1,0 +1,569 @@
+<meta charset="utf-8">
+<title>NIT Stores &amp; Warehouses Review</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Tajawal:wght@300;400;500&display=swap">
+<style>
+
+/* Layout: brand-book spread. Navy cover band, white working surfaces, turquoise as the single highlight; card styling only for objects (sites, documents, evidence). */
+:root{
+  --blue:#2E3192; --navy:#203366; --turq:#80D1E9; --grey:#B3B3B3;
+  --bg:#F5F6FB; --surface:#FFFFFF; --soft:#EEF0F8; --ink:#1B2447; --muted:#5C6687; --line:#DDE1EE;
+  --accent:#2E3192; --accent-ink:#FFFFFF; --hl:#E4F5FB; --hl-ink:#12546B;
+  --ok:#1B7F56; --ok-bg:#E3F4EC; --warn:#96610A; --warn-bg:#FBF0D9; --bad:#B4122B; --bad-bg:#FBE5E8; --info-bg:#E7E8F7;
+  --cover:#203366; --cover-ink:#FFFFFF; --shadow:0 1px 2px rgba(32,51,102,.08),0 6px 18px rgba(32,51,102,.07);
+  --f-en:"Futura PT","Jost","DIN Next Arabic","Tajawal","Century Gothic","Segoe UI",system-ui,sans-serif;
+  --f-ar:"DIN Next Arabic","Tajawal","Futura PT","Jost","Segoe UI",Tahoma,system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0D1230; --surface:#161C42; --soft:#1D2450; --ink:#EEF1FB; --muted:#A9B2D3; --line:#2B3366;
+  --accent:#9FA3F5; --accent-ink:#0D1230; --hl:#143848; --hl-ink:#A9E3F5;
+  --ok:#6FD3A6; --ok-bg:#12382A; --warn:#F0C36A; --warn-bg:#3D2F0F; --bad:#FF8E9E; --bad-bg:#431520; --info-bg:#232A63;
+  --cover:#141A40; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1230; --surface:#161C42; --soft:#1D2450; --ink:#EEF1FB; --muted:#A9B2D3; --line:#2B3366;
+  --accent:#9FA3F5; --accent-ink:#0D1230; --hl:#143848; --hl-ink:#A9E3F5;
+  --ok:#6FD3A6; --ok-bg:#12382A; --warn:#F0C36A; --warn-bg:#3D2F0F; --bad:#FF8E9E; --bad-bg:#431520; --info-bg:#232A63;
+  --cover:#141A40; --shadow:0 1px 2px rgba(0,0,0,.4),0 6px 18px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-en);font-size:16px;line-height:1.5;font-weight:400;font-variant-numeric:tabular-nums}
+:root[lang="ar"] body{font-family:var(--f-ar);font-weight:300;line-height:1.7}
+h1,h2,h3,h4{font-weight:500;margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--turq);outline-offset:2px}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;padding-block:8px;flex-wrap:wrap}
+.logo{height:34px;background:#fff;border-radius:6px;padding:3px 6px;display:block}
+.tabs{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.tabs button{border:0;background:none;padding:9px 12px;border-radius:8px;white-space:nowrap;color:var(--muted);font-weight:500;font-size:15px}
+.tabs button:hover{background:var(--soft);color:var(--ink)}
+.tabs button[aria-current="page"]{background:var(--accent);color:var(--accent-ink)}
+.lang{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:500}
+main{padding-block:0 64px}
+/* cover */
+.cover{background:var(--cover);color:var(--cover-ink);position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;inset-inline-end:-120px;top:-160px;width:420px;height:420px;border-radius:50%;border:56px solid var(--turq);opacity:.16}
+.cover .wrap{padding-block:34px 30px;position:relative;z-index:1}
+.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--turq);font-weight:500}
+:root[lang="ar"] .eyebrow{letter-spacing:0;font-size:14px}
+.cover h1{font-size:clamp(26px,4vw,42px);font-weight:300;margin-top:8px;max-width:22ch}
+.cover h1 b{font-weight:500}
+.cover .who{margin-top:14px;display:flex;gap:8px 22px;flex-wrap:wrap;font-size:14.5px;opacity:.92}
+.bottomline{margin-top:20px;font-size:clamp(17px,2vw,21px);max-width:70ch;border-inline-start:4px solid var(--turq);padding-inline-start:16px;font-weight:300}
+.phead{padding-block:26px 6px}
+.phead h1{font-size:clamp(24px,3vw,32px);color:var(--accent)}
+.phead p{color:var(--muted);max-width:75ch;margin-top:6px}
+section.blk{margin-top:28px}
+section.blk>h2{font-size:21px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+section.blk>h2::before{content:"";width:22px;height:4px;background:var(--turq);border-radius:2px;flex:none}
+.sub{color:var(--muted);font-size:14.5px}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.tile .v{font-size:30px;font-weight:500;color:var(--accent);line-height:1.1}
+.tile .l{font-size:14px;margin-top:4px}
+.tile .n{font-size:12.5px;color:var(--muted);margin-top:3px}
+button.tile{text-align:start;width:100%}
+button.tile:hover{border-color:var(--accent)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;min-width:0}
+.panel h3{font-size:16.5px;margin-bottom:10px}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;gap:10px;align-items:center;font-size:14.5px}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--soft);overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--accent);border-radius:5px}
+.bar span:last-child{font-weight:500;min-width:2ch;text-align:end}
+.causes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cause{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:16px;min-width:0}
+.cause .num{font-size:13px;color:var(--muted);font-weight:500}
+.cause h3{font-size:17.5px;margin:4px 0 8px}
+.cause p{font-size:15px}
+.kv{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.kv b{color:var(--ink);font-weight:500}
+/* pills / badges */
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500;color:var(--muted)}
+.pill:hover{border-color:var(--accent);color:var(--ink)}
+.pill[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pill small{font-weight:400;opacity:.8;margin-inline-start:4px}
+.bdg{display:inline-flex;align-items:center;gap:5px;border-radius:6px;padding:2px 8px;font-size:12.5px;font-weight:500;white-space:nowrap;background:var(--soft);color:var(--muted)}
+.bdg.ok{background:var(--ok-bg);color:var(--ok)} .bdg.warn{background:var(--warn-bg);color:var(--warn)} .bdg.bad{background:var(--bad-bg);color:var(--bad)}
+.bdg.info{background:var(--info-bg);color:var(--accent)} .bdg.hl{background:var(--hl);color:var(--hl-ink)}
+.toolbar{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.toolbar label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+.toolbar select,.toolbar input{font:inherit;font-size:15px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);min-width:150px;max-width:100%}
+.count{font-size:14.5px;color:var(--muted)}
+.count b{color:var(--ink);font-weight:500}
+/* warehouse cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.wcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:start;padding:0;display:flex;flex-direction:column;box-shadow:var(--shadow);min-width:0}
+.wcard:hover{border-color:var(--accent);transform:translateY(-1px)}
+.ph{aspect-ratio:16/10;background:var(--navy);position:relative;display:grid;place-items:center;color:var(--turq);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph svg{width:54px;height:54px;opacity:.75}
+.ph .tl{position:absolute;inset-inline-start:10px;top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.ph .br{position:absolute;inset-inline-end:10px;bottom:10px}
+.ph .bdg{background:rgba(255,255,255,.94);color:#203366}
+.ph .bdg.bad{background:#B4122B;color:#fff}
+.wbody{padding:13px 15px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.wbody h3{font-size:17px}
+.loc{font-size:14px;color:var(--muted)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin:2px 0 0}
+.mini div{min-width:0}
+.mini dt{font-size:12px;color:var(--muted)}
+.mini dd{margin:0;font-weight:500;font-size:15px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.region-h{display:flex;align-items:baseline;gap:12px;margin:26px 0 12px;flex-wrap:wrap}
+.region-h h2{font-size:20px;color:var(--accent)}
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{background:var(--accent);color:var(--accent-ink);font-weight:500;text-align:start;padding:9px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top;text-align:start}
+td.num,th.num{text-align:end}
+tr.grp td{background:var(--soft);font-weight:500;color:var(--accent)}
+/* lists */
+ul.ticks{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+ul.ticks li{padding-inline-start:20px;position:relative;font-size:15px}
+ul.ticks li::before{content:"";position:absolute;inset-inline-start:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--turq)}
+ul.ticks.open li::before{background:var(--warn)}
+ul.ticks.done li::before{background:var(--ok)}
+/* doc + evidence cards */
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.doc .hd{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.doc .code{font-size:12.5px;color:var(--muted);letter-spacing:.02em;overflow-wrap:anywhere}
+.doc h3{font-size:16.5px;overflow-wrap:anywhere}
+.doc .note{font-size:14.5px}
+.doc .meta{font-size:13px;color:var(--muted);display:grid;gap:2px}
+.btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--accent);color:var(--accent);background:none;border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500;align-self:flex-start}
+.btn:hover{background:var(--accent);color:var(--accent-ink)}
+.btn svg,.bdg svg{width:15px;height:15px}
+.ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.ev{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-align:start;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;min-width:0}
+.ev:hover{border-color:var(--accent)}
+.ev svg{width:22px;height:22px;color:var(--accent)}
+.ev .thumb{width:46px;height:46px;border-radius:6px;object-fit:cover}
+.ev b{font-weight:500;font-size:14px;display:block;overflow-wrap:anywhere}
+.ev small{color:var(--muted);font-size:12.5px}
+.answer{font-size:clamp(17px,1.9vw,20px);max-width:75ch;font-weight:300}
+.asked{color:var(--muted);font-size:15px;max-width:80ch;margin-bottom:8px}
+.example{background:var(--hl);color:var(--hl-ink);border-radius:12px;padding:16px 18px}
+.example h3{font-size:16.5px;margin-bottom:6px}
+.tl{display:grid;gap:0;border-inline-start:2px solid var(--line);margin-inline-start:6px}
+.tl>div{padding:6px 0 10px 16px;padding-inline-start:16px;position:relative;font-size:14.5px}
+.tl>div::before{content:"";position:absolute;inset-inline-start:-6px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+.tl time{font-weight:500;color:var(--accent);display:block;font-size:13px}
+.flow{background:#fff;border:1px solid var(--line);border-radius:12px;overflow-x:auto;padding:10px}
+.flow svg{display:block;min-width:900px;max-width:none;height:auto}
+.decision{background:var(--surface);border:1px solid var(--line);border-inline-start:5px solid var(--turq);border-radius:10px;padding:14px 16px}
+.decision h3{font-size:17px;margin-bottom:6px}
+.empty{padding:40px 16px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:12px}
+/* overlay */
+.ov{position:fixed;inset:0;z-index:30;background:rgba(13,18,48,.62);display:flex;justify-content:center;align-items:stretch;padding:max(10px,env(safe-area-inset-top,0px)) 10px 10px}
+.sheet{background:var(--bg);border-radius:14px;width:min(1120px,100%);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.sheet header{background:var(--cover);color:var(--cover-ink);padding:14px 18px;display:flex;gap:12px;align-items:flex-start}
+.sheet header h2{font-size:21px;font-weight:500}
+.sheet header .sub{color:#C9D2EE}
+.sheet header .x{margin-inline-start:auto;border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:8px;width:38px;height:38px;flex:none;font-size:20px}
+.sheet .body{overflow:auto;padding:18px;display:grid;gap:22px;align-content:start}
+.sheet h3.s{font-size:16px;color:var(--accent);margin-bottom:8px;text-transform:uppercase;letter-spacing:.06em}
+:root[lang="ar"] .sheet h3.s{letter-spacing:0}
+.gal{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.gal button{border:0;padding:0;background:none;flex:none;border-radius:10px;overflow:hidden}
+.gal img{height:150px;width:auto;display:block}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.fact dt{font-size:12.5px;color:var(--muted)} .fact dd{margin:2px 0 0;font-weight:500;font-size:17px} .fact small{display:block;font-weight:400;font-size:12.5px;color:var(--muted)}
+.vw{z-index:40}
+.vw .sheet{width:min(1280px,100%)}
+.vw .body{padding:0;background:#3A4060;display:block}
+.vw .stage{min-height:100%;display:grid;place-items:center;padding:12px;gap:12px}
+.vw img.full{max-width:100%;max-height:calc(100vh - 150px);border-radius:4px;background:#fff}
+.vw canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.vw .mail{background:var(--surface);color:var(--ink);max-width:820px;width:100%;border-radius:8px;padding:20px 22px;align-self:start}
+.vw .mail dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.vw .mail dt{color:var(--muted)} .vw .mail dd{margin:0;overflow-wrap:anywhere}
+.vw .mail pre{white-space:pre-wrap;font:inherit;margin:0;overflow-wrap:anywhere}
+.vw .navb{display:flex;gap:8px;align-items:center;margin-inline-start:auto}
+.vw .navb button{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:8px;height:38px;min-width:38px;padding:0 10px}
+.vw .msg{color:#fff;padding:30px;text-align:center}
+@media (max-width:640px){.tabs button{padding:8px 9px;font-size:14px}.sheet .body{padding:14px}.gal img{height:110px}.bar{grid-template-columns:90px 1fr auto}}
+@media (prefers-reduced-motion:no-preference){.wcard{transition:transform .12s,border-color .12s}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol><symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12"/><path d="M6 14h12"/><rect width="12" height="12" x="6" y="10"/></symbol><symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.57-.88 1.8 1.8 0 0 1 0-1.78L7.2 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.56-.89 1.8 1.8 0 0 0 0-1.78l-1.23-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.3 13.6 7.2 9.5l-4.1 1.1"/><path d="m9.34 5.81 1.1-1.89A1.83 1.83 0 0 1 11.99 3a1.8 1.8 0 0 1 1.54.89l3.95 6.84"/><path d="m13.38 9.63 4.1 1.1 1.1-4.1"/></symbol><symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 10.19V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.19-3.64a2 2 0 0 0-1.62 0L3 14a11.6 11.6 0 0 0 2.81 7.76"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol><symbol id="i-nav" viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-clipcheck" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.27 21a2 2 0 0 0 3.46 0"/><path d="M3.26 15.33A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.67C19.41 13.96 18 12.5 18 8A6 6 0 0 0 6 8c0 4.5-1.41 5.96-2.74 7.33"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol><symbol id="i-crit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-dash" viewBox="0 0 24 24"><path d="M10.1 2.18a10 10 0 0 1 3.8 0"/><path d="M13.9 21.82a10 10 0 0 1-3.8 0"/><path d="M17.61 3.72a10 10 0 0 1 2.69 2.7"/><path d="M2.18 13.9a10 10 0 0 1 0-3.8"/><path d="M20.28 17.61a10 10 0 0 1-2.7 2.69"/><path d="M21.82 10.1a10 10 0 0 1 0 3.8"/><path d="M3.72 6.39a10 10 0 0 1 2.7-2.69"/><path d="M6.39 20.28a10 10 0 0 1-2.69-2.7"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-filecheck" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol><symbol id="i-sheet" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-fuel" viewBox="0 0 24 24"><path d="M3 22h12"/><path d="M4 9h10"/><path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.83a2 2 0 0 0-.59-1.42L18 5"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.73a2 2 0 0 0 2 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol><symbol id="i-forklift" viewBox="0 0 24 24"><path d="M12 12H5a2 2 0 0 0-2 2v5"/><circle cx="13" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><path d="M8 19h3m5-17v17h6M6 12V7c0-1.1.9-2 2-2h3l5 5"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol><symbol id="i-money" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.17a2 2 0 0 0-.59-1.42L12 12l-4.41 4.41A2 2 0 0 0 7 17.83V22"/><path d="M7 2v4.17a2 2 0 0 0 .59 1.42L12 12l4.41-4.41A2 2 0 0 0 17 6.17V2"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol></defs></svg>
+<div class="top"><div class="wrap">
+  <img class="logo" alt="NIT" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgZGF0YS1uYW1lPSJMYXllciAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MC44IDMwLjY1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiAjMmUzMTkyOwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICM4MGQxZTk7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnIGlkPSJMYXllcl8xLTIiIGRhdGEtbmFtZT0iTGF5ZXIgMSI+CiAgICA8Zz4KICAgICAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI0Ni40IiB5PSIuMDQiIHdpZHRoPSIxMC41MyIgaGVpZ2h0PSIzMC41MiIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHk9Ii4wMiIgd2lkdGg9IjEwLjUyIiBoZWlnaHQ9IjMwLjU2Ii8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTMwLjg5LDE2LjU1djEzLjkzczAsLjAyLDAsMEwxMy4wMSwxMy40N3MwLDAsMCwwVi4wNnMwLS4wMiwwLDBsMTcuODgsMTYuNDlzMCwwLDAsMCIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjMzLjM4IiB5PSIxMC42OSIgd2lkdGg9IjEwLjUzIiBoZWlnaHQ9IjE5Ljg3Ii8+CiAgICAgIDxwb2x5Z29uIGNsYXNzPSJjbHMtMiIgcG9pbnRzPSIzMy4zOCA4Ljc1IDMzLjM4IC4wMiA0My45MSAuMDIgMzMuMzggOC43NSIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjU4Ljk1IiB5PSIxMS4yIiB3aWR0aD0iOS40IiBoZWlnaHQ9IjcuMzIiLz4KICAgICAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI4MC40NSIgd2lkdGg9Ii4zNSIgaGVpZ2h0PSIzMC42NSIvPgogICAgPC9nPgogIDwvZz4KPC9zdmc+">
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  <button class="lang" id="lang" type="button"></button>
+</div></div>
+<main id="main"></main>
+<div id="sheet-host"></div>
+<div id="viewer-host"></div>
+<script>
+'use strict';
+const D = {}, FILES = ['warehouses','ceo','documents','reports','processes'];
+let lang = 'en';
+try { lang = localStorage.getItem('nit-lang') || 'en'; } catch (e) {}
+const S = { wf:{region:'all',type:'all',status:'all',city:'all',q:''}, ceo:'1', df:{status:'all',group:'all',q:''}, rf:{status:'all'}, proc:null };
+const ROUTES = [['overview','Overview','الملخص'],['warehouses','Warehouses','المستودعات'],['ceo','CEO points','نقاط الرئيس'],['documents','SOPs & forms','الإجراءات والنماذج'],['reports','Reports & KPIs','التقارير والمؤشرات'],['processes','Process maps','خرائط العمليات'],['plan','Action plan','خطة العمل']];
+const $ = (s, r=document) => r.querySelector(s);
+const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L = (en, ar) => lang === 'ar' ? ar : en;
+const t = x => x == null ? '' : (typeof x === 'object' && !Array.isArray(x) ? (x[lang] ?? x.en ?? x.ar ?? '') : String(x));
+const T = x => h(t(x));
+const has = x => x !== null && x !== undefined && x !== '' && !(Array.isArray(x) && !x.length);
+const nf = (n, d=0) => has(n) && !isNaN(n) ? Number(n).toLocaleString('en-US', {maximumFractionDigits:d}) : '–';
+const money = n => { if (!has(n) || isNaN(n)) return '–'; n = Number(n); const a = Math.abs(n);
+  const v = a >= 1e6 ? nf(n/1e6, 2) + L('M',' مليون') : a >= 1e4 ? nf(n/1e3, 0) + L('K',' ألف') : nf(n, 0);
+  return L('SAR ' + v, v + ' ريال'); };
+const dt = s => { if (!has(s)) return '–'; const d = new Date(String(s).slice(0,10) + 'T00:00:00'); if (isNaN(d)) return h(s);
+  return d.toLocaleDateString(lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', {day:'numeric', month:'short', year:'numeric'}); };
+const ic = (id, cls='') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const bdg = (txt, cls='') => `<span class="bdg ${cls}">${txt}</span>`;
+const kindOf = f => /\.pdf$/i.test(f||'') ? 'pdf' : /\.(jpe?g|png|webp|gif)$/i.test(f||'') ? 'image' : /\.svg$/i.test(f||'') ? 'image' : 'other';
+const empty = () => `<div class="empty">${L('This section is being prepared.','هذا القسم قيد التجهيز.')}</div>`;
+const TYPE = {central:['Central warehouse','مستودع مركزي','warehouse'], project_warehouse:['Project warehouse','مستودع مشروع','building'], in_project_store:['Store inside a project','مخزن داخل مشروع','box'], yard:['Yard','ساحة','route']};
+const REG = {central:['Central','الوسطى'], west:['West','الغربية'], east:['East','الشرقية'], north:['North','الشمالية'], south:['South','الجنوبية']};
+const DST = {signed:['Signed & approved','معتمد وموقّع','ok'], email_approved:['Approved by email','معتمد بالإيميل','info'], in_use_unsigned:['In use, not signed','مستخدم وغير موقّع','warn'], draft:['Draft','مسودة',''], proposed:['Proposed','مقترح','hl'], superseded:['Superseded','ملغى بنسخة أحدث','']};
+const RST = {delivered:['In place','مطبّق','ok'], partly:['Running, not complete','يُنفَّذ وغير مكتمل','warn'], not_started:['Not started','لم يبدأ','bad'], blocked:['Waiting on another department','ينتظر جهة أخرى','bad']};
+const FREQ = {per_incident:['Per incident','عند كل حادثة'], daily:['Daily','يومي'], weekly:['Weekly','أسبوعي'], monthly:['Monthly','شهري'], quarterly:['Quarterly','ربع سنوي'], annual:['Annual','سنوي'], once:['One-off','مرة واحدة']};
+const lab = (map, k) => map[k] ? L(map[k][0], map[k][1]) : h(k ?? '');
+const regName = id => { const r = (D.warehouses?.regions||[]).find(x => x.id === id); return r ? t(r.name) : lab(REG, id); };
+
+/* ---------- registry of things the viewer can open ---------- */
+let REG_ITEMS = [];
+const reg = item => { REG_ITEMS.push(item); return REG_ITEMS.length - 1; };
+const openBtn = (file, title, label) => has(file) ? `<button class="btn" type="button" data-open="${reg({file, title, kind:kindOf(file)})}">${ic('file')}${label || L('Open','فتح')}</button>` : '';
+
+/* ---------- overview ---------- */
+function vOverview() {
+  const w = D.warehouses, c = D.ceo, tt = w?.totals || {};
+  const N = k => tt[k] ?? ({sites:35,active:31,closing:4,central:5,project_warehouse:8,in_project_store:20,yard:2,regions:5,cities:24,staff:83,storekeepers:34})[k];
+  const head = (c?.headline || []).map(x => `<div class="tile"><div class="v">${T(x.value)}</div><div class="l">${T(x.label)}</div>${has(x.note) ? `<div class="n">${T(x.note)}</div>` : ''}</div>`).join('');
+  const types = Object.keys(TYPE).map(k => `<button class="tile" type="button" data-go="warehouses" data-type="${k}"><div class="v">${nf(N(k))}</div><div class="l">${lab(TYPE,k)}</div></button>`).join('');
+  const regs = (w?.regions || []).slice().sort((a,b) => (b.sites||0) - (a.sites||0));
+  const mx = Math.max(1, ...regs.map(r => r.sites || 0));
+  const rbars = regs.map(r => `<div class="bar"><span>${T(r.name)}</span><i><b style="width:${Math.round(100*(r.sites||0)/mx)}%"></b></i><span>${nf(r.sites)}</span></div>`).join('');
+  const sbars = regs.map(r => `<div class="bar"><span>${T(r.name)}</span><i><b style="width:${Math.round(100*(r.staff||0)/Math.max(1,...regs.map(x=>x.staff||0)))}%"></b></i><span>${nf(r.staff)}</span></div>`).join('');
+  const causes = (c?.causes || []).map(x => `<div class="cause"><div class="num">${L('Cause','السبب')} ${h(x.n)}</div><h3>${T(x.title)}</h3><p>${T(x.text)}</p>${has(x.proof) ? `<div class="kv">${x.proof.map(p => `<span><b>${T(p.value)}</b> ${T(p.label)}</span>`).join('')}</div>` : ''}</div>`).join('');
+  const ds = D.documents?.summary?.by_status || {}, rs = D.reports?.summary || {};
+  const links = [
+    ['warehouses','warehouse', L('Warehouses and stores','المستودعات والمخازن'), `${nf(N('sites'))} ${L('sites, by region, city and type; staff, lease, cost, photos','موقع حسب المنطقة والمدينة والنوع، مع الموظفين والعقد والتكلفة والصور')}`],
+    ['ceo','target', L('The seven points you asked for','النقاط السبع المطلوبة'), L('Answer, numbers, example and evidence for each point','جواب وأرقام ومثال وأدلة لكل نقطة')],
+    ['documents','filecheck', L('SOPs, policies and forms','الإجراءات والسياسات والنماذج'), has(ds.signed) ? `${nf(ds.signed)} ${L('signed','موقّع')} · ${nf(ds.email_approved||0)} ${L('approved by email','معتمد بالإيميل')} · ${nf(ds.in_use_unsigned||0)} ${L('in use, not signed','مستخدم وغير موقّع')}` : L('What is signed, what is used, what is proposed','الموقّع، والمستخدم، والمقترح')],
+    ['reports','chart', L('Reports, SLA and KPIs','التقارير واتفاقية الخدمة والمؤشرات'), has(rs.required) ? `${nf(rs.required)} ${L('requirements tracked','متطلب نتابعه')} · ${nf((rs.delivered||0)+(rs.partly||0))} ${L('in place or running','مطبّق أو يُنفَّذ')} · ${nf(rs.not_started||0)} ${L('not started','لم يبدأ')}` : L('What is required from us and what we deliver','المطلوب منا وما نسلّمه')],
+    ['processes','route', L('Process maps','خرائط العمليات'), L('How each store process should run and where it breaks','كيف تمشي كل عملية وأين تتعطل')],
+    ['plan','clipcheck', L('Action plan and decisions','خطة العمل والقرارات'), L('Owner, due date, measure and who verifies','المسؤول والموعد والمقياس ومن يتحقق')]
+  ].map(x => `<button class="tile" type="button" data-go="${x[0]}"><div style="color:var(--accent)">${ic(x[1])}</div><div class="l" style="font-weight:500;font-size:16.5px">${x[2]}</div><div class="n">${x[3]}</div></button>`).join('');
+  return `<div class="cover"><div class="wrap">
+    <div class="eyebrow">${L('CEO review · 29 November 2026','مراجعة الرئيس التنفيذي · 29 نوفمبر 2026')}</div>
+    <h1>${L('Store & Warehouse Management: <b>SOP compliance and accountability</b>','إدارة المخازن والمستودعات: <b>الالتزام بالإجراءات والمساءلة</b>')}</h1>
+    <div class="who"><span>${L('Abdulrahman Khalid Hussein, Logistics Manager','عبدالرحمن خالد حسين، مدير اللوجستيات')}</span><span>${L('Period: 24 September 2025 to today','الفترة: من 24 سبتمبر 2025 إلى اليوم')}</span></div>
+    ${has(c?.bottom_line) ? `<p class="bottomline">${T(c.bottom_line)}</p>` : ''}
+  </div></div><div class="wrap">
+  ${head ? `<section class="blk"><h2>${L('The picture in six numbers','الصورة في ستة أرقام')}</h2><div class="tiles">${head}</div></section>` : ''}
+  <section class="blk"><h2>${L('The network today','الشبكة اليوم')}</h2>
+    <p class="sub" style="margin-bottom:12px">${nf(N('sites'))} ${L('sites','موقع')}: ${nf(N('active'))} ${L('active','نشط')}, ${nf(N('closing'))} ${L('closing','تحت الإغلاق')} · ${nf(N('regions'))} ${L('regions','مناطق')} · ${nf(N('cities'))} ${L('cities','مدينة')} · ${nf(N('staff'))} ${L('Logistics staff','موظف لوجستيات')} · ${nf(N('storekeepers'))} ${L('storekeepers and supervisors','أمين مستودع ومشرف')}</p>
+    <div class="tiles">${types}</div>
+    <div class="tiles" style="margin-top:12px">${[[has(tt.annual_rent_sar) ? money(tt.annual_rent_sar) : null, L('rent per year, before VAT','إيجار سنوي قبل الضريبة'), has(tt.leases_current) ? nf(tt.leases_current) + ' ' + L('current leases','عقد ساري') : ''],[has(tt.total_area_m2) ? nf(tt.total_area_m2) + ' m²' : null, L('total area','إجمالي المساحة'), ''],[has(tt.cctv_cameras) ? nf(tt.cctv_cameras) : null, L('CCTV cameras','كاميرا مراقبة'), has(tt.sites_with_cctv_count ?? tt.sites_with_cctv) ? nf(tt.sites_with_cctv_count ?? tt.sites_with_cctv) + ' ' + L('sites, February count','موقع، حصر فبراير') : ''],[has(tt.stock_value_sar) ? money(tt.stock_value_sar) : null, L('stock value','قيمة المخزون'), has(tt.stock_as_of) ? dt(tt.stock_as_of) : '']].filter(x => x[0]).map(x => `<div class="tile"><div class="v" style="font-size:24px">${x[0]}</div><div class="l">${x[1]}</div>${x[2] ? `<div class="n">${x[2]}</div>` : ''}</div>`).join('')}</div>
+    ${regs.length ? `<div class="split" style="margin-top:14px"><div class="panel"><h3>${L('Sites by region','المواقع حسب المنطقة')}</h3><div class="bars">${rbars}</div></div><div class="panel"><h3>${L('Staff by region','الموظفون حسب المنطقة')}</h3><div class="bars">${sbars}</div></div></div>` : ''}
+  </section>
+  ${causes ? `<section class="blk"><h2>${L('Why problems come back: three causes','ليش المشاكل ترجع: ثلاثة أسباب')}</h2><div class="causes">${causes}</div></section>` : ''}
+  <section class="blk"><h2>${L('What is on this page','محتوى الصفحة')}</h2><div class="tiles" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${links}</div></section></div>`;
+}
+
+/* ---------- warehouses ---------- */
+function siteMatch(s) { const f = S.wf, q = f.q.trim().toLowerCase();
+  if (f.region !== 'all' && s.region !== f.region) return false;
+  if (f.type !== 'all' && s.type !== f.type) return false;
+  if (f.status !== 'all' && s.status !== f.status) return false;
+  if (f.city !== 'all' && (s.city?.en || '') !== f.city) return false;
+  if (q) { const hay = [s.code, s.name?.en, s.name?.ar, s.city?.en, s.city?.ar, ...(s.projects||[]).map(p => p.code + ' ' + p.name), ...(s.staff||[]).map(p => (p.name?.en||'') + ' ' + (p.name?.ar||''))].join(' ').toLowerCase(); if (!hay.includes(q)) return false; }
+  return true; }
+function wcard(s) {
+  const p = (s.photos || [])[0], ls = s.lease || {}, inc = (s.incidents || []).length;
+  const end = has(ls.end) ? dt(ls.end) : (ls.basis === 'client_site' ? L('Client site','موقع العميل') : ls.basis === 'owned' ? L('Owned','ملك') : '–');
+  return `<button class="wcard" type="button" data-site="${h(s.code)}">
+    <div class="ph">${p ? `<img loading="lazy" src="${h(p.file)}" alt="">` : ic(TYPE[s.type]?.[2] || 'warehouse')}
+      <div class="tl">${bdg(lab(TYPE, s.type))}${s.status === 'closing' ? bdg(L('Closing','تحت الإغلاق'), 'bad') : ''}</div>
+      ${(s.photos||[]).length ? `<div class="br">${bdg(ic('image') + (s.photos.length))}</div>` : ''}</div>
+    <div class="wbody"><div><h3>${T(s.name)}</h3><p class="loc">${T(s.city)} · ${regName(s.region)} · ${h(s.code)}</p></div>
+      <dl class="mini"><div><dt>${L('Staff','الموظفون')}</dt><dd>${nf((s.staff||[]).length)}</dd></div><div><dt>${L('Area','المساحة')}</dt><dd>${has(s.area_m2?.total) ? nf(s.area_m2.total) + ' m²' : '–'}</dd></div>
+      <div><dt>${L('Rent per year','الإيجار السنوي')}</dt><dd>${money(ls.annual_rent_sar)}</dd></div><div><dt>${L('Lease ends','نهاية العقد')}</dt><dd>${end}</dd></div></dl>
+      <div class="chips">${has(s.security?.cctv_cameras) ? bdg(nf(s.security.cctv_cameras) + ' ' + L('cameras','كاميرا'), 'info') : ''}${inc ? bdg(inc + ' ' + L('incidents','حوادث'), 'warn') : ''}${ls.state === 'expired' ? bdg(L('Lease expired','العقد منتهي'), 'bad') : ls.state === 'expiring_90d' ? bdg(L('Lease ends within 90 days','العقد ينتهي خلال 90 يوم'), 'warn') : ''}${has(s.stock?.value_sar) ? bdg(L('Stock ','مخزون ') + money(s.stock.value_sar)) : ''}</div>
+    </div></button>`;
+}
+function vWarehouses() {
+  const w = D.warehouses; if (!w) return `<div class="wrap"><div class="phead"><h1>${L('Warehouses and stores','المستودعات والمخازن')}</h1></div>${empty()}</div>`;
+  const sites = w.sites || [], f = S.wf, list = sites.filter(siteMatch);
+  const cnt = (k, v) => sites.filter(s => s[k] === v).length;
+  const pill = (key, val, txt, n) => `<button class="pill" type="button" data-wf="${key}" data-val="${h(val)}" aria-pressed="${f[key] === val}">${txt}${n != null ? `<small>${n}</small>` : ''}</button>`;
+  const regIds = [...new Set(sites.map(s => s.region))].filter(Boolean);
+  const cities = [...new Set(sites.filter(s => f.region === 'all' || s.region === f.region).map(s => s.city?.en).filter(Boolean))].sort();
+  const sum = (fn) => list.reduce((a, s) => a + (Number(fn(s)) || 0), 0);
+  const groups = regIds.filter(r => list.some(s => s.region === r)).sort((a,b) => list.filter(s=>s.region===b).length - list.filter(s=>s.region===a).length);
+  const order = {central:0, project_warehouse:1, in_project_store:2, yard:3};
+  const body = groups.map(r => { const g = list.filter(s => s.region === r).sort((a,b) => (order[a.type]??9) - (order[b.type]??9) || (b.staff||[]).length - (a.staff||[]).length);
+    return `<div class="region-h"><h2>${regName(r)}</h2><span class="count"><b>${g.length}</b> ${L('sites','موقع')} · <b>${g.reduce((a,s)=>a+(s.staff||[]).length,0)}</b> ${L('staff','موظف')} · <b>${money(g.reduce((a,s)=>a+(Number(s.lease?.annual_rent_sar)||0),0))}</b> ${L('rent per year','إيجار سنوي')}</span></div><div class="grid">${g.map(wcard).join('')}</div>`; }).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Warehouses and stores','المستودعات والمخازن')}</h1><p>${L('Choose a region, city or type. Open any card for the people, the lease, the cost, the stock, the safety systems and the photos of that site.','اختر المنطقة أو المدينة أو النوع. افتح أي بطاقة عشان تشوف الموظفين والعقد والتكلفة والمخزون وأنظمة السلامة وصور الموقع.')}</p></div>
+  <div class="pills">${pill('region','all',L('All regions','كل المناطق'),sites.length)}${regIds.map(r => pill('region', r, regName(r), cnt('region', r))).join('')}</div>
+  <div class="pills" style="margin-top:8px">${pill('type','all',L('All types','كل الأنواع'))}${Object.keys(TYPE).map(k => pill('type', k, lab(TYPE,k), cnt('type',k))).join('')}${pill('status','closing',L('Closing','تحت الإغلاق'),cnt('status','closing'))}</div>
+  <div class="toolbar"><label>${L('City','المدينة')}<select id="wf-city"><option value="all">${L('All cities','كل المدن')}</option>${cities.map(c => `<option value="${h(c)}" ${f.city===c?'selected':''}>${h(lang==='ar' ? (sites.find(s=>s.city?.en===c)?.city?.ar || c) : c)}</option>`).join('')}</select></label>
+  <label>${L('Search site, project or person','بحث عن موقع أو مشروع أو موظف')}<input id="wf-q" type="search" value="${h(f.q)}"></label>
+  <span class="count"><b>${list.length}</b> ${L('sites','موقع')} · <b>${nf(sum(s => (s.staff||[]).length))}</b> ${L('staff','موظف')} · <b>${nf(sum(s => s.area_m2?.total))}</b> m² · <b>${money(sum(s => s.lease?.annual_rent_sar))}</b> ${L('rent per year','إيجار سنوي')}</span></div>
+  ${body || empty()}</div>`;
+}
+function siteSheet(code) {
+  const s = (D.warehouses?.sites || []).find(x => x.code === code); if (!s) return;
+  REG_ITEMS = REG_ITEMS; const ls = s.lease || {}, sec = s.security || {}, st = s.stock || {}, mv = s.movements || {}, a = s.area_m2 || {};
+  const photos = (s.photos || []).map(p => ({file:p.file, title:t(p.caption) || t(s.name), kind:'image'}));
+  const pidx = photos.map(reg);
+  const fact = (l, v, sm) => `<div class="fact"><dt>${l}</dt><dd>${v}${sm ? `<small>${sm}</small>` : ''}</dd></div>`;
+  const row = (l, v) => has(v) ? `<tr><td style="color:var(--muted);white-space:nowrap">${l}</td><td>${v}</td></tr>` : '';
+  const lic = x => x && (has(x.no) || has(x.expiry)) ? `${h(x.no || '')}${has(x.expiry) ? ` · ${L('expires','ينتهي')} ${dt(x.expiry)}` : ''}` : '';
+  const staff = (s.staff || []).map(p => `<tr><td>${T(p.name)}</td><td>${h(p.position || '')}</td><td>${h(p.reports_to || '')}</td><td>${p.placement === 'inferred' ? bdg(L('From project assignment','من تكليف المشروع')) : bdg(L('Confirmed','مؤكد'),'ok')}</td></tr>`).join('');
+  const inc = (s.incidents || []).map(i => `<tr><td style="white-space:nowrap">${dt(i.date)}</td><td>${bdg(h(i.type), i.type === 'theft' ? 'bad' : 'warn')}</td><td>${T(i.title)}</td><td class="num">${has(i.value_sar) ? money(i.value_sar) : '–'}</td><td>${T(i.status)}</td></tr>`).join('');
+  const docs = (s.docs || []).map(d => `<button class="ev" type="button" data-open="${reg({file:d.file, title:t(d.title), kind:kindOf(d.file)})}">${ic('file')}<span><b>${T(d.title)}</b><small>${h(d.kind || '')}${has(d.date) ? ' · ' + dt(d.date) : ''}</small></span></button>`).join('');
+  const hist = (ls.history || []).map(x => `<tr><td>${h(x.contract_no || '')}</td><td>${dt(x.start)}</td><td>${dt(x.end)}</td><td class="num">${money(x.annual_rent_sar)}</td></tr>`).join('');
+  const costs = (s.costs?.items || []).map(x => `<tr><td>${T(x.type)}</td><td>${h(x.year || '')}</td><td class="num">${money(x.annual_sar)}</td></tr>`).join('');
+  const sect = (title, body) => body ? `<section><h3 class="s">${title}</h3>${body}</section>` : '';
+  const html = `<div class="ov" data-close="sheet"><div class="sheet" role="dialog" aria-modal="true" aria-label="${T(s.name)}">
+    <header><div><h2>${T(s.name)}</h2><div class="sub">${lab(TYPE, s.type)} · ${T(s.city)} · ${regName(s.region)} · ${h(s.code)}${s.status === 'closing' ? ' · ' + L('Closing','تحت الإغلاق') + (has(s.closing_target) ? ' ' + dt(s.closing_target) : '') : ''}</div></div><button class="x" type="button" data-close="sheet" aria-label="Close">×</button></header>
+    <div class="body">
+    ${photos.length ? `<div class="gal">${photos.map((p, i) => `<button type="button" data-open="${pidx[i]}" data-set="${pidx.join(',')}"><img loading="lazy" src="${h(p.file)}" alt="${h(p.title)}"></button>`).join('')}</div>` : ''}
+    <div class="facts">
+      ${fact(L('Staff','الموظفون'), nf((s.staff||[]).length))}
+      ${fact(L('Total area','المساحة'), has(a.total) ? nf(a.total) + ' m²' : '–', [has(a.covered) ? L('covered ','مغطى ') + nf(a.covered) : '', has(a.open) ? L('open ','مفتوح ') + nf(a.open) : ''].filter(Boolean).join(' · '))}
+      ${fact(L('Occupancy','نسبة الإشغال'), has(s.occupancy_pct) ? nf(s.occupancy_pct) + '%' : '–', has(s.occupancy_date) ? dt(s.occupancy_date) : '')}
+      ${fact(L('Rent per year','الإيجار السنوي'), money(ls.annual_rent_sar), L('before VAT','قبل الضريبة'))}
+      ${fact(L('Lease ends','نهاية العقد'), has(ls.end) ? dt(ls.end) : '–', has(ls.months_remaining) ? nf(ls.months_remaining, 1) + ' ' + L('months left','شهر متبقي') : '')}
+      ${fact(L('Stock value','قيمة المخزون'), money(st.value_sar), has(st.as_of) ? dt(st.as_of) : '')}
+      ${fact(L('CCTV cameras','كاميرات المراقبة'), has(sec.cctv_cameras) ? nf(sec.cctv_cameras) : '–')}
+      ${fact(L('Incidents','الحوادث'), nf((s.incidents||[]).length), L('since 24 Sep 2025','منذ 24 سبتمبر 2025'))}
+    </div>
+    ${has(s.highlights) ? sect(L('What to know','أهم ما يُقال'), `<ul class="ticks">${s.highlights.map(x => `<li>${T(x)}</li>`).join('')}</ul>`) : ''}
+    ${sect(L('People at this site','موظفو الموقع'), staff ? `<div class="tw"><table><thead><tr><th>${L('Name','الاسم')}</th><th>${L('Position','الوظيفة')}</th><th>${L('Reports to','يتبع لـ')}</th><th>${L('Placement','التكليف')}</th></tr></thead><tbody>${staff}</tbody></table></div>` : `<p class="sub">${L('No Logistics staff mapped to this site.','ما فيه موظف لوجستيات مربوط بهذا الموقع.')}</p>`)}
+    ${sect(L('Lease and cost','العقد والتكلفة'), `<div class="tw"><table><tbody>
+      ${row(L('Basis','الأساس'), ({leased:L('Leased','مستأجر'), owned:L('Owned','ملك'), client_site:L('Inside the client site','داخل موقع العميل')})[ls.basis] || '')}
+      ${row(L('Landlord','المؤجر'), h(ls.landlord || ''))}${row(L('Contract no.','رقم العقد'), h(ls.contract_no || ''))}
+      ${row(L('Start','البداية'), has(ls.start) ? dt(ls.start) : '')}${row(L('End','النهاية'), has(ls.end) ? dt(ls.end) : '')}
+      ${row(L('Duration','المدة'), has(ls.duration_months) ? nf(ls.duration_months) + ' ' + L('months','شهر') : '')}
+      ${row(L('Annual rent before VAT','الإيجار السنوي قبل الضريبة'), has(ls.annual_rent_sar) ? money(ls.annual_rent_sar) : '')}
+      ${row(L('Projects served','المشاريع المخدومة'), (s.projects || []).map(p => h([p.code, p.name].filter(Boolean).join(' '))).join('<br>'))}
+      </tbody></table></div>${has(ls.file) ? `<div style="margin-top:10px">${openBtn(ls.file, t(s.name) + ' · ' + L('lease','العقد'), L('Open the contract','فتح العقد'))}</div>` : ''}
+      ${hist ? `<p class="sub" style="margin:12px 0 6px">${L('Earlier terms','المدد السابقة')}</p><div class="tw"><table><thead><tr><th>${L('Contract','العقد')}</th><th>${L('Start','البداية')}</th><th>${L('End','النهاية')}</th><th class="num">${L('Rent per year','الإيجار السنوي')}</th></tr></thead><tbody>${hist}</tbody></table></div>` : ''}
+      ${costs ? `<p class="sub" style="margin:12px 0 6px">${L('Cost items','بنود التكلفة')}</p><div class="tw"><table><tbody>${costs}</tbody></table></div>` : ''}`)}
+    ${sect(L('Stock and movements','المخزون والحركات'), (has(st.value_sar) || has(st.lines) || has(mv.receipts) || has(mv.transfers_out) || has(st.note)) ? `<div class="tw"><table><tbody>
+      ${row(L('Stock value','قيمة المخزون'), has(st.value_sar) ? money(st.value_sar) : '')}${row(L('Stock lines','عدد الأصناف'), has(st.lines) ? nf(st.lines) : '')}
+      ${row(L('Period','الفترة'), h(mv.period || ''))}${row(L('Receipts','الاستلامات'), has(mv.receipts) ? nf(mv.receipts) : '')}${row(L('Issues','الصرف'), has(mv.issues) ? nf(mv.issues) : '')}
+      ${row(L('Transfers in','تحويلات واردة'), has(mv.transfers_in) ? nf(mv.transfers_in) : '')}${row(L('Transfers out','تحويلات صادرة'), has(mv.transfers_out) ? nf(mv.transfers_out) : '')}
+      ${row(L('Last movement','آخر حركة'), has(mv.last_movement) ? dt(mv.last_movement) : '')}${row(L('Note','ملاحظة'), T(st.note))}</tbody></table></div>` : '')}
+    ${sect(L('Security and safety','الأمن والسلامة'), (has(sec.cctv_cameras) || has(sec.cctv_state) || has(sec.fire_system) || has(sec.guards) || lic(sec.civil_defence) || lic(sec.baladi)) ? `<div class="tw"><table><tbody>
+      ${row(L('CCTV','كاميرات المراقبة'), [has(sec.cctv_cameras) ? nf(sec.cctv_cameras) + ' ' + L('cameras','كاميرا') : '', T(sec.cctv_state)].filter(Boolean).join(' · '))}
+      ${row(L('Guards','الحراسات'), T(sec.guards))}${row(L('Fire system','نظام الحريق'), [T(sec.fire_system), has(sec.fire_rounds_2026) ? L('Rounds 2026: ','جولات 2026: ') + h(sec.fire_rounds_2026) : ''].filter(Boolean).join(' · '))}
+      ${row(L('Civil Defence licence','رخصة الدفاع المدني'), lic(sec.civil_defence))}${row(L('Balady licence','رخصة البلدية'), lic(sec.baladi))}${row(L('Insurance','التأمين'), T(sec.insurance))}</tbody></table></div>` : '')}
+    ${sect(L('Incidents since 24 September 2025','الحوادث منذ 24 سبتمبر 2025'), inc ? `<div class="tw"><table><thead><tr><th>${L('Date','التاريخ')}</th><th>${L('Type','النوع')}</th><th>${L('What happened','ما حدث')}</th><th class="num">${L('Documented value','القيمة الموثقة')}</th><th>${L('Status','الحالة')}</th></tr></thead><tbody>${inc}</tbody></table></div>` : '')}
+    ${sect(L('Documents','المستندات'), docs ? `<div class="evs">${docs}</div>` : '')}
+    ${has(s.open_questions) ? sect(L('Open points','نقاط مفتوحة'), `<ul class="ticks open">${s.open_questions.map(x => `<li>${T(x)}</li>`).join('')}</ul>`) : ''}
+    </div></div></div>`;
+  $('#sheet-host').innerHTML = html; document.body.style.overflow = 'hidden';
+}
+
+/* ---------- evidence ---------- */
+function evCards(ids) {
+  const all = D.ceo?.evidence || [], items = (ids || []).map(id => all.find(e => e.id === id)).filter(Boolean);
+  if (!items.length) return '';
+  const idx = items.map(e => reg({file:e.file, title:t(e.title), kind: e.email && !has(e.file) ? 'email' : (has(e.file) ? kindOf(e.file) : 'email'), email:e.email, date:e.date}));
+  return `<div class="evs">${items.map((e, i) => { const k = REG_ITEMS[idx[i]].kind;
+    return `<button class="ev" type="button" data-open="${idx[i]}" data-set="${idx.join(',')}">${k === 'image' ? `<img class="thumb" loading="lazy" src="${h(e.file)}" alt="">` : ic(k === 'email' ? 'mail' : 'file')}<span><b>${T(e.title)}</b><small>${k === 'email' ? L('Email','إيميل') : k === 'pdf' ? L('Document','مستند') : L('Photo','صورة')}${has(e.date) ? ' · ' + dt(e.date) : ''}</small></span></button>`; }).join('')}</div>`;
+}
+
+/* ---------- CEO points ---------- */
+function vCeo() {
+  const c = D.ceo; if (!c) return `<div class="wrap"><div class="phead"><h1>${L('The seven points','النقاط السبع')}</h1></div>${empty()}</div>`;
+  const secs = c.sections || [];
+  const pills = secs.map(s => `<button class="pill" type="button" data-ceo="${h(s.n)}" aria-pressed="${S.ceo === String(s.n)}">${h(s.n)}. ${T(s.title)}</button>`).join('')
+    + `<button class="pill" type="button" data-ceo="did" aria-pressed="${S.ceo === 'did'}">${L('What we did','وش سوينا')}</button><button class="pill" type="button" data-ceo="audit" aria-pressed="${S.ceo === 'audit'}">${L('Internal audit','التدقيق الداخلي')}</button>`;
+  let body = '';
+  if (S.ceo === 'did') {
+    body = `<section class="blk"><h2>${L('What the department did since 24 September 2025','ما أنجزه القسم منذ 24 سبتمبر 2025')}</h2><div class="docs">${(c.achievements || []).map(a => `<div class="doc"><div class="hd"><span class="code">${dt(a.date)}</span>${has(a.metric) ? bdg(h(a.metric), 'ok') : ''}</div><h3>${T(a.title)}</h3><p class="note">${T(a.detail)}</p>${evCards(a.evidence)}</div>`).join('')}</div></section>
+      ${has(c.timeline) ? `<section class="blk"><h2>${L('Timeline','التسلسل الزمني')}</h2><div class="tl">${c.timeline.map(e => `<div><time>${dt(e.date)}</time>${T(e.text)}</div>`).join('')}</div></section>` : ''}`;
+  } else if (S.ceo === 'audit') {
+    const a = c.audit || {};
+    body = `<section class="blk"><h2>${L('Internal audit','التدقيق الداخلي')} ${h(a.code || '')}</h2><p class="answer">${T(a.state)}</p>
+      <div class="tw" style="margin-top:14px"><table><thead><tr><th>#</th><th>${L('Finding','الملاحظة')}</th><th>${L('Rating','التصنيف')}</th><th>${L('Done since Sep 2025','ما تم منذ سبتمبر 2025')}</th><th>${L('Still open','ما زال مفتوح')}</th></tr></thead><tbody>
+      ${(a.findings || []).map(f => `<tr><td>${h(f.n)}</td><td>${T(f.title)}</td><td>${bdg(h(f.rating || ''), /high/i.test(f.rating || '') ? 'bad' : 'warn')}</td><td>${T(f.done)}</td><td>${T(f.open)}</td></tr>`).join('')}</tbody></table></div></section>`;
+  } else {
+    const s = secs.find(x => String(x.n) === S.ceo) || secs[0];
+    if (s) {
+      const tb = s.table && has(s.table.rows) ? `<div class="tw"><table><thead><tr>${s.table.columns.map(x => `<th>${T(x)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r => `<tr>${r.map(x => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
+      const dr = c.decision_rights, isAcc = /account/i.test(s.id || '') || String(s.n) === '7';
+      body = `<section class="blk"><h2>${h(s.n)}. ${T(s.title)}</h2>${has(s.asked) ? `<p class="asked">${L('Asked: ','المطلوب: ')}${T(s.asked)}</p>` : ''}<p class="answer">${T(s.answer)}</p>
+        <div class="tiles" style="margin-top:16px">${(s.numbers || []).map(x => `<div class="tile"><div class="v">${T(x.value)}</div><div class="l">${T(x.label)}</div>${x.confirm ? `<div class="n">${L('Documented, to be confirmed','موثّق وينتظر التأكيد')}</div>` : ''}</div>`).join('')}</div></section>
+        <section class="blk"><div class="split"><div class="panel"><h3>${L('What we did','وش سوينا')}</h3><ul class="ticks done">${(s.done || []).map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div class="panel"><h3>${L('Still open, and who decides','المفتوح، ومن بيده القرار')}</h3><ul class="ticks open">${(s.open || []).map(x => `<li>${T(x)}</li>`).join('')}</ul></div></div></section>
+        ${s.example ? `<section class="blk"><div class="example"><h3>${L('Example: ','مثال: ')}${T(s.example.title)}</h3><p>${T(s.example.text)}</p></div>${has(s.example.evidence) ? `<div style="margin-top:10px">${evCards(s.example.evidence)}</div>` : ''}</section>` : ''}
+        ${tb ? `<section class="blk"><h2>${L('The detail','التفصيل')}</h2>${tb}</section>` : ''}
+        ${isAcc && dr ? `<section class="blk"><h2>${L('Decision rights and response time','صلاحيات القرار ومدة الرد')}</h2><p style="max-width:80ch">${T(dr.text)}</p>
+          ${dr.summary ? `<div class="tiles" style="margin:14px 0">${[['requests',L('requests raised to management','طلب مرفوع للإدارة')],['approved',L('approved','تمت الموافقة')],['partial',L('partly answered','رد جزئي')],['no_answer',L('no documented answer','بدون رد موثق')],['rejected',L('rejected','مرفوض')]].map(x => `<div class="tile"><div class="v">${nf(dr.summary[x[0]])}</div><div class="l">${x[1]}</div></div>`).join('')}</div>` : ''}
+          <div class="tw"><table><thead><tr><th>${L('Topic','الموضوع')}</th><th>${L('Decision with','القرار عند')}</th><th>${L('First asked','أول طلب')}</th><th>${L('Answered','تاريخ الرد')}</th><th class="num">${L('Days open','أيام مفتوح')}</th><th class="num">${L('Reminders','تذكيرات')}</th><th>${L('State','الحالة')}</th><th></th></tr></thead><tbody>
+          ${(dr.rows || []).map(r => `<tr><td>${T(r.topic)}</td><td>${T(r.decision_owner)}</td><td style="white-space:nowrap">${dt(r.first_asked)}</td><td style="white-space:nowrap">${has(r.answered) ? dt(r.answered) : bdg(L('No answer','بدون رد'), 'bad')}</td><td class="num">${nf(r.days_open)}</td><td class="num">${nf(r.reminders)}</td><td>${T(r.state)}</td><td>${has(r.evidence) ? evBtn(r.evidence) : ''}</td></tr>`).join('')}</tbody></table></div>
+          ${has(dr.asks) ? `<div class="panel" style="margin-top:14px"><h3>${L('What would fix it','الحل المطلوب')}</h3><ul class="ticks">${dr.asks.map(x => `<li>${T(x)}</li>`).join('')}</ul></div>` : ''}</section>` : ''}
+        ${has(s.evidence) ? `<section class="blk"><h2>${L('Evidence','الأدلة')}</h2>${evCards(s.evidence)}</section>` : ''}`;
+    }
+  }
+  return `<div class="wrap"><div class="phead"><h1>${L('The seven points you asked for','النقاط السبع المطلوبة')}</h1></div><div class="pills">${pills}</div>${body}</div>`;
+}
+function evBtn(ids) { const all = D.ceo?.evidence || [], items = ids.map(id => all.find(e => e.id === id)).filter(Boolean); if (!items.length) return '';
+  const idx = items.map(e => reg({file:e.file, title:t(e.title), kind: has(e.file) ? kindOf(e.file) : 'email', email:e.email, date:e.date}));
+  return `<button class="btn" type="button" data-open="${idx[0]}" data-set="${idx.join(',')}">${ic('file')}${items.length}</button>`; }
+
+/* ---------- documents ---------- */
+function vDocs() {
+  const d = D.documents; if (!d) return `<div class="wrap"><div class="phead"><h1>${L('SOPs, policies and forms','الإجراءات والسياسات والنماذج')}</h1></div>${empty()}</div>`;
+  const docs = d.documents || [], f = S.df, q = f.q.trim().toLowerCase();
+  const list = docs.filter(x => (f.status === 'all' || x.status === f.status) && (f.group === 'all' || x.group === f.group) && (!q || [x.code, x.title?.en, x.title?.ar, x.note?.en, x.note?.ar].join(' ').toLowerCase().includes(q)));
+  const pills = `<button class="pill" type="button" data-df="status" data-val="all" aria-pressed="${f.status === 'all'}">${L('All','الكل')}<small>${docs.length}</small></button>` + Object.keys(DST).filter(k => docs.some(x => x.status === k)).map(k => `<button class="pill" type="button" data-df="status" data-val="${k}" aria-pressed="${f.status === k}">${lab(DST,k)}<small>${docs.filter(x => x.status === k).length}</small></button>`).join('');
+  const card = x => { const s = DST[x.status] || [x.status, x.status, '']; const c = x.circulated || {};
+    return `<div class="doc"><div class="hd"><span class="code">${h(x.code || '')}${has(x.rev) ? ' · Rev ' + h(x.rev) : ''}</span>${bdg(L(s[0], s[1]), s[2])}</div><h3>${T(x.title)}</h3>
+      ${has(x.governs) ? `<p class="sub">${T(x.governs)}</p>` : ''}${has(x.note) ? `<p class="note">${T(x.note)}</p>` : ''}
+      <div class="meta">${has(x.created) ? `<span>${L('Created','تاريخ الإنشاء')}: ${dt(x.created)}</span>` : ''}${has(x.prepared_by) ? `<span>${L('Prepared by','أعدّه')}: ${h(x.prepared_by)}</span>` : ''}${has(x.approved_by) ? `<span>${L('Approved by','اعتمده')}: ${h(x.approved_by)}${has(x.approved_on) ? ' · ' + dt(x.approved_on) : ''}</span>` : ''}${has(c.on) ? `<span>${L('Circulated','عُمّم')}: ${dt(c.on)}${has(c.by) ? ' · ' + h(c.by) : ''}</span>` : ''}${has(x.used_in_practice) && x.used_in_practice !== 'unknown' ? `<span>${L('Used in practice','مستخدم فعلياً')}: ${({yes:L('yes','نعم'), partly:L('partly','جزئياً'), no:L('no','لا')})[x.used_in_practice] || h(x.used_in_practice)}</span>` : ''}</div>
+      ${openBtn(x.file, t(x.title), L('Open the document','فتح المستند'))}</div>`; };
+  const groups = (d.groups || []).filter(g => list.some(x => x.group === g.id));
+  const body = groups.length ? groups.map(g => `<div class="region-h"><h2>${T(g.name)}</h2><span class="count"><b>${list.filter(x => x.group === g.id).length}</b></span></div><div class="docs">${list.filter(x => x.group === g.id).map(card).join('')}</div>`).join('') + (list.some(x => !groups.find(g => g.id === x.group)) ? `<div class="docs" style="margin-top:16px">${list.filter(x => !groups.find(g => g.id === x.group)).map(card).join('')}</div>` : '') : `<div class="docs">${list.map(card).join('')}</div>`;
+  return `<div class="wrap"><div class="phead"><h1>${L('SOPs, policies and forms','الإجراءات والسياسات والنماذج')}</h1><p>${L('Every document that governs stores and warehouses, with its real status: signed, approved by email, used without signature, draft or proposed.','كل مستند يحكم المخازن والمستودعات مع حالته الفعلية: موقّع، أو معتمد بالإيميل، أو مستخدم بدون توقيع، أو مسودة، أو مقترح.')}</p></div>
+  <div class="pills">${pills}</div>
+  <div class="toolbar"><label>${L('Search code or title','بحث بالرمز أو العنوان')}<input id="df-q" type="search" value="${h(f.q)}"></label><span class="count"><b>${list.length}</b> ${L('documents','مستند')}</span></div>
+  ${body || empty()}
+  ${has(d.timeline) ? `<section class="blk"><h2>${L('How the documents came about','تسلسل صدور المستندات')}</h2><div class="tl">${d.timeline.map(e => `<div><time>${dt(e.date)}</time>${T(e.text)}</div>`).join('')}</div></section>` : ''}</div>`;
+}
+
+/* ---------- reports ---------- */
+function vReports() {
+  const r = D.reports; if (!r) return `<div class="wrap"><div class="phead"><h1>${L('Reports, SLA and KPIs','التقارير واتفاقية الخدمة والمؤشرات')}</h1></div>${empty()}</div>`;
+  const req = r.required || [], f = S.rf, list = req.filter(x => f.status === 'all' || x.status === f.status);
+  const pills = `<button class="pill" type="button" data-rf="all" aria-pressed="${f.status === 'all'}">${L('All','الكل')}<small>${req.length}</small></button>` + Object.keys(RST).filter(k => req.some(x => x.status === k)).map(k => `<button class="pill" type="button" data-rf="${k}" aria-pressed="${f.status === k}">${lab(RST,k)}<small>${req.filter(x => x.status === k).length}</small></button>`).join('');
+  const rows = Object.keys(FREQ).filter(k => list.some(x => x.frequency === k)).map(k => `<tr class="grp"><td colspan="6">${lab(FREQ,k)}</td></tr>` + list.filter(x => x.frequency === k).map(x => { const s = RST[x.status] || [x.status, x.status, ''];
+    return `<tr><td><b style="font-weight:500">${T(x.name)}</b><div class="sub">${T(x.audience_role) ? L('For: ','إلى: ') + T(x.audience_role) : ''}</div></td><td>${h(x.required_by?.doc || '')}${has(x.required_by?.clause) ? `<div class="sub">${h(x.required_by.clause)}</div>` : ''}</td><td>${bdg(L(s[0], s[1]), s[2])}${has(x.last_delivered) ? `<div class="sub">${L('Last: ','آخر تسليم: ')}${dt(x.last_delivered)}</div>` : ''}</td><td>${T(x.evidence)}</td><td>${T(x.gap)}${has(x.blocker_role) ? `<div class="sub">${L('Depends on: ','يعتمد على: ')}${T(x.blocker_role)}</div>` : ''}</td><td>${openBtn(x.sample, t(x.name), L('Sample','نموذج'))}</td></tr>`; }).join('')).join('');
+  const other = list.filter(x => !FREQ[x.frequency]);
+  const sla = (r.sla_kpis || []).map(x => `<tr><td>${T(x.service)}</td><td>${T(x.target)}</td><td>${x.measured ? bdg(L('Measured','يُقاس'), 'ok') : bdg(L('Not measured yet','لا يُقاس بعد'), 'warn')}</td><td>${T(x.actual)}</td><td>${T(x.note)}</td></tr>`).join('');
+  const kpAll = r.kpis || [], kp = (S.kpiAll ? kpAll : kpAll.slice(0, 15)).map(x => `<tr><td>${T(x.name)}<div class="sub">${T(x.definition)}</div></td><td>${h(x.target ?? '')}</td><td>${has(x.actual) ? h(x.actual) : '–'}</td><td>${h(x.period ?? '')}</td></tr>`).join('');
+  const dash = (r.dashboards || []).map(x => `<div class="doc"><div class="hd"><h3>${T(x.name)}</h3>${bdg(({live:L('Live','يعمل'), built:L('Built','مبني'), planned:L('Planned','مخطط')})[x.state] || h(x.state || ''), x.state === 'live' ? 'ok' : x.state === 'built' ? 'info' : '')}</div><p class="note">${T(x.what)}</p><div class="meta"><span>${T(x.audience)}</span></div>${openBtn(x.image, t(x.name), L('View','عرض'))}</div>`).join('');
+  const sm = r.summary || {};
+  return `<div class="wrap"><div class="phead"><h1>${L('Reports, SLA and KPIs','التقارير واتفاقية الخدمة والمؤشرات')}</h1><p>${L('Everything the signed documents and management require from Logistics, how often, and what is delivered today.','كل ما تطلبه المستندات الموقّعة والإدارة من اللوجستيات، ودوريته، وما يُسلَّم اليوم.')}</p></div>
+  <div class="tiles">${[[req.length, L('requirements tracked, clause by clause','متطلب نتابعه بنداً بنداً')],[req.filter(q => q.status === 'delivered' || q.status === 'partly').length, L('in place or running','مطبّق أو يُنفَّذ')],[req.filter(q => q.status === 'not_started' || q.status === 'blocked').length, L('not started','لم يبدأ')],[req.filter(q => has(q.blocker_role)).length, L('depend on another department','تعتمد على جهة أخرى')],[req.filter(q => has(q.sample)).length, L('with a sample to open','معها نموذج يُفتح')]].map(x => `<div class="tile"><div class="v">${nf(x[0])}</div><div class="l">${x[1]}</div></div>`).join('')}</div>
+  <section class="blk"><h2>${L('What is required and what is delivered','المطلوب والمُسلَّم')}</h2><div class="pills" style="margin-bottom:12px">${pills}</div>
+  <div class="tw"><table><thead><tr><th>${L('Report or review','التقرير أو المراجعة')}</th><th>${L('Required by','مطلوب بموجب')}</th><th>${L('Status','الحالة')}</th><th>${L('What exists','الموجود')}</th><th>${L('Gap','الفجوة')}</th><th></th></tr></thead><tbody>${rows}${other.map(x => `<tr><td>${T(x.name)}</td><td>${h(x.required_by?.doc || '')}</td><td>${lab(RST, x.status)}</td><td>${T(x.evidence)}</td><td>${T(x.gap)}</td><td>${openBtn(x.sample, t(x.name), L('Sample','نموذج'))}</td></tr>`).join('')}</tbody></table></div></section>
+  ${sla ? `<section class="blk"><h2>${L('Service level agreement: targets','اتفاقية مستوى الخدمة: المستهدفات')}</h2><div class="tw"><table><thead><tr><th>${L('Service','الخدمة')}</th><th>${L('Target','المستهدف')}</th><th>${L('Measured','القياس')}</th><th>${L('Actual','الفعلي')}</th><th>${L('Note','ملاحظة')}</th></tr></thead><tbody>${sla}</tbody></table></div></section>` : ''}
+  ${kp ? `<section class="blk"><h2>${L('Department KPIs','مؤشرات القسم')}</h2><div class="tw"><table><thead><tr><th>${L('KPI','المؤشر')}</th><th>${L('Target','المستهدف')}</th><th>${L('Actual','الفعلي')}</th><th>${L('Period','الفترة')}</th></tr></thead><tbody>${kp}</tbody></table></div>${kpAll.length > 15 ? `<button class="btn" type="button" data-kpi="1" style="margin-top:10px">${S.kpiAll ? L('Show fewer','عرض أقل') : L('Show all ','عرض الكل ') + (S.kpiAll ? '' : kpAll.length)}</button>` : ''}</section>` : ''}
+  ${dash ? `<section class="blk"><h2>${L('Dashboards','لوحات المتابعة')}</h2><div class="docs">${dash}</div></section>` : ''}</div>`;
+}
+
+/* ---------- processes ---------- */
+function vProc() {
+  const p = D.processes; if (!p) return `<div class="wrap"><div class="phead"><h1>${L('Process maps','خرائط العمليات')}</h1></div>${empty()}</div>`;
+  const ps = p.processes || []; if (!S.proc || !ps.find(x => x.id === S.proc)) S.proc = ps[0]?.id;
+  const x = ps.find(q => q.id === S.proc); if (!x) return empty();
+  const lanes = Object.fromEntries((p.lanes || []).map(l => [l.id, l.name]));
+  const steps = (x.steps || []).map(s => `<tr><td>${h(s.n)}</td><td>${T(lanes[s.lane] || s.lane)}</td><td>${T(s.text)}${s.breaks ? ' ' + bdg(L('Breaks here','يتعطل هنا'), 'bad') : ''}</td><td>${h(s.form || '')}</td><td>${h(s.system || '')}</td><td>${T(s.time_limit)}</td></tr>`).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Process maps','خرائط العمليات')}</h1><p>${L('How each process should run under the approved documents, how it runs today, and where it breaks.','كيف تمشي كل عملية حسب المستندات المعتمدة، وكيف تمشي اليوم، وأين تتعطل.')}</p></div>
+  <div class="pills">${ps.map(q => `<button class="pill" type="button" data-proc="${h(q.id)}" aria-pressed="${q.id === S.proc}">${T(q.name)}</button>`).join('')}</div>
+  <section class="blk"><h2>${T(x.name)}</h2><p class="answer">${T(x.explain)}</p>
+    <div class="chips" style="margin-top:12px">${(x.governed_by || []).map(g => { const s = DST[g.status] || [g.status, g.status, '']; return bdg(h(g.code || g.title || '') + ' · ' + L(s[0], s[1]), s[2]); }).join('')}</div></section>
+  <section class="blk"><div class="flow" id="flow" data-svg="${h(t(x.svg) || '')}"><p class="sub" style="padding:20px">${L('Loading the map…','جاري تحميل الخريطة…')}</p></div></section>
+  <section class="blk"><div class="split">
+    <div class="panel"><h3>${L('Where it breaks in practice','أين يتعطل في الواقع')}</h3><ul class="ticks open">${(x.in_practice || []).map(g => `<li><b style="font-weight:500">${has(g.step) ? L('Step ','الخطوة ') + h(g.step) + ': ' : ''}${T(g.gap)}</b><br>${T(g.effect)}${has(g.evidence) ? `<br><span class="sub">${T(g.evidence)}</span>` : ''}</li>`).join('')}</ul></div>
+    <div class="panel"><h3>${L('The fix','الحل')}</h3><ul class="ticks done">${(x.fix || []).map(g => `<li>${T(g)}</li>`).join('')}</ul>${has(x.numbers) ? `<div class="kv">${x.numbers.map(n => `<span><b>${T(n.value)}</b> ${T(n.label)}</span>`).join('')}</div>` : ''}</div></div></section>
+  ${steps ? `<section class="blk"><h2>${L('Step by step','خطوة بخطوة')}</h2><div class="tw"><table><thead><tr><th>#</th><th>${L('Who','من')}</th><th>${L('Step','الخطوة')}</th><th>${L('Form','النموذج')}</th><th>${L('System','النظام')}</th><th>${L('Time limit','المدة')}</th></tr></thead><tbody>${steps}</tbody></table></div></section>` : ''}</div>`;
+}
+async function loadFlow() { const el = $('#flow'); if (!el) return; const f = el.dataset.svg; if (!f) { el.innerHTML = ''; el.hidden = true; return; }
+  try { const r = await fetch(f); if (!r.ok) throw 0; const txt = await r.text(); const doc = new DOMParser().parseFromString(txt, 'image/svg+xml'); const svg = doc.documentElement;
+    if (svg.nodeName !== 'svg') throw 0; svg.querySelectorAll('script,foreignObject').forEach(n => n.remove()); svg.removeAttribute('width'); svg.removeAttribute('height');
+    const vb = (svg.getAttribute('viewBox') || '').split(/\s+/).map(Number); if (vb[2]) svg.style.width = Math.max(900, vb[2]) + 'px';
+    el.innerHTML = ''; el.appendChild(document.importNode(svg, true)); } catch (e) { el.innerHTML = `<p class="sub" style="padding:20px">${L('The map could not be loaded.','تعذر تحميل الخريطة.')}</p>`; } }
+
+/* ---------- plan ---------- */
+function vPlan() {
+  const c = D.ceo; if (!c) return `<div class="wrap"><div class="phead"><h1>${L('Action plan','خطة العمل')}</h1></div>${empty()}</div>`;
+  const rows = (c.action_plan || []).map((x, i) => `<tr><td>${i + 1}</td><td>${T(x.issue)}</td><td>${T(x.root_cause)}</td><td>${T(x.owner)}</td><td>${T(x.action)}${x.needs_decision ? '<br>' + bdg(L('Needs a decision','يحتاج قرار'), 'hl') : ''}</td><td style="white-space:nowrap">${dt(x.due)}</td><td>${T(x.measure)}</td><td>${T(x.verified_by)}</td></tr>`).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Action plan and decisions requested','خطة العمل والقرارات المطلوبة')}</h1></div>
+  <section class="blk"><h2>${L('Decisions requested from the CEO','القرارات المطلوبة من الرئيس التنفيذي')}</h2><div class="causes">${(c.decisions || []).map(d => `<div class="decision"><div class="sub">${L('Decision','قرار')} ${h(d.n)}</div><h3>${T(d.title)}</h3><p>${T(d.why)}</p>${has(d.effect) ? `<p class="sub" style="margin-top:6px">${L('Effect: ','الأثر: ')}${T(d.effect)}</p>` : ''}</div>`).join('')}</div></section>
+  <section class="blk"><h2>${L('Action plan','خطة العمل')}</h2><div class="tw"><table><thead><tr><th>#</th><th>${L('Issue','المشكلة')}</th><th>${L('Root cause','السبب الجذري')}</th><th>${L('Owner','المسؤول')}</th><th>${L('Action','الإجراء')}</th><th>${L('Due','الموعد')}</th><th>${L('Success measure','مقياس النجاح')}</th><th>${L('Verified by','يتحقق')}</th></tr></thead><tbody>${rows}</tbody></table></div></section></div>`;
+}
+
+/* ---------- viewer ---------- */
+let VW = {set:[], i:0};
+function openViewer(idx, set) { VW = {set: set && set.length ? set : [idx], i: 0}; VW.i = Math.max(0, VW.set.indexOf(idx)); drawViewer(); }
+function drawViewer() {
+  const it = REG_ITEMS[VW.set[VW.i]]; if (!it) return; const many = VW.set.length > 1;
+  $('#viewer-host').innerHTML = `<div class="ov vw" data-close="viewer"><div class="sheet" role="dialog" aria-modal="true"><header><div style="min-width:0"><h2 style="font-size:17px;overflow-wrap:anywhere">${h(it.title || '')}</h2>${has(it.date) ? `<div class="sub">${dt(it.date)}</div>` : ''}</div>
+    <div class="navb">${many ? `<button type="button" data-vw="-1" aria-label="Previous">‹</button><span>${VW.i + 1} / ${VW.set.length}</span><button type="button" data-vw="1" aria-label="Next">›</button>` : ''}${has(it.file) ? `<a href="${h(it.file)}" target="_blank" rel="noopener" style="color:#fff;font-size:14px">${L('Open in a new tab','فتح في تبويب')}</a>` : ''}<button type="button" data-close="viewer" aria-label="Close">×</button></div></header>
+    <div class="body"><div class="stage" id="stage"></div></div></div></div>`;
+  document.body.style.overflow = 'hidden'; const st = $('#stage');
+  if (it.kind === 'image') st.innerHTML = `<img class="full" src="${h(it.file)}" alt="${h(it.title || '')}">`;
+  else if (it.kind === 'email' && it.email) { const e = it.email; st.innerHTML = `<div class="mail"><dl><dt>${L('From','من')}</dt><dd>${h(e.from || '')}</dd><dt>${L('To','إلى')}</dt><dd>${h(e.to || '')}</dd>${has(e.cc) ? `<dt>${L('Cc','نسخة')}</dt><dd>${h(e.cc)}</dd>` : ''}<dt>${L('Date','التاريخ')}</dt><dd>${h(e.date || '')}</dd><dt>${L('Subject','الموضوع')}</dt><dd><b>${h(e.subject || '')}</b></dd></dl><pre dir="auto">${h(e.body || '')}</pre></div>`; }
+  else if (it.kind === 'pdf') renderPdf(it.file, st);
+  else st.innerHTML = `<p class="msg">${L('This file opens in a new tab.','هذا الملف يفتح في تبويب جديد.')}</p>`;
+}
+let pdfReady = null;
+function loadScript(src) { return new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
+function pdfLib() { if (!pdfReady) pdfReady = loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js').then(() => loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js')).then(() => window.pdfjsLib); return pdfReady; }
+async function renderPdf(file, st) {
+  st.innerHTML = `<p class="msg">${L('Opening the document…','جاري فتح المستند…')}</p>`; const token = VW.set[VW.i] + ':' + VW.i;
+  try { const lib = await pdfLib(); const buf = await (await fetch(file)).arrayBuffer(); const pdf = await lib.getDocument({data: buf, isEvalSupported: false}).promise;
+    if (!$('#stage') || token !== VW.set[VW.i] + ':' + VW.i) return; st.innerHTML = '';
+    const maxW = Math.min(1100, st.clientWidth - 24), dpr = Math.min(2, window.devicePixelRatio || 1), total = pdf.numPages, lim = Math.min(total, 60);
+    for (let n = 1; n <= lim; n++) { const page = await pdf.getPage(n); if (!document.body.contains(st)) return; const v0 = page.getViewport({scale: 1}); const sc = maxW / v0.width; const vp = page.getViewport({scale: sc * dpr});
+      const cv = document.createElement('canvas'); cv.width = vp.width; cv.height = vp.height; cv.style.width = Math.round(vp.width / dpr) + 'px'; st.appendChild(cv); await page.render({canvasContext: cv.getContext('2d'), viewport: vp}).promise; }
+    if (total > lim) st.insertAdjacentHTML('beforeend', `<p class="msg">${L('Showing the first ','عرض أول ')}${lim} ${L('of','من')} ${total} ${L('pages.','صفحة.')}</p>`);
+  } catch (e) { if ($('#stage')) st.innerHTML = `<p class="msg">${L('The document could not be shown here. Use “Open in a new tab”.','تعذر عرض المستند هنا. استخدم «فتح في تبويب».')}</p>`; }
+}
+function closeLayer(which) { $(which === 'viewer' ? '#viewer-host' : '#sheet-host').innerHTML = ''; if (!$('#viewer-host').innerHTML && !$('#sheet-host').innerHTML) document.body.style.overflow = ''; }
+
+/* ---------- shell ---------- */
+const VIEWS = {overview:vOverview, warehouses:vWarehouses, ceo:vCeo, documents:vDocs, reports:vReports, processes:vProc, plan:vPlan};
+function route() { const r = (location.hash || '').replace('#', ''); return VIEWS[r] ? r : 'overview'; }
+function draw(keepScroll) {
+  const r = route(); document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  if (!$('#sheet-host').innerHTML && !$('#viewer-host').innerHTML) REG_ITEMS = [];
+  $('#tabs').innerHTML = ROUTES.map(x => `<button type="button" data-go="${x[0]}" ${x[0] === r ? 'aria-current="page"' : ''}>${L(x[1], x[2])}</button>`).join('');
+  $('#lang').textContent = lang === 'ar' ? 'English' : 'العربية';
+  ($('#dash')||{}).textContent = L('Full department dashboard ↗','لوحة القسم الكاملة ↗');
+  const y = window.scrollY; $('#main').innerHTML = VIEWS[r](); if (r === 'processes') loadFlow(); if (keepScroll) window.scrollTo(0, y);
+}
+function refocus(id) { const el = document.getElementById(id); if (el) { el.focus(); const v = el.value; el.value = ''; el.value = v; } }
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-close]'); if (c && (e.target === c || c.tagName === 'BUTTON')) { closeLayer(c.dataset.close); return; }
+  const b = e.target.closest('button,[data-go]'); if (!b) return; const d = b.dataset;
+  if (d.vw) { VW.i = (VW.i + Number(d.vw) + VW.set.length) % VW.set.length; drawViewer(); return; }
+  if (d.open !== undefined) { openViewer(Number(d.open), d.set ? d.set.split(',').map(Number) : null); return; }
+  if (d.site) { siteSheet(d.site); return; }
+  if (d.go) { if (d.type) S.wf = {region:'all', type:d.type, status:'all', city:'all', q:''}; if (route() === d.go) draw(); else location.hash = d.go; window.scrollTo(0, 0); return; }
+  if (d.wf) { if (d.wf === 'status') S.wf.status = S.wf.status === d.val ? 'all' : d.val; else S.wf[d.wf] = d.val; if (d.wf === 'region') S.wf.city = 'all'; draw(true); return; }
+  if (d.ceo) { S.ceo = d.ceo; draw(true); return; }
+  if (d.df) { S.df[d.df] = d.val; draw(true); return; }
+  if (d.rf) { S.rf.status = d.rf; draw(true); return; }
+  if (d.proc) { S.proc = d.proc; draw(true); return; }
+  if (d.kpi) { S.kpiAll = !S.kpiAll; draw(true); return; }
+});
+document.addEventListener('change', e => { if (e.target.id === 'wf-city') { S.wf.city = e.target.value; draw(true); } });
+document.addEventListener('input', e => { if (e.target.id === 'wf-q') { S.wf.q = e.target.value; draw(true); refocus('wf-q'); } if (e.target.id === 'df-q') { S.df.q = e.target.value; draw(true); refocus('df-q'); } });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#viewer-host').innerHTML) closeLayer('viewer'); else if ($('#sheet-host').innerHTML) closeLayer('sheet'); }
+  if ($('#viewer-host').innerHTML && VW.set.length > 1 && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { VW.i = (VW.i + (e.key === 'ArrowRight' ? 1 : -1) + VW.set.length) % VW.set.length; drawViewer(); } });
+$('#lang').addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('nit-lang', lang); } catch (e) {} closeLayer('viewer'); closeLayer('sheet'); draw(true); });
+window.addEventListener('hashchange', () => { closeLayer('viewer'); closeLayer('sheet'); draw(); window.scrollTo(0, 0); });
+async function boot() { draw();
+  await Promise.all(FILES.map(async f => { try { const r = await fetch('data/' + f + '.json'); D[f] = r.ok ? await r.json() : null; } catch (e) { D[f] = null; } }));
+  if (D.documents) { // the manager's own AI-drafted proposals (32 LSS forms, 15 flowcharts, RACI) are not shown
+    const AI = x => x.group === 'forms_proposed' || x.group === 'process_maps' || /LSS-FRM|LSS-FC|^FC-?\d/i.test(x.code || '') || (x.kind === 'matrix' && x.status === 'proposed') || (x.status === 'proposed' && (x.group === 'manuals' || /abdulrahman/i.test(x.prepared_by || '')));
+    D.documents.documents = (D.documents.documents || []).filter(x => !AI(x));
+    D.documents.groups = (D.documents.groups || []).filter(g => g.id !== 'forms_proposed' && g.id !== 'process_maps');
+    const by = {}; D.documents.documents.forEach(x => by[x.status] = (by[x.status] || 0) + 1); D.documents.summary = {total: D.documents.documents.length, by_status: by}; }
+  draw(); }
+boot();
+</script>
