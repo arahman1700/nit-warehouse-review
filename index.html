@@ -94,6 +94,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .chatx .bub .tm{display:block;text-align:end;font-size:11px;color:#667781;margin-top:2px}
 .chatx .bub img{max-width:260px;border-radius:6px;display:block;margin-bottom:4px;cursor:zoom-in}
 .chatx .bub .vt{font-style:italic;color:#54656f;font-size:13.5px}
+.tt td{vertical-align:middle}
+.tt tr.case{cursor:pointer}
+.tt tr.case:hover td{background:var(--soft)}
+.tt .thumbs{display:flex;gap:4px;align-items:center}
+.tt .thumbs img{width:44px;height:34px;object-fit:cover;border-radius:4px}
+.tt .cnt{font-size:12.5px;color:var(--muted);white-space:nowrap}
 .lang{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:500}
 main{padding-block:0 64px}
 /* cover */
@@ -196,11 +202,31 @@ ul.ticks.done li::before{background:var(--ok)}
 .btn:hover{background:var(--accent);color:var(--accent-ink)}
 .btn svg,.bdg svg{width:15px;height:15px}
 .ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
-.ev{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-align:start;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;min-width:0}
+.evs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.pv{display:block;aspect-ratio:4/3;background:#eef0f6;border-bottom:1px solid var(--line);position:relative;overflow:hidden;width:100%}
+.pv img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.pv .tag{position:absolute;top:7px;inset-inline-start:7px;color:#fff;font-size:10.5px;padding:2px 7px;border-radius:4px;font-weight:600;letter-spacing:.03em}
+.pv .play{position:absolute;inset:0;margin:auto;width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.55)}
+.pv .play::after{content:"";position:absolute;inset:0;margin:auto;width:0;height:0;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;transform:translateX(2px)}
+.pv .ico{position:absolute;inset:0;display:grid;place-items:center;color:var(--accent)}
+.pv .ico svg{width:40px;height:40px}
+.pv.mail{background:#fff;color:#242424;padding:10px 11px;font-family:"Segoe UI",-apple-system,"Tajawal",sans-serif;text-align:start;display:flex;flex-direction:column;gap:5px}
+.pv.mail .mh{display:flex;gap:7px;align-items:center}
+.pv.mail .av{width:24px;height:24px;border-radius:50%;color:#fff;display:grid;place-items:center;font-size:10px;font-weight:700;flex:none}
+.pv.mail .fr{font-size:11.5px;font-weight:600;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pv.mail .sj{font-size:12px;font-weight:600;line-height:1.3;max-height:2.6em;overflow:hidden}
+.pv.mail .bd{font-size:11px;color:#555;line-height:1.35;overflow:hidden;flex:1;white-space:pre-line}
+.pv.mail .at{font-size:10.5px;color:#0f6cbd}
+.pv.chat{background:#efeae2;padding:10px;display:flex;flex-direction:column;gap:5px;text-align:start}
+.pv.chat i{font-style:normal;background:#fff;border-radius:6px;padding:4px 7px;font-size:11px;color:#111;max-width:90%;box-shadow:0 1px .5px rgba(0,0,0,.13);overflow:hidden;max-height:3.2em}
+.doc .pvwrap{border-radius:8px;overflow:hidden;border:1px solid var(--line);cursor:pointer;padding:0;background:none}
+.cov td{vertical-align:middle}
+.cov .st{white-space:nowrap}
+.ev{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:0;text-align:start;display:flex;flex-direction:column;align-items:stretch;min-width:0;overflow:hidden;box-shadow:var(--shadow)}
+.ev>span:not(.pv){display:block;padding:9px 11px 11px}
 .ev:hover{border-color:var(--accent)}
 .ev svg{width:22px;height:22px;color:var(--accent)}
-.ev .thumb{width:46px;height:46px;border-radius:6px;object-fit:cover}
+.ev .thumb{display:none}
 .ev b{font-weight:500;font-size:14px;display:block;overflow-wrap:anywhere}
 .ev small{color:var(--muted);font-size:12.5px}
 .answer{font-size:clamp(17px,1.9vw,20px);max-width:75ch;font-weight:300}
@@ -262,14 +288,14 @@ ul.ticks.done li::before{background:var(--ok)}
 <div id="viewer-host"></div>
 <script>
 'use strict';
-const D = {}, FILES = ['warehouses','ceo','documents','reports','processes','staff','media-add','media-mail','media-wa','docs-add','ops-scrap2','dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','ops-transport','ops-generators','ops-shipping','ops-scrap','ops-safety','ops-suppliers','ops-aramco','ops-field','ops-latest','ops-security','ops-facilities','ops-sitefiles','ops-weekly','ops-circulars','ops-pettycash','ops-requests','ops-fekry','ops-hiring','ops-whatsapp','emails-weekly','emails-circulars','emails-requests','emails-fekry','emails-pettycash','emails-hiring','emails-sitefiles','emails-whatsapp','emails-facilities','emails-scrap','emails-security','emails-latest','emails-field','emails-wachat','leases-add','ops-leases','ops-wachat','chats-wachat','emails-elite','ops-elite','sitesafety-add','ops-oracle','oracle-deep','ops-valuation','ops-purchasing','emails-dossier-central','emails-dossier-east','emails-dossier-west','emails-dossier-north','emails-dossier-south','emails-west'];
+const D = {}, FILES = ['thumbs','thefts','damage','media-ps','ops-transfers','warehouses','ceo','documents','reports','processes','staff','media-add','media-mail','media-wa','docs-add','ops-scrap2','dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','ops-transport','ops-generators','ops-shipping','ops-scrap','ops-safety','ops-suppliers','ops-aramco','ops-field','ops-latest','ops-security','ops-facilities','ops-sitefiles','ops-weekly','ops-circulars','ops-pettycash','ops-requests','ops-fekry','ops-hiring','ops-whatsapp','emails-weekly','emails-circulars','emails-requests','emails-fekry','emails-pettycash','emails-hiring','emails-sitefiles','emails-whatsapp','emails-facilities','emails-scrap','emails-security','emails-latest','emails-field','emails-wachat','leases-add','ops-leases','ops-wachat','chats-wachat','emails-elite','ops-elite','sitesafety-add','ops-oracle','oracle-deep','ops-valuation','ops-purchasing','emails-dossier-central','emails-dossier-east','emails-dossier-west','emails-dossier-north','emails-dossier-south','emails-west','emails-transfers'];
 let lang = 'en';
 try { lang = localStorage.getItem('nit-lang') || 'en'; } catch (e) {}
 const S = { wf:{region:'all',type:'all',status:'all',city:'all',q:''}, ceo:'1', df:{status:'all',group:'all',q:''}, rf:{status:'all'}, proc:null };
-const GROUPS = [['overview','Overview','الملخص',['overview']],['review','CEO review','مراجعة الرئيس',['ceo','plan','latest']],['network','Warehouses','المستودعات',['warehouses','staff','elite','security','leases','facilities','sitefiles','aramco']],['governance','Governance','الحوكمة',['documents','reports','oracle','valuation','weekly','circulars','processes']],['operations','Operations','العمليات',['purchasing','transport','generators','shipping','scrap','safety','suppliers','pettycash']],['voice','Requests & team','الطلبات والفريق',['requests','fekry','wachat','hiring','field','whatsapp']]];
-const PAGES = {overview:['Overview','الملخص'], ceo:['SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة'], plan:['Action plan','خطة العمل'], warehouses:['Site cards','بطائق المواقع'], staff:['Staff and postings','الموظفون وأماكنهم'], aramco:['Aramco projects','مشاريع أرامكو'], documents:['SOPs & forms','الإجراءات والنماذج'], reports:['Reports & KPIs','التقارير والمؤشرات'], processes:['Process maps','خرائط العمليات'], transport:['Transport & equipment','النقل والمعدات'], generators:['Generators','المولدات'], shipping:['Shipping & customs','الشحن والتخليص'], scrap:['Scrap & surplus','الخردة والفائض'], safety:['Safety & facilities','السلامة والمرافق'], suppliers:['Suppliers & invoices','الموردون والفواتير'], field:['Supervisor issues & proposals','مشاكل ومقترحات المشرف'], latest:['Last 72 hours','آخر 72 ساعة'], security:['Security & assets','الأمن والأصول'], facilities:['Leases & exits','العقود والإخلاء'], sitefiles:['Signed forms & site files','النماذج الموقعة وملفات المواقع'], weekly:['Weekly reports','التقارير الدورية'], circulars:['Circulars','التعاميم'], pettycash:['Petty cash','العهدة النقدية'], requests:['Store requests','طلبات المستودعات'], fekry:['Proposals to Supply Chain','المقترحات لسلسلة الإمداد'], hiring:['Manpower & hiring','القوى العاملة والتوظيف'], whatsapp:['WhatsApp groups','مجموعات الواتساب'], leases:['Leases, renewals & rent','العقود والتجديد والإيجار'], elite:['CCTV, fire & civil defence','الكاميرات والحريق والدفاع المدني'], oracle:['Oracle: what it gives and what it cannot','أوراكل: وش يعطي ووش ما يعطي'], valuation:['Material value: Oracle vs the stores','قيمة المواد: Oracle مقابل المستودعات'], purchasing:['Requests, POs & job orders','الطلبات وأوامر الشراء وأوامر العمل'], wachat:['WhatsApp with Amr & Fekry','واتساب مع عمرو وفكري']};
-const OPS = ['transport','generators','shipping','scrap','safety','suppliers','aramco','field','latest','security','facilities','sitefiles','weekly','circulars','pettycash','requests','fekry','hiring','whatsapp','leases','wachat','elite','oracle','valuation','purchasing'];
-const TEAMS = ['dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','elite','wachat','weekly','circulars','requests','fekry','pettycash','hiring','sitefiles','whatsapp','facilities','scrap','security','latest','field','west'];
+const GROUPS = [['overview','Overview','الملخص',['overview']],['review','CEO review','مراجعة الرئيس',['ceo','thefts','damage','plan','latest']],['network','Warehouses','المستودعات',['warehouses','staff','elite','security','leases','facilities','sitefiles','aramco']],['governance','Governance','الحوكمة',['documents','reports','oracle','valuation','weekly','circulars','processes']],['operations','Operations','العمليات',['purchasing','transfers','transport','generators','shipping','scrap','safety','suppliers','pettycash']],['voice','Requests & team','الطلبات والفريق',['requests','fekry','hiring','field']]];
+const PAGES = {overview:['Overview','الملخص'], ceo:['SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة'], thefts:['Thefts and attempts','السرقات ومحاولات السرقة'], damage:['Damage and shortages','التلف والنقص'], plan:['Action plan','خطة العمل'], warehouses:['Site cards','بطائق المواقع'], staff:['Staff and postings','الموظفون وأماكنهم'], aramco:['Aramco projects','مشاريع أرامكو'], documents:['SOPs & forms','الإجراءات والنماذج'], reports:['Reports & KPIs','التقارير والمؤشرات'], processes:['Process maps','خرائط العمليات'], transport:['Transport & equipment','النقل والمعدات'], generators:['Generators','المولدات'], shipping:['Shipping & customs','الشحن والتخليص'], scrap:['Scrap & surplus','الخردة والفائض'], safety:['Safety & facilities','السلامة والمرافق'], suppliers:['Suppliers & invoices','الموردون والفواتير'], field:['Supervisor issues & proposals','مشاكل ومقترحات المشرف'], latest:['Last 72 hours','آخر 72 ساعة'], security:['Security & assets','الأمن والأصول'], facilities:['Leases & exits','العقود والإخلاء'], sitefiles:['Signed forms & site files','النماذج الموقعة وملفات المواقع'], weekly:['Weekly reports','التقارير الدورية'], circulars:['Circulars','التعاميم'], pettycash:['Petty cash','العهدة النقدية'], requests:['Store requests','طلبات المستودعات'], fekry:['Proposals to Supply Chain','المقترحات لسلسلة الإمداد'], hiring:['Manpower & hiring','القوى العاملة والتوظيف'], whatsapp:['WhatsApp groups','مجموعات الواتساب'], leases:['Leases, renewals & rent','العقود والتجديد والإيجار'], elite:['CCTV, fire & civil defence','الكاميرات والحريق والدفاع المدني'], oracle:['Oracle: what it gives and what it cannot','أوراكل: وش يعطي ووش ما يعطي'], valuation:['Material value: Oracle vs the stores','قيمة المواد: Oracle مقابل المستودعات'], purchasing:['Requests, POs & job orders','الطلبات وأوامر الشراء وأوامر العمل'], transfers:['Material transfers','نقل المواد بين المشاريع'], wachat:['WhatsApp with Amr & Fekry','واتساب مع عمرو وفكري']};
+const OPS = ['transport','generators','shipping','scrap','safety','suppliers','aramco','field','latest','security','facilities','sitefiles','weekly','circulars','pettycash','requests','fekry','hiring','whatsapp','leases','wachat','elite','oracle','valuation','purchasing','transfers'];
+const TEAMS = ['dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','elite','wachat','weekly','circulars','requests','fekry','pettycash','hiring','sitefiles','whatsapp','facilities','scrap','security','latest','field','west','transfers'];
 const EM = {}, DS = {}, LA = {}, CH = {}, SA = {};
 const $ = (s, r=document) => r.querySelector(s);
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -502,6 +528,22 @@ function evCards(ids) {
     return `<button class="ev" type="button" data-open="${idx[i]}" data-set="${idx.join(',')}">${k === 'image' ? `<img class="thumb" loading="lazy" src="${h(e.file)}" alt="">` : ic(k === 'email' ? 'mail' : 'file')}<span><b>${T(e.title)}</b><small>${k === 'email' ? L('Email','إيميل') : k === 'pdf' ? L('Document','مستند') : L('Photo','صورة')}${has(e.date) ? ' · ' + dt(e.date) : ''}</small></span></button>`; }).join('')}</div>`;
 }
 
+const COVERAGE = [
+ {n:'1', t:['Inventory Control','ضبط المخزون'], ask:['Latest value per store with date and frequency; totals by region, business line and Kingdom; discrepancies, losses, open reconciliations','أحدث قيمة لكل مخزن مع التاريخ والدورية، وإجماليات المنطقة وقطاع الأعمال والمملكة، والفروقات والخسائر والتسويات المعلقة'], st:'partial', fig:['SAR 182.37 M by project · value per warehouse for 2 sites only','182.37 مليون حسب المشروع · قيمة لكل مستودع لموقعين بس'], go:[['ceo:1',['Point 1','النقطة 1']],['valuation',['Oracle vs stores','Oracle مقابل المستودعات']],['weekly',['Weekly reports','التقارير الأسبوعية']],['transfers',['Transfers','نقل المواد']]]},
+ {n:'2', t:['Theft and Damage Incidents','حوادث السرقة والتلف'], ask:['Complete register of theft and damage: date, location, financial impact, investigation, corrective action, status','سجل كامل للسرقة والتلف: التاريخ والموقع والأثر المالي والتحقيق والإجراء التصحيحي والحالة'], st:'covered', fig:['12 thefts and 5 attempts · SAR 598,923 documented, to be confirmed','12 سرقة و5 محاولة · 598,923 ريال موثقة وتنتظر التأكيد'], go:[['thefts',['Theft register','سجل السرقات']],['damage',['Damage and shortages','التلف والنقص']],['ceo:2',['Point 2','النقطة 2']]]},
+ {n:'3', t:['Recurring Issues and Corrective Actions','المشاكل المتكررة والإجراءات التصحيحية'], ask:['Recurring operational, security and facility issues: root cause, frequency, actions; what continued despite action and why','المشاكل التشغيلية والأمنية والمرافق المتكررة: السبب والتكرار والإجراءات، وما استمر رغم الإجراء وليش'], st:'covered', fig:['Issues, requests and patterns from the mailboxes','المشاكل والطلبات والأنماط من البريد'], go:[['ceo:3',['Point 3','النقطة 3']],['requests',['Store requests','طلبات المستودعات']],['field',['Supervisor issues','مشاكل المشرف']]]},
+ {n:'4', t:['Facility Management Inspection Programme','برنامج تفتيش المرافق'], ask:['Planned vs actual inspections per store; findings, missed inspections, open observations, closure','التفتيش المخطط مقابل الفعلي لكل مخزن، والملاحظات والزيارات الفائتة والمفتوح والإغلاق'], st:'partial', fig:['Fire contract: 2 of 4 visits done; CCTV and civil defence by site','عقد الحريق: زيارتين من 4؛ الكاميرات والدفاع المدني لكل موقع'], go:[['ceo:4',['Point 4','النقطة 4']],['elite',['CCTV, fire & civil defence','الكاميرات والحريق والدفاع المدني']],['security',['Security & assets','الأمن والأصول']]]},
+ {n:'5', t:['SOP Implementation and Compliance','تطبيق الإجراءات والالتزام'], ask:['How approved SOPs are communicated, applied and monitored; evidence (training, inspections, deviations); how non-compliance is escalated, with an example','كيف تُعمّم الإجراءات وتُطبّق وتُراقب، والأدلة (التدريب والتفتيش والانحرافات)، وكيف يُصعَّد عدم الالتزام مع مثال'], st:'partial', fig:['Signed vs in-use documents, circulars and process maps; training records are thin','الموقّع مقابل المستخدم، والتعاميم وخرائط العمليات؛ سجلات التدريب قليلة'], go:[['ceo:5',['Point 5','النقطة 5']],['documents',['SOPs & forms','الإجراءات والنماذج']],['circulars',['Circulars','التعاميم']]]},
+ {n:'6', t:['Incident Escalation Protocol','بروتوكول تصعيد الحوادث'], ask:['Escalation for theft, assault, damage, security breach: timelines, people, levels, management notification','التصعيد للسرقة والاعتداء والتلف والاختراق: المدد والأشخاص والمستويات وإبلاغ الإدارة'], st:'covered', fig:['Written rule vs practice, with the theft and loss process map','المكتوب مقابل الواقع، مع خريطة عملية السرقة والفقد'], go:[['ceo:6',['Point 6','النقطة 6']],['processes',['Process maps','خرائط العمليات']]]},
+ {n:'7', t:['Management Accountability and Supervisory Effectiveness','مساءلة الإدارة وفاعلية الإشراف'], ask:['Where management knew and did not act in time; cause; accountable level; periodic reviews; who verified closure','وين علمت الإدارة وما تحركت بالوقت، والسبب، والمستوى المسؤول، والمراجعات الدورية، ومن تحقق من الإغلاق'], st:'covered', fig:['675 requests to management · 178 with no documented answer','675 طلب للإدارة · 178 بدون رد موثق'], go:[['ceo:7',['Point 7','النقطة 7']],['fekry',['Proposals to Supply Chain','المقترحات لسلسلة الإمداد']]]},
+ {n:'★', t:['Expectations: why issues continue, evidence, action plan','المتوقع: ليش تستمر المشاكل، والأدلة، وخطة العمل'], ask:['Root causes behind continuing issues; figures and evidence; action plan with owner, deadline, measure and independent verification','أسباب استمرار المشاكل، والأرقام والأدلة، وخطة عمل بالمسؤول والموعد والمقياس والتحقق المستقل'], st:'covered', fig:['Three causes · 10 actions · 4 decisions','ثلاثة أسباب · 10 إجراءات · 4 قرارات'], go:[['plan',['Action plan','خطة العمل']],['overview',['Summary','الملخص']]]}
+];
+function coverage() {
+  const ST = {covered:[L('Covered','مغطّى'),'ok'], partial:[L('Partly covered','مغطّى جزئياً'),'warn'], missing:[L('Missing','ناقص'),'bad']};
+  return `<section class="blk"><h2>${L('What you asked for, and where it is answered','المطلوب، ووين جوابه')}</h2><div class="tw"><table class="cov"><thead><tr><th>#</th><th>${L('Point','النقطة')}</th><th>${L('What was asked','المطلوب')}</th><th>${L('Status','الحالة')}</th><th>${L('Key figure','الرقم الأساسي')}</th><th>${L('Open','افتح')}</th></tr></thead><tbody>
+  ${COVERAGE.map(c => `<tr><td><b>${c.n}</b></td><td><b style="font-weight:500">${L(c.t[0], c.t[1])}</b></td><td class="sub" style="font-size:13.5px">${L(c.ask[0], c.ask[1])}</td><td class="st">${bdg(ST[c.st][0], ST[c.st][1])}</td><td style="font-size:14px">${L(c.fig[0], c.fig[1])}</td><td><div style="display:flex;flex-wrap:wrap;gap:6px">${c.go.map(g => g[0].startsWith('ceo:') ? `<button class="pill" type="button" data-ceo="${g[0].slice(4)}">${L(g[1][0], g[1][1])}</button>` : `<button class="pill" type="button" data-go="${g[0]}">${L(g[1][0], g[1][1])}</button>`).join('')}</div></td></tr>`).join('')}</tbody></table></div></section>`;
+}
+
 /* ---------- CEO points ---------- */
 function vCeo() {
   const c = D.ceo; if (!c) return `<div class="wrap"><div class="phead"><h1>${L('Store &amp; Warehouse Management','إدارة المخازن والمستودعات')}</h1><p style="font-size:18px;color:var(--accent);font-weight:500;margin-top:4px">${L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة')}</p></div>${empty()}</div>`;
@@ -522,7 +564,7 @@ function vCeo() {
     if (s) {
       const tb = s.table && has(s.table.rows) ? `<div class="tw"><table><thead><tr>${s.table.columns.map(x => `<th>${T(x)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r => `<tr>${r.map(x => `<td>${T(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
       const dr = c.decision_rights, isAcc = /account/i.test(s.id || '') || String(s.n) === '7';
-      body = `<section class="blk"><h2>${h(s.n)}. ${T(s.title)}</h2>${has(s.asked) ? `<p class="asked">${L('Asked: ','المطلوب: ')}${T(s.asked)}</p>` : ''}<p class="answer">${T(s.answer)}</p>
+      body = `${String(s.n) === '2' && D.thefts ? `<div style="margin-top:14px"><button class="btn" type="button" data-go="thefts">${ic('shield')}${L('Open the theft register: table, reports, photos and videos','افتح سجل السرقات: الجدول والتقارير والصور والفيديوهات')}</button></div>` : ''}<section class="blk"><h2>${h(s.n)}. ${T(s.title)}</h2>${has(s.asked) ? `<p class="asked">${L('Asked: ','المطلوب: ')}${T(s.asked)}</p>` : ''}<p class="answer">${T(s.answer)}</p>
         <div class="tiles" style="margin-top:16px">${(s.numbers || []).map(x => `<div class="tile"><div class="v">${T(x.value)}</div><div class="l">${T(x.label)}</div>${x.confirm ? `<div class="n">${L('Documented, to be confirmed','موثّق وينتظر التأكيد')}</div>` : ''}</div>`).join('')}</div></section>
         <section class="blk"><div class="split"><div class="panel"><h3>${L('What we did','وش سوينا')}</h3><ul class="ticks done">${(s.done || []).map(x => `<li>${T(x)}</li>`).join('')}</ul></div><div class="panel"><h3>${L('Still open, and who decides','المفتوح، ومن بيده القرار')}</h3><ul class="ticks open">${(s.open || []).map(x => `<li>${T(x)}</li>`).join('')}</ul></div></div></section>
         ${s.example ? `<section class="blk"><div class="example"><h3>${L('Example: ','مثال: ')}${T(s.example.title)}</h3><p>${T(s.example.text)}</p></div>${has(s.example.evidence) ? `<div style="margin-top:10px">${evCards(s.example.evidence)}</div>` : ''}</section>` : ''}
@@ -535,7 +577,7 @@ function vCeo() {
         ${has(s.evidence) ? `<section class="blk"><h2>${L('Evidence','الأدلة')}</h2>${evCards(s.evidence)}</section>` : ''}`;
     }
   }
-  return `<div class="wrap"><div class="phead"><h1>${L('Store &amp; Warehouse Management','إدارة المخازن والمستودعات')}</h1><p style="font-size:18px;color:var(--accent);font-weight:500;margin-top:4px">${L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة')}</p></div><div class="pills">${pills}</div>${body}</div>`;
+  return `<div class="wrap"><div class="phead"><h1>${L('Store &amp; Warehouse Management','إدارة المخازن والمستودعات')}</h1><p style="font-size:18px;color:var(--accent);font-weight:500;margin-top:4px">${L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة')}</p></div>${coverage()}<div class="pills" style="margin-top:22px">${pills}</div>${body}</div>`;
 }
 function evBtn(ids) { const all = D.ceo?.evidence || [], items = ids.map(id => all.find(e => e.id === id)).filter(Boolean); if (!items.length) return '';
   const idx = items.map(e => reg({file:e.file, title:t(e.title), kind: has(e.file) ? kindOf(e.file) : 'email', email:e.email, date:e.date}));
@@ -619,6 +661,7 @@ function vPlan() {
 /* ---------- e-mail, shown as the mail client shows it ---------- */
 function ppl(x) {
   if (!x) return [];
+  if (typeof x === 'object' && !Array.isArray(x)) x = [x];
   if (Array.isArray(x)) return x.map(p => typeof p === 'string' ? {name:p} : p).filter(p => p && (p.name || p.email));
   return String(x).split(/[;,]\s*/).map(v => v.trim()).filter(Boolean).map(v => { const m = v.match(/^\s*"?([^"<]*?)"?\s*<([^>]+)>\s*$/); return m ? {name:m[1] || m[2], email:m[2]} : /@/.test(v) ? {email:v} : {name:v}; });
 }
@@ -651,6 +694,31 @@ function chatHTML(c) {
     return out + `<div class="bub ${me(m.sender) ? 'me' : ''}">${me(m.sender) ? '' : `<div class="who">${h(m.sender || '')}</div>`}${img}${has(m.text) ? `<span dir="auto">${h(m.text)}</span>` : ''}${has(m.voice_text) ? `<div class="vt" dir="auto">${L('Voice note (transcript): ','رسالة صوتية (تفريغ): ')}${h(m.voice_text)}</div>` : ''}<span class="tm">${h(String(m.ts || '').slice(11, 16))}</span></div>`; }).join('');
   return `<div class="chatx"><div class="ch">${avatar(c.chat || '')}<div><b>${h(c.chat || '')}</b><small>${T(c.title)}</small></div></div><div class="cb">${rows}</div></div>`;
 }
+
+/* ---------- previews: every file shows its first page, every email shows as a small email ---------- */
+function prevHTML(it) {
+  const TH = D.thumbs || {};
+  if (!it) return '';
+  if (it.kind === 'email' && it.email) { const e = it.email, fr = ppl(e.from)[0] || {}; const nm = pname(fr);
+    let hsh = 0; for (const ch of String(nm)) hsh = (hsh * 31 + ch.charCodeAt(0)) >>> 0; const col = ['#a4262c','#0f6cbd','#8764b8','#038387','#ca5010','#498205','#004e8c','#c239b3'][hsh % 8];
+    const ini = String(nm).split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+    const na = (e.attachments || []).length;
+    return `<span class="pv mail"><span class="mh"><span class="av" style="background:${col}">${h(ini)}</span><span class="fr">${h(nm)}</span></span><span class="sj" dir="auto">${h(e.subject || '')}</span><span class="bd" dir="auto">${h(String(e.body || '').slice(0, 220))}</span>${na ? `<span class="at">📎 ${na}</span>` : ''}</span>`; }
+  if (it.kind === 'chat' && it.chat) return `<span class="pv chat">${(it.chat.messages || []).slice(0, 3).map(m => `<i dir="auto">${h(String(m.text || m.voice_text || '').slice(0, 80))}</i>`).join('')}</span>`;
+  if (it.kind === 'image' && it.file) return `<span class="pv"><img loading="lazy" src="${h(it.file)}" alt=""></span>`;
+  if (it.kind === 'video' && it.file) return `<span class="pv">${TH[it.file] ? `<img loading="lazy" src="${h(TH[it.file])}" alt="">` : ''}<span class="play"></span><span class="tag" style="background:#5c2e91">VIDEO</span></span>`;
+  if (it.file && TH[it.file]) return `<span class="pv"><img loading="lazy" src="${h(TH[it.file])}" alt=""><span class="tag" style="background:#c43e1c">PDF</span></span>`;
+  return `<span class="pv"><span class="ico">${ic('file')}</span></span>`;
+}
+function decorate(root) {
+  (root || document).querySelectorAll('button.ev:not([data-dec])').forEach(b => { const it = REG_ITEMS[Number(b.dataset.open)]; b.dataset.dec = '1'; if (!it) return;
+    const old = b.querySelector(':scope > svg, :scope > img.thumb'); const w = document.createElement('span'); w.innerHTML = prevHTML(it); const pv = w.firstElementChild; if (!pv) return;
+    if (old) old.replaceWith(pv); else b.prepend(pv); });
+  (root || document).querySelectorAll('.doc:not([data-dec])').forEach(d => { d.dataset.dec = '1'; const bt = d.querySelector('button.btn[data-open]'); if (!bt) return; const it = REG_ITEMS[Number(bt.dataset.open)];
+    if (!it || !(D.thumbs || {})[it.file]) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'pvwrap'; b.dataset.open = bt.dataset.open; b.innerHTML = prevHTML(it); d.prepend(b); });
+}
+let decT = null;
+new MutationObserver(() => { clearTimeout(decT); decT = setTimeout(() => decorate(), 30); }).observe(document.body, {childList: true, subtree: true});
 
 /* ---------- operations sections (generic) ---------- */
 function cell(c) {
@@ -700,6 +768,70 @@ function vOps(id) {
   ${extraSection(id === 'oracle' ? D['oracle-deep'] : null)}
   ${id === 'scrap' && D['ops-scrap2'] ? `<section class="blk"><h2>${T(D['ops-scrap2'].title)}</h2>${has(D['ops-scrap2'].summary) ? `<p class="answer">${T(D['ops-scrap2'].summary)}</p>` : ''}${has(D['ops-scrap2'].kpis) ? `<div class="tiles" style="margin-top:12px">${D['ops-scrap2'].kpis.map(x => `<div class="tile"><div class="v" style="font-size:24px">${T(x.value)}</div><div class="l">${T(x.label)}</div></div>`).join('')}</div>` : ''}</section>${(D['ops-scrap2'].blocks || []).map(b => `<section class="blk">${block(b)}</section>`).join('')}` : ''}
   ${has(o.done) || has(o.open) ? `<section class="blk"><div class="split">${has(o.done) ? `<div class="panel"><h3>${L('What we did','وش سوينا')}</h3><ul class="ticks done">${o.done.map(x => `<li>${T(x)}</li>`).join('')}</ul></div>` : ''}${has(o.open) ? `<div class="panel"><h3>${L('Still open, and who decides','المفتوح، ومن بيده القرار')}</h3><ul class="ticks open">${o.open.map(x => `<li>${T(x)}</li>`).join('')}</ul></div>` : ''}</div></section>` : ''}</div>`;
+}
+
+/* ---------- thefts ---------- */
+function caseMedia(c) {
+  const ph = (c.photos || []).map(x => reg({file:x.file, title:t(x.caption) || t(c.what), kind:'image', date:x.date}));
+  const vd = (c.videos || []).map(x => reg({file:x.file, title:t(x.caption) || t(c.what), kind:'video', date:x.date}));
+  const rp = (c.reports || []).map(x => reg({file:x.file, title:t(x.title), kind:kindOf(x.file), date:x.date}));
+  return {ph, vd, rp};
+}
+function vThefts() {
+  const T0 = D.thefts; if (!T0) return `<div class="wrap"><div class="phead"><h1>${L('Thefts and attempts','السرقات ومحاولات السرقة')}</h1></div>${empty()}</div>`;
+  const sm = T0.summary || {}, cases = T0.cases || [];
+  const tile = (v, l, n) => has(v) ? `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div>${n ? `<div class="n">${n}</div>` : ''}</div>` : '';
+  const rows = cases.map((c, i) => { const m = caseMedia(c);
+    return `<tr class="case" data-case="${i}"><td style="white-space:nowrap">${dt(c.date)}</td><td><b style="font-weight:500">${T(c.site)}</b></td><td>${T(c.what)}</td>
+      <td>${c.type === 'attempt' ? bdg(L('Attempt','محاولة'),'warn') : bdg(L('Theft','سرقة'),'bad')}</td>
+      <td class="num" style="white-space:nowrap">${has(c.value_sar) ? nf(c.value_sar, 2) : '–'}</td>
+      <td style="white-space:nowrap">${h(c.police || '–')}</td>
+      <td>${m.rp.length ? `<button class="btn" type="button" data-open="${m.rp[0]}" data-set="${m.rp.join(',')}">${ic('file')}${m.rp.length}</button>` : '<span class="cnt">–</span>'}</td>
+      <td>${m.ph.length ? `<button class="thumbs linkbtn" type="button" data-open="${m.ph[0]}" data-set="${m.ph.join(',')}" style="text-decoration:none"><img loading="lazy" src="${h(c.photos[0].file)}" alt=""><span class="cnt">${m.ph.length}</span></button>` : '<span class="cnt">–</span>'}</td>
+      <td>${m.vd.length ? `<button class="btn" type="button" data-open="${m.vd[0]}" data-set="${m.vd.join(',')}">▶ ${m.vd.length}</button>` : '<span class="cnt">–</span>'}</td>
+      <td>${T(c.status)}</td></tr>`; }).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Thefts and attempts','السرقات ومحاولات السرقة')}</h1><p>${T(T0.definition)}</p></div>
+  <div class="tiles">${tile(nf(sm.thefts), L('thefts','سرقة'))}${tile(nf(sm.attempts), L('attempts','محاولة سرقة'))}${tile(has(sm.documented_value_sar) ? money(sm.documented_value_sar) : null, L('documented value','القيمة الموثقة'), L('to be confirmed','بانتظار التأكيد') + (has(sm.cases_with_value) ? ' · ' + nf(sm.cases_with_value) + L(' cases with a value',' حالات لها قيمة') : ''))}${tile(nf(sm.police_reports), L('with a police report','لها بلاغ شرطة'))}${tile(nf(sm.security_within_24h), L('security told within 24 h (proven)','إبلاغ الأمن خلال 24 ساعة (مثبت)'))}${tile(nf(sm.partly_recovered), L('partly recovered','استرداد جزئي'))}</div>
+  <p class="sub" style="margin:12px 0 8px">${L('Click a row to open the case. The report, photo and video buttons open the files directly.','اضغط على السطر يفتح الحالة. وأزرار التقرير والصور والفيديو تفتح الملفات مباشرة.')}</p>
+  <div class="tw"><table class="tt"><thead><tr><th>${L('Date','التاريخ')}</th><th>${L('Site','الموقع')}</th><th>${L('What happened','ما حدث')}</th><th>${L('Type','النوع')}</th><th class="num">${L('Value (SAR, to be confirmed)','القيمة (ريال، للتأكيد)')}</th><th>${L('Police','الشرطة')}</th><th>${L('Report','التقرير')}</th><th>${L('Photos','الصور')}</th><th>${L('Video','فيديو')}</th><th>${L('Status','الحالة')}</th></tr></thead><tbody>${rows}</tbody></table></div>
+  ${has(T0.background) ? `<section class="blk"><h2>${L('Before 24 September 2025 (background)','قبل 24 سبتمبر 2025 (خلفية)')}</h2><div class="tw"><table><tbody>${T0.background.map(c => `<tr><td style="white-space:nowrap">${has(c.date) ? dt(c.date) : '–'}</td><td>${T(c.site)}</td><td>${T(c.what)}</td><td>${T(c.status)}</td></tr>`).join('')}</tbody></table></div></section>` : ''}</div>`;
+}
+function caseSheet(i, kind) {
+  const c = (D[kind || 'thefts']?.cases || [])[i]; if (!c) return; const m = caseMedia(c);
+  const fact = (l, v, sm) => has(v) ? `<div class="fact"><dt>${l}</dt><dd>${v}${sm ? `<small>${sm}</small>` : ''}</dd></div>` : '';
+  const sec24 = {yes:[L('Yes','نعم'),'ok'], no:[L('No','لا'),'bad'], unknown:[L('Not proven','غير مثبت'),'']}[c.security_within_24h] || [L('Not proven','غير مثبت'),''];
+  $('#sheet-host').innerHTML = `<div class="ov" data-close="sheet"><div class="sheet" role="dialog" aria-modal="true"><header><div><h2>${T(c.site)}</h2><div class="sub">${dt(c.date)} · ${kind === 'damage' ? catLabel(c.category) : c.type === 'attempt' ? L('Attempt','محاولة سرقة') : L('Theft','سرقة')}${has(c.id) ? ' · ' + h(c.id) : ''}</div></div><button class="x" type="button" data-close="sheet" aria-label="Close">×</button></header>
+   <div class="body">
+    <p class="answer" style="font-size:18px">${T(c.what)}</p>
+    <div class="facts">${fact(L('Documented value','القيمة الموثقة'), has(c.value_sar) ? money(c.value_sar) : '–', T(c.value_basis))}${fact(L('Police','الشرطة'), h(c.police || '–'))}${fact(L('Security told within 24 h','إبلاغ الأمن خلال 24 ساعة'), bdg(sec24[0], sec24[1]))}${fact(L('Recovered','المسترد'), T(c.recovered) || '–')}${fact(L('Reported by','أبلغ عنها'), T(c.reported_by) || '–')}</div>
+    ${has(c.date_note) ? `<p class="sub">${T(c.date_note)}</p>` : ''}
+    ${['cause','investigation','corrective_action','insurance'].filter(k => has(c[k])).map(k => `<section><h3 class="s">${({cause:L('Cause','السبب'), investigation:L('Investigation findings','نتائج التحقيق'), corrective_action:L('Corrective action','الإجراء التصحيحي'), insurance:L('Insurance','التأمين')})[k]}</h3><p>${T(c[k])}</p></section>`).join('')}
+    <section><h3 class="s">${L('Status','الحالة')}</h3><p>${T(c.status)}</p></section>
+    ${(c.photos || []).length || (c.videos || []).length ? `<section><h3 class="s">${L('Photos and videos','الصور والفيديوهات')}</h3>${media([...(c.photos || []), ...(c.videos || [])])}</section>` : ''}
+    ${m.rp.length ? `<section><h3 class="s">${L('Reports and documents','التقارير والمستندات')}</h3><div class="evs">${(c.reports || []).map((x, k) => `<button class="ev" type="button" data-open="${m.rp[k]}" data-set="${m.rp.join(',')}">${ic('file')}<span><b>${T(x.title)}</b><small>${has(x.date) ? dt(x.date) : ''}</small></span></button>`).join('')}</div></section>` : ''}
+   </div></div></div>`;
+  document.body.style.overflow = 'hidden';
+}
+
+const CAT = {stock_damage:['Stock damage','تلف مواد'], property_damage:['Property damage','تلف ممتلكات'], transit_damage:['Damage in transit','تلف أثناء النقل'], shortage:['Shortage','نقص'], equipment_damage:['Equipment damage','تلف معدات'], fire:['Fire','حريق'], flood:['Flood or rain','غرق أو أمطار'], other:['Other','أخرى']};
+const catLabel = k => lab(CAT, k);
+function vDamage() {
+  const X = D.damage; if (!X) return `<div class="wrap"><div class="phead"><h1>${L('Damage and shortages','التلف والنقص')}</h1></div>${empty()}</div>`;
+  const sm = X.summary || {}, cases = X.cases || [], f = S.dmg || (S.dmg = 'all');
+  const list = cases.map((c, i) => [c, i]).filter(([c]) => f === 'all' || c.category === f);
+  const cats = [...new Set(cases.map(c => c.category))];
+  const tile = (v, l, n) => has(v) ? `<div class="tile"><div class="v">${v}</div><div class="l">${l}</div>${n ? `<div class="n">${n}</div>` : ''}</div>` : '';
+  const rows = list.map(([c, i]) => { const m = caseMedia(c);
+    return `<tr class="case" data-case="${i}" data-kind="damage"><td style="white-space:nowrap">${dt(c.date)}</td><td><b style="font-weight:500">${T(c.site)}</b></td><td>${bdg(catLabel(c.category), c.category === 'shortage' ? 'warn' : 'bad')}</td><td>${T(c.what)}</td>
+      <td class="num" style="white-space:nowrap">${has(c.value_sar) ? nf(c.value_sar, 2) : '–'}</td>
+      <td>${m.rp.length ? `<button class="btn" type="button" data-open="${m.rp[0]}" data-set="${m.rp.join(',')}">${ic('file')}${m.rp.length}</button>` : '<span class="cnt">–</span>'}</td>
+      <td>${m.ph.length ? `<button class="thumbs linkbtn" type="button" data-open="${m.ph[0]}" data-set="${m.ph.join(',')}" style="text-decoration:none"><img loading="lazy" src="${h(c.photos[0].file)}" alt=""><span class="cnt">${m.ph.length}</span></button>` : '<span class="cnt">–</span>'}</td>
+      <td>${m.vd.length ? `<button class="btn" type="button" data-open="${m.vd[0]}" data-set="${m.vd.join(',')}">▶ ${m.vd.length}</button>` : '<span class="cnt">–</span>'}</td>
+      <td>${T(c.status)}</td></tr>`; }).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Damage and shortages','التلف والنقص')}</h1><p>${T(X.definition)}</p></div>
+  <div class="tiles">${tile(nf(sm.cases), L('cases','حالة'))}${tile(nf(sm.stock_damage), L('stock damage','تلف مواد'))}${tile(nf(sm.property_damage), L('property damage','تلف ممتلكات'))}${tile(nf(sm.transit_damage), L('damage in transit','تلف أثناء النقل'))}${tile(nf(sm.shortage), L('shortages','نقص'))}${tile(has(sm.documented_value_sar) ? money(sm.documented_value_sar) : null, L('documented value','القيمة الموثقة'), L('to be confirmed','بانتظار التأكيد'))}</div>
+  <div class="pills" style="margin:14px 0 10px"><button class="pill" type="button" data-dmg="all" aria-pressed="${f === 'all'}">${L('All','الكل')}<small>${cases.length}</small></button>${cats.map(k => `<button class="pill" type="button" data-dmg="${h(k)}" aria-pressed="${f === k}">${catLabel(k)}<small>${cases.filter(c => c.category === k).length}</small></button>`).join('')}</div>
+  <div class="tw"><table class="tt"><thead><tr><th>${L('Date','التاريخ')}</th><th>${L('Site','الموقع')}</th><th>${L('Type','النوع')}</th><th>${L('What happened','ما حدث')}</th><th class="num">${L('Value (SAR, to be confirmed)','القيمة (ريال، للتأكيد)')}</th><th>${L('Report','التقرير')}</th><th>${L('Photos','الصور')}</th><th>${L('Video','فيديو')}</th><th>${L('Status','الحالة')}</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 
 /* ---------- staff ---------- */
@@ -758,9 +890,9 @@ async function renderPdf(file, st) {
 function closeLayer(which) { $(which === 'viewer' ? '#viewer-host' : '#sheet-host').innerHTML = ''; if (!$('#viewer-host').innerHTML && !$('#sheet-host').innerHTML) document.body.style.overflow = ''; }
 
 /* ---------- shell ---------- */
-const VIEWS = {overview:vOverview, warehouses:vWarehouses, ceo:vCeo, documents:vDocs, reports:vReports, processes:vProc, plan:vPlan, staff:vStaff};
+const VIEWS = {thefts:vThefts, damage:vDamage, overview:vOverview, warehouses:vWarehouses, ceo:vCeo, documents:vDocs, reports:vReports, processes:vProc, plan:vPlan, staff:vStaff};
 OPS.forEach(id => VIEWS[id] = () => vOps(id));
-const avail = id => id === 'oracle' ? !!(D['ops-oracle'] || D['oracle-deep']) : OPS.includes(id) ? !!D['ops-' + id] : id === 'staff' ? !!D.staff : true;
+const avail = id => id === 'thefts' ? !!D.thefts : id === 'damage' ? !!D.damage : id === 'oracle' ? !!(D['ops-oracle'] || D['oracle-deep']) : OPS.includes(id) ? !!D['ops-' + id] : id === 'staff' ? !!D.staff : true;
 const groupOf = id => GROUPS.find(g => g[3].includes(id)) || GROUPS[0];
 function route() { const r = (location.hash || '').replace('#', ''); return VIEWS[r] && avail(r) ? r : 'overview'; }
 function draw(keepScroll) {
@@ -777,6 +909,7 @@ function draw(keepScroll) {
 function refocus(id) { const el = document.getElementById(id); if (el) { el.focus(); const v = el.value; el.value = ''; el.value = v; } }
 document.addEventListener('click', e => {
   const c = e.target.closest('[data-close]'); if (c && (e.target === c || c.tagName === 'BUTTON')) { closeLayer(c.dataset.close); return; }
+  const cr = e.target.closest('tr.case'); if (cr && !e.target.closest('button')) { caseSheet(Number(cr.dataset.case), cr.dataset.kind); return; }
   const b = e.target.closest('button,[data-go]'); if (!b) return; const d = b.dataset;
   if (d.vw) { VW.i = (VW.i + Number(d.vw) + VW.set.length) % VW.set.length; drawViewer(); return; }
   if (d.open !== undefined) { openViewer(Number(d.open), d.set ? d.set.split(',').map(Number) : null); return; }
@@ -788,6 +921,7 @@ document.addEventListener('click', e => {
   if (d.rf) { S.rf.status = d.rf; draw(true); return; }
   if (d.proc) { S.proc = d.proc; draw(true); return; }
   if (d.kpi) { S.kpiAll = !S.kpiAll; draw(true); return; }
+  if (d.dmg) { S.dmg = d.dmg; draw(true); return; }
   if (d.sf) { S.sf[d.sf] = d.val; draw(true); return; }
 });
 document.addEventListener('change', e => { if (e.target.id === 'wf-city') { S.wf.city = e.target.value; draw(true); } });
@@ -805,7 +939,7 @@ async function boot() { draw();
   ((D['leases-add'] || {}).sites || []).forEach(x => { if (x && x.code) LA[x.code] = x; });
   ['central','east','west','north','south'].forEach(r => ((D['dossier-' + r] || {}).sites || []).forEach(x => { if (x && x.code) DS[x.code] = x; }));
   if (D['docs-add'] && D.documents) { const have = new Set((D.documents.documents || []).map(x => x.id)); (D['docs-add'].documents || []).forEach(x => { if (!have.has(x.id)) D.documents.documents.push(x); }); }
-  ['media-add','media-mail','media-wa'].forEach(mk => { const ma = D[mk]; if (ma && W) (ma.sites || []).forEach(a => { const s = (W.sites || []).find(x => x.code === a.code); if (!s) return;
+  ['media-add','media-mail','media-wa','media-ps'].forEach(mk => { const ma = D[mk]; if (ma && W) (ma.sites || []).forEach(a => { const s = (W.sites || []).find(x => x.code === a.code); if (!s) return;
     const seen = new Set((s.photos || []).map(x => x.file));
     s.photos = [...(s.photos || []), ...(a.photos || []).filter(x => !seen.has(x.file))]; s.videos = [...(s.videos || []), ...(a.videos || [])]; s.docs = [...(s.docs || []), ...(a.docs || []).map(x => has(x.email) && EM[x.email] ? x : x)]; }); });
   if (D.staff && W) { const by = {}; (D.staff.people || []).filter(p => p.site && p.status !== 'left').forEach(p => (by[p.site] = by[p.site] || []).push(p));
