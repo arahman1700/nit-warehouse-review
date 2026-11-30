@@ -102,16 +102,44 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tt .cnt{font-size:12.5px;color:var(--muted);white-space:nowrap}
 .lang{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;font-weight:500}
 main{padding-block:0 64px}
-/* cover */
-.cover{background:var(--cover);color:var(--cover-ink);position:relative;overflow:hidden}
-.cover::after{content:"";position:absolute;inset-inline-end:-120px;top:-160px;width:420px;height:420px;border-radius:50%;border:56px solid var(--turq);opacity:.16}
-.cover .wrap{padding-block:34px 30px;position:relative;z-index:1}
-.eyebrow{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--turq);font-weight:500}
-:root[lang="ar"] .eyebrow{letter-spacing:0;font-size:14px}
-.cover h1{font-size:clamp(26px,4vw,42px);font-weight:300;margin-top:8px;max-width:22ch}
-.cover h1 b{font-weight:500}
-.cover .who{margin-top:14px;display:flex;gap:8px 22px;flex-wrap:wrap;font-size:14.5px;opacity:.92}
-.bottomline{margin-top:20px;font-size:clamp(17px,2vw,21px);max-width:70ch;border-inline-start:4px solid var(--turq);padding-inline-start:16px;font-weight:300}
+/* Executive overview */
+.cover{background:var(--cover);color:var(--cover-ink)}
+.cover .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);align-items:stretch;gap:clamp(24px,5vw,72px)}
+.cover-copy{padding-block:clamp(28px,3.5vw,48px);align-self:center}
+.cover .eyebrow{color:var(--turq);font-size:14px;font-weight:500}
+.cover h1{margin-top:9px;font-size:clamp(30px,3.5vw,49px);line-height:1.1;font-weight:500}
+.cover .subject{margin-top:8px;font-size:clamp(18px,1.8vw,24px);line-height:1.4;color:#DFE8FF}
+.cover .who{margin-top:18px;font-size:15px;color:#E7EEFF}
+.cover-photo{position:relative;margin:0;overflow:hidden;min-height:220px}
+.cover-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 54%}
+.cover-photo figcaption{position:absolute;bottom:0;inset-inline:0;padding:32px 16px 10px;background:linear-gradient(transparent,rgba(12,24,49,.82));color:white;font-size:14px}
+.brief-start{display:inline-flex;align-items:center;gap:9px;background:var(--turq);color:#152749;border-radius:6px;padding:8px 15px;font-weight:500;text-decoration:none;margin-top:20px}
+.brief-start:hover{background:#a5e6f7}
+.brief-start:after,.brief-link:after{content:'→';font-family:system-ui,sans-serif}
+:root[dir="rtl"] .brief-start:after,:root[dir="rtl"] .brief-link:after{content:'←'}
+.brief-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.brief-point{padding:clamp(17px,2vw,26px);display:flex;align-items:flex-start;flex-direction:column;gap:9px}
+.brief-point+.brief-point{border-inline-start:1px solid var(--line)}
+.brief-point h3{font-size:clamp(19px,2vw,24px);color:var(--ink)}
+.brief-point p{font-size:16px;line-height:1.55}
+.brief-link{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--accent);border:none;background:none;padding:4px 0;text-align:start;text-decoration:underline;text-underline-offset:3px;margin-top:auto}
+.review-details{margin-top:24px}
+.review-details details{border-block-end:1px solid var(--line)}
+.review-details summary{cursor:pointer;display:list-item;padding:15px 4px;font-size:18px;font-weight:500;color:var(--ink)}
+.review-details summary::marker{color:var(--accent)}
+.review-details details>div{padding:2px 0 20px}
+@media(max-width:740px){
+  .cover .wrap{gap:14px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  .brief-grid{grid-template-columns:1fr}
+  .brief-point+.brief-point{border-inline-start:0;border-block-start:1px solid var(--line)}
+}
+@media(max-width:560px){
+  .cover .wrap{display:block}
+  .cover-copy{padding-block:22px}
+  .cover-photo{display:none}
+  .cover .who{margin-top:12px}
+  .brief-start{margin-top:14px}
+}
 .phead{padding-block:26px 6px}
 .phead h1{font-size:clamp(24px,3vw,32px);color:var(--accent)}
 .phead p{color:var(--muted);max-width:75ch;margin-top:6px}
@@ -242,6 +270,46 @@ ul.ticks.done li::before{background:var(--ok)}
 .decision{background:var(--surface);border:1px solid var(--line);border-inline-start:5px solid var(--turq);border-radius:10px;padding:14px 16px}
 .decision h3{font-size:17px;margin-bottom:6px}
 .empty{padding:40px 16px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:12px}
+/* Reading navigation and evidence directory */
+.report-nav{flex:1;display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.report-nav a,.chapter-pages a,.library-back,.chapter-extras a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 12px;border-radius:7px;font-size:15px;line-height:1.3;font-weight:500;text-decoration:none}
+.report-nav a{color:var(--ink)}
+.report-nav a:hover,.library-links a:hover,.chapter-pages a:hover,.chapter-extras a:hover,.library-back:hover{background:var(--soft);text-decoration:underline}
+.report-nav a[aria-current]{background:var(--accent);color:var(--accent-ink)}
+.library-back{padding-inline:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.library-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:18px;margin:22px 0 42px}
+.library-group{min-width:0;padding:20px;border:1px solid var(--line);background:var(--surface);border-radius:12px}
+.library-group h2{font-size:20px;margin-block-end:10px}
+.library-links{list-style:none;margin:0;padding:0}
+.library-links li+li{border-top:1px solid var(--line)}
+.library-links a{display:block;padding:10px 0;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.chapter-tools{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;margin-block:14px 20px}
+.chapter-tools label{display:grid;gap:4px;font-weight:500;min-width:0;max-width:100%}
+.chapter-tools select{max-width:100%;min-height:42px;padding:7px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;font:inherit}
+.chapter-pages,.chapter-extras{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chapter-pages a,.chapter-extras a{color:var(--accent);border:1px solid var(--line)}
+.chapter-extras{margin-block:20px}
+.chapter-coverage{margin-block:20px 35px;border-block-start:1px solid var(--line)}
+.chapter-coverage summary{padding-block:13px;cursor:pointer;color:var(--accent);font-weight:500}
+.chapter-coverage .tw{margin:0 0 16px}
+.cov a.pill{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:920px){
+  .reader-top .wrap{display:grid;grid-template-columns:1fr auto auto;gap:6px 12px}
+  .reader-top .logo{justify-self:start;max-width:85px}
+  .reader-top #lang{grid-column:3;grid-row:1}
+  .reader-top #dash{grid-column:2;grid-row:1}
+  .report-nav{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .report-nav a{padding-inline:6px;text-align:center}
+}
+@media(max-width:620px){
+  .reader-top{position:static}
+  .report-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .report-nav a{min-height:40px}
+  .chapter-tools{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}
+  .chapter-tools label{grid-template-columns:minmax(0,1fr)}
+  .chapter-tools select{width:100%;min-width:0}
+  .chips .bdg{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+}
 /* overlay */
 .ov{position:fixed;inset:0;z-index:30;background:rgba(13,18,48,.62);display:flex;justify-content:center;align-items:stretch;padding:max(10px,env(safe-area-inset-top,0px)) 10px 10px}
 .sheet{background:var(--bg);border-radius:14px;width:min(1120px,100%);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}
@@ -278,12 +346,12 @@ ul.ticks.done li::before{background:var(--ok)}
 @media (prefers-reduced-motion:no-preference){.wcard{transition:transform .12s,border-color .12s}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol><symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol><symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12"/><path d="M6 14h12"/><rect width="12" height="12" x="6" y="10"/></symbol><symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.57-.88 1.8 1.8 0 0 1 0-1.78L7.2 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.56-.89 1.8 1.8 0 0 0 0-1.78l-1.23-2.12"/><path d="m14 16-3 3 3 3"/><path d="M8.3 13.6 7.2 9.5l-4.1 1.1"/><path d="m9.34 5.81 1.1-1.89A1.83 1.83 0 0 1 11.99 3a1.8 1.8 0 0 1 1.54.89l3.95 6.84"/><path d="m13.38 9.63 4.1 1.1 1.1-4.1"/></symbol><symbol id="i-ship" viewBox="0 0 24 24"><path d="M12 10.19V14"/><path d="M12 2v3"/><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6"/><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-8.19-3.64a2 2 0 0 0-1.62 0L3 14a11.6 11.6 0 0 0 2.81 7.76"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol><symbol id="i-nav" viewBox="0 0 24 24"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol><symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol><symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-clipcheck" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol><symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-folder" viewBox="0 0 24 24"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.27 21a2 2 0 0 0 3.46 0"/><path d="M3.26 15.33A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.67C19.41 13.96 18 12.5 18 8A6 6 0 0 0 6 8c0 4.5-1.41 5.96-2.74 7.33"/></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol><symbol id="i-crit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-dash" viewBox="0 0 24 24"><path d="M10.1 2.18a10 10 0 0 1 3.8 0"/><path d="M13.9 21.82a10 10 0 0 1-3.8 0"/><path d="M17.61 3.72a10 10 0 0 1 2.69 2.7"/><path d="M2.18 13.9a10 10 0 0 1 0-3.8"/><path d="M20.28 17.61a10 10 0 0 1-2.7 2.69"/><path d="M21.82 10.1a10 10 0 0 1 0 3.8"/><path d="M3.72 6.39a10 10 0 0 1 2.7-2.69"/><path d="M6.39 20.28a10 10 0 0 1-2.69-2.7"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol><symbol id="i-cal" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol><symbol id="i-clip" viewBox="0 0 24 24"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol><symbol id="i-filecheck" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="m9 15 2 2 4-4"/></symbol><symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol><symbol id="i-sheet" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 17.5v-11"/></symbol><symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol><symbol id="i-fuel" viewBox="0 0 24 24"><path d="M3 22h12"/><path d="M4 9h10"/><path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18"/><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0V9.83a2 2 0 0 0-.59-1.42L18 5"/></symbol><symbol id="i-box" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.73a2 2 0 0 0 2 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol><symbol id="i-forklift" viewBox="0 0 24 24"><path d="M12 12H5a2 2 0 0 0-2 2v5"/><circle cx="13" cy="19" r="2"/><circle cx="5" cy="19" r="2"/><path d="M8 19h3m5-17v17h6M6 12V7c0-1.1.9-2 2-2h3l5 5"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol><symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol><symbol id="i-money" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.17a2 2 0 0 0-.59-1.42L12 12l-4.41 4.41A2 2 0 0 0 7 17.83V22"/><path d="M7 2v4.17a2 2 0 0 0 .59 1.42L12 12l4.41-4.41A2 2 0 0 0 17 6.17V2"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol></defs></svg>
-<div class="top"><div class="wrap">
+<div class="top reader-top"><div class="wrap">
   <img class="logo" alt="NIT" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgZGF0YS1uYW1lPSJMYXllciAyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MC44IDMwLjY1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiAjMmUzMTkyOwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIGZpbGw6ICM4MGQxZTk7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnIGlkPSJMYXllcl8xLTIiIGRhdGEtbmFtZT0iTGF5ZXIgMSI+CiAgICA8Zz4KICAgICAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI0Ni40IiB5PSIuMDQiIHdpZHRoPSIxMC41MyIgaGVpZ2h0PSIzMC41MiIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHk9Ii4wMiIgd2lkdGg9IjEwLjUyIiBoZWlnaHQ9IjMwLjU2Ii8+CiAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTMwLjg5LDE2LjU1djEzLjkzczAsLjAyLDAsMEwxMy4wMSwxMy40N3MwLDAsMCwwVi4wNnMwLS4wMiwwLDBsMTcuODgsMTYuNDlzMCwwLDAsMCIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjMzLjM4IiB5PSIxMC42OSIgd2lkdGg9IjEwLjUzIiBoZWlnaHQ9IjE5Ljg3Ii8+CiAgICAgIDxwb2x5Z29uIGNsYXNzPSJjbHMtMiIgcG9pbnRzPSIzMy4zOCA4Ljc1IDMzLjM4IC4wMiA0My45MSAuMDIgMzMuMzggOC43NSIvPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjU4Ljk1IiB5PSIxMS4yIiB3aWR0aD0iOS40IiBoZWlnaHQ9IjcuMzIiLz4KICAgICAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI4MC40NSIgd2lkdGg9Ii4zNSIgaGVpZ2h0PSIzMC42NSIvPgogICAgPC9nPgogIDwvZz4KPC9zdmc+">
-  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+  <nav class="report-nav" id="tabs" aria-label="Report navigation"></nav>
   <button class="lang" id="lang" type="button"></button>
-</div><nav class="subnav" id="subnav" aria-label="Pages" hidden><div class="wrap" id="subnav-in"></div></nav></div>
-<main id="main"></main>
+</div></div>
+<main id="main" tabindex="-1"></main>
 <div id="sheet-host"></div>
 <div id="viewer-host"></div>
 <script>
@@ -291,8 +359,8 @@ ul.ticks.done li::before{background:var(--ok)}
 const D = {}, FILES = ['thumbs','thefts','damage','media-ps','ops-transfers','warehouses','ceo','documents','reports','processes','staff','media-add','media-mail','media-wa','docs-add','ops-scrap2','dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','ops-transport','ops-generators','ops-shipping','ops-scrap','ops-safety','ops-suppliers','ops-aramco','ops-field','ops-latest','ops-security','ops-facilities','ops-sitefiles','ops-weekly','ops-circulars','ops-pettycash','ops-requests','ops-fekry','ops-hiring','ops-whatsapp','emails-weekly','emails-circulars','emails-requests','emails-fekry','emails-pettycash','emails-hiring','emails-sitefiles','emails-whatsapp','emails-facilities','emails-scrap','emails-security','emails-latest','emails-field','emails-wachat','leases-add','ops-leases','ops-wachat','chats-wachat','emails-elite','ops-elite','sitesafety-add','ops-oracle','oracle-deep','ops-valuation','ops-purchasing','emails-dossier-central','emails-dossier-east','emails-dossier-west','emails-dossier-north','emails-dossier-south','emails-west','emails-transfers','scrapsales','emails-scrapsales'];
 let lang = 'en';
 try { lang = localStorage.getItem('nit-lang') || 'en'; } catch (e) {}
-const S = { wf:{region:'all',type:'all',status:'all',city:'all',q:''}, ceo:'1', df:{status:'all',group:'all',q:''}, rf:{status:'all'}, proc:null };
-const GROUPS = [['overview','Overview','الملخص',['overview']],['review','CEO review','مراجعة الرئيس',['ceo','thefts','damage','plan','latest']],['network','Warehouses','المستودعات',['warehouses','staff','elite','security','leases','facilities','sitefiles','aramco']],['governance','Governance','الحوكمة',['documents','reports','oracle','valuation','weekly','circulars','processes']],['operations','Operations','العمليات',['purchasing','transfers','transport','generators','shipping','scrap','scrapsales','safety','suppliers','pettycash']],['voice','Requests & team','الطلبات والفريق',['requests','fekry','hiring','field']]];
+const S = { wf:{region:'all',type:'all',status:'all',city:'all',q:''}, df:{status:'all',group:'all',q:''}, rf:{status:'all'}, proc:null };
+const GROUPS = [['overview','Overview','الملخص',['overview']],['review','CEO review','مراجعة الرئيس',['ceo','thefts','damage','plan','latest']],['network','Warehouses','المستودعات',['warehouses','staff','elite','security','leases','facilities','sitefiles','aramco']],['governance','Governance','الحوكمة',['documents','reports','oracle','valuation','weekly','circulars','processes']],['operations','Operations','العمليات',['purchasing','transfers','transport','generators','shipping','scrap','scrapsales','safety','suppliers','pettycash']],['voice','Requests & team','الطلبات والفريق',['requests','fekry','hiring','field','whatsapp','wachat']]];
 const PAGES = {overview:['Overview','الملخص'], ceo:['SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة'], thefts:['Thefts and attempts','السرقات ومحاولات السرقة'], damage:['Damage and shortages','التلف والنقص'], plan:['Action plan','خطة العمل'], warehouses:['Site cards','بطائق المواقع'], staff:['Staff and postings','الموظفون وأماكنهم'], aramco:['Aramco projects','مشاريع أرامكو'], documents:['SOPs & forms','الإجراءات والنماذج'], reports:['Reports & KPIs','التقارير والمؤشرات'], processes:['Process maps','خرائط العمليات'], transport:['Transport & equipment','النقل والمعدات'], generators:['Generators','المولدات'], shipping:['Shipping & customs','الشحن والتخليص'], scrap:['Scrap & surplus','الخردة والفائض'], safety:['Safety & facilities','السلامة والمرافق'], suppliers:['Suppliers & invoices','الموردون والفواتير'], field:['Supervisor issues & proposals','مشاكل ومقترحات المشرف'], latest:['Last 72 hours','آخر 72 ساعة'], security:['Security & assets','الأمن والأصول'], facilities:['Leases & exits','العقود والإخلاء'], sitefiles:['Signed forms & site files','النماذج الموقعة وملفات المواقع'], weekly:['Weekly reports','التقارير الدورية'], circulars:['Circulars','التعاميم'], pettycash:['Petty cash','العهدة النقدية'], requests:['Store requests','طلبات المستودعات'], fekry:['Proposals to Supply Chain','المقترحات لسلسلة الإمداد'], hiring:['Manpower & hiring','القوى العاملة والتوظيف'], whatsapp:['WhatsApp groups','مجموعات الواتساب'], leases:['Leases, renewals & rent','العقود والتجديد والإيجار'], elite:['CCTV, fire & civil defence','الكاميرات والحريق والدفاع المدني'], oracle:['Oracle: what it gives and what it cannot','أوراكل: وش يعطي ووش ما يعطي'], valuation:['Material value: Oracle vs the stores','قيمة المواد: Oracle مقابل المستودعات'], purchasing:['Requests, POs & job orders','الطلبات وأوامر الشراء وأوامر العمل'], transfers:['Material transfers','نقل المواد بين المشاريع'], scrapsales:['Scrap sales register','سجل مبيعات الخردة'], wachat:['WhatsApp with Amr & Fekry','واتساب مع عمرو وفكري']};
 const OPS = ['transport','generators','shipping','scrap','safety','suppliers','aramco','field','latest','security','facilities','sitefiles','weekly','circulars','pettycash','requests','fekry','hiring','whatsapp','leases','wachat','elite','oracle','valuation','purchasing','transfers'];
 const TEAMS = ['dossier-central','dossier-east','dossier-west','dossier-north','dossier-south','elite','wachat','weekly','circulars','requests','fekry','pettycash','hiring','sitefiles','whatsapp','facilities','scrap','security','latest','field','west','transfers','scrapsales'];
@@ -337,32 +405,39 @@ function vOverview() {
   const rbars = regs.map(r => `<div class="bar"><span>${T(r.name)}</span><i><b style="width:${Math.round(100*(r.sites||0)/mx)}%"></b></i><span>${nf(r.sites)}</span></div>`).join('');
   const sbars = regs.map(r => `<div class="bar"><span>${T(r.name)}</span><i><b style="width:${Math.round(100*(r.staff||0)/Math.max(1,...regs.map(x=>x.staff||0)))}%"></b></i><span>${nf(r.staff)}</span></div>`).join('');
   const causes = (c?.causes || []).map(x => `<div class="cause"><div class="num">${L('Cause','السبب')} ${h(x.n)}</div><h3>${T(x.title)}</h3><p>${T(x.text)}</p>${has(x.proof) ? `<div class="kv">${x.proof.map(p => `<span><b>${T(p.value)}</b> ${T(p.label)}</span>`).join('')}</div>` : ''}</div>`).join('');
-  const ds = D.documents?.summary?.by_status || {}, rs = D.reports?.summary || {};
-  const links = [
-    ['warehouses','warehouse', L('Warehouses and stores','المستودعات والمخازن'), `${nf(N('sites'))} ${L('sites, by region, city and type; staff, lease, cost, photos','موقع حسب المنطقة والمدينة والنوع، مع الموظفين والعقد والتكلفة والصور')}`],
-    ['ceo','target', L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة'), L('Answer, numbers, example and evidence for each point','جواب وأرقام ومثال وأدلة لكل نقطة')],
-    ['documents','filecheck', L('SOPs, policies and forms','الإجراءات والسياسات والنماذج'), has(ds.signed) ? `${nf(ds.signed)} ${L('signed','موقّع')} · ${nf(ds.email_approved||0)} ${L('approved by email','معتمد بالإيميل')} · ${nf(ds.in_use_unsigned||0)} ${L('in use, not signed','مستخدم وغير موقّع')}` : L('What is signed, what is used, what is proposed','الموقّع، والمستخدم، والمقترح')],
-    ['reports','chart', L('Reports, SLA and KPIs','التقارير واتفاقية الخدمة والمؤشرات'), has(rs.required) ? `${nf(rs.required)} ${L('requirements tracked','متطلب نتابعه')} · ${nf((rs.delivered||0)+(rs.partly||0))} ${L('in place or running','مطبّق أو يُنفَّذ')} · ${nf(rs.not_started||0)} ${L('not started','لم يبدأ')}` : L('What is required from us and what we deliver','المطلوب منا وما نسلّمه')],
-    ['processes','route', L('Process maps','خرائط العمليات'), L('How each store process should run and where it breaks','كيف تمشي كل عملية وأين تتعطل')],
-    ['plan','clipcheck', L('Action plan and decisions','خطة العمل والقرارات'), L('Owner, due date, measure and who verifies','المسؤول والموعد والمقياس ومن يتحقق')],
-    ...(D.staff ? [['staff','users', L('Staff and postings','الموظفون وأماكنهم'), L('Every Logistics employee and where they are posted','كل موظفي اللوجستيات وأماكن تكليفهم')]] : []),
-    ...['transport','generators','shipping','scrap','safety','suppliers','aramco','field'].filter(id => D['ops-' + id]).map(id => [id, ({transport:'truck',generators:'zap',shipping:'ship',scrap:'recycle',safety:'shield',suppliers:'handshake',aramco:'building',field:'bell'})[id], L(PAGES[id][0], PAGES[id][1]), T(D['ops-' + id].tagline)])
-  ].map(x => `<button class="tile" type="button" data-go="${x[0]}"><div style="color:var(--accent)">${ic(x[1])}</div><div class="l" style="font-weight:500;font-size:16.5px">${x[2]}</div><div class="n">${x[3]}</div></button>`).join('');
-  return `<div class="cover"><div class="wrap">
-    <div class="eyebrow">${L('CEO review · 29 November 2026','مراجعة الرئيس التنفيذي · 29 نوفمبر 2026')}</div>
-    <h1>${L('Store & Warehouse Management: <b>SOP compliance and accountability</b>','إدارة المخازن والمستودعات: <b>الالتزام بالإجراءات والمساءلة</b>')}</h1>
-    <div class="who"><span>${L('Abdulrahman Khalid Hussein, Logistics Manager','عبدالرحمن خالد حسين، مدير اللوجستيات')}</span><span>${L('Period: 24 September 2025 to today','الفترة: من 24 سبتمبر 2025 إلى اليوم')}</span></div>
-    ${has(c?.bottom_line) ? `<p class="bottomline">${T(c.bottom_line)}</p>` : ''}
-  </div></div><div class="wrap">
-  ${head ? `<section class="blk"><h2>${L('The picture in six numbers','الصورة في ستة أرقام')}</h2><div class="tiles">${head}</div></section>` : ''}
-  <section class="blk"><h2>${L('The network today','الشبكة اليوم')}</h2>
+  const incident = D.thefts?.cases?.find(x => x.id === 'INC-214');
+  const estimate = incident?.value_sar == null ? '' : Number(incident.value_sar).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+  const incidentReport = incident?.reports?.find(x => x.file?.endsWith('/logistics-brief-report-2026-11-23.pdf'));
+  const site = w?.sites?.find(x => x.code === incident?.site_code);
+  const photo = site?.photos?.find(x => x.file?.endsWith('/05.jpg'));
+  const weekly = c?.achievements?.find(x => x.title?.en === 'Weekly stock reporting expanded');
+  const incidentLink = incidentReport
+    ? `<button class="brief-link" type="button" data-open="${reg({file:incidentReport.file, title:t(incidentReport.title), kind:'pdf'})}">${L('Read the incident report','تقرير الواقعة')}</button>`
+    : `<a class="brief-link" href="#thefts">${L('View the incident register','سجل الحوادث')}</a>`;
+  const period = c?.window_start && c?.as_of ? L(dt(c.window_start) + ' to ' + dt(c.as_of), 'من ' + dt(c.window_start) + ' إلى ' + dt(c.as_of)) : '';
+  return `<header class="cover"><div class="wrap"><div class="cover-copy">
+    <div class="eyebrow">${L('CEO briefing','عرض للرئيس التنفيذي')}${period ? ' · ' + period : ''}</div>
+    <h1>${L('Store and warehouse management','إدارة المخازن والمستودعات')}</h1>
+    <p class="subject">${L('SOP compliance and accountability','الالتزام بالإجراءات والمساءلة')}</p>
+    <p class="who">${L('Abdulrahman Khalid Hussein · Logistics Manager','عبدالرحمن خالد حسين · مدير اللوجستيات')}</p>
+    <a class="brief-start" href="#ceo/1">${L('Start the CEO briefing','ابدأ بأسئلة الرئيس')}</a>
+  </div>${photo ? `<figure class="cover-photo"><img src="${h(photo.file)}" alt="${T(photo.caption || photo.title)}"><figcaption>${L('Cable storage yard · Jubail warehouse','ساحة تخزين الكابلات · مستودع الجبيل')}</figcaption></figure>` : ''}</div></header>
+  <div class="wrap"><section class="blk"><h2>${L('Executive summary','الخلاصة التنفيذية')}</h2><div class="brief-grid">
+    ${incident ? `<article class="brief-point"><h3>${L('The Jubail theft','سرقة مستودع الجبيل')}</h3><p>${L('On ' + dt(incident.date) + ', the site reported 1,120 m of copper tape stolen. A police report was filed. The estimated SAR ' + estimate + ' awaits a stock count and purchase-price check.', 'أبلغ الموقع في ' + dt(incident.date) + ' عن سرقة 1,120 مترًا من شريط النحاس، ورُفع بلاغ للشرطة. التقدير الأولي ' + estimate + ' ريال، بانتظار مطابقة الكمية مع الجرد والسعر مع أمر الشراء.')}</p>${incidentLink}</article>` : ''}
+    ${weekly ? `<article class="brief-point"><h3>${L('Weekly stock reporting','التقارير الأسبوعية للمخزون')}</h3><p>${L('The October review recorded an increase from 16 to 26 warehouses submitting weekly stock reports. Reconciling movements against Oracle remains open.', 'أظهرت مراجعة أكتوبر ارتفاع عدد المستودعات التي ترفع تقرير المخزون الأسبوعي من 16 إلى 26. وما زالت حركات المواد بحاجة إلى المطابقة مع Oracle.')}</p><a class="brief-link" href="#ceo/did">${L('Review the actions taken','الإجراءات المنفّذة')}</a></article>` : ''}
+    ${has(c?.decisions) ? `<article class="brief-point"><h3>${L('Decisions requested','القرارات المطلوبة')}</h3><p>${L('Management is asked to decide on ' + nf(c.decisions.length) + ' proposals. They include commissioning a physical count, piloting transfer reconciliation in Oracle and assigning independent verification of closure.', 'أمام الإدارة ' + nf(c.decisions.length) + ' مقترحات، منها تكليف لجنة بالجرد، وتجربة مطابقة التحويلات في Oracle، وتسمية جهة مستقلة تتحقق من إقفال الإجراءات.')}</p><a class="brief-link" href="#plan">${L('View decisions and owners','القرارات والجهات المسؤولة')}</a></article>` : ''}
+  </div></section>
+  <section class="blk review-details"><h2>${L('Supporting detail','تفاصيل المراجعة')}</h2>
+  ${head ? `<details><summary>${L('Key figures for the review period','مؤشرات فترة المراجعة')}</summary><div class="tiles">${head}</div></details>` : ''}
+  <details><summary>${L('Warehouse network by region','شبكة المستودعات حسب المنطقة')}</summary><div>
     <p class="sub" style="margin-bottom:12px">${nf(N('sites'))} ${L('sites','موقع')}: ${nf(N('active'))} ${L('active','نشط')}, ${nf(N('closing'))} ${L('closing','تحت الإغلاق')} · ${nf(N('regions'))} ${L('regions','مناطق')} · ${nf(N('cities'))} ${L('cities','مدينة')} · ${nf(N('staff'))} ${L('Logistics staff','موظف لوجستيات')} · ${nf(N('storekeepers'))} ${L('storekeepers and supervisors','أمين مستودع ومشرف')}</p>
     <div class="tiles">${types}</div>
     <div class="tiles" style="margin-top:12px">${[[has(tt.annual_rent_sar) ? money(tt.annual_rent_sar) : null, L('rent per year, before VAT','إيجار سنوي قبل الضريبة'), has(tt.leases_current) ? nf(tt.leases_current) + ' ' + L('current leases','عقد ساري') : ''],[has(tt.total_area_m2) ? nf(tt.total_area_m2) + ' m²' : null, L('total area','إجمالي المساحة'), ''],[has(tt.cctv_cameras) ? nf(tt.cctv_cameras) : null, L('CCTV cameras','كاميرا مراقبة'), has(tt.sites_with_cctv_count ?? tt.sites_with_cctv) ? nf(tt.sites_with_cctv_count ?? tt.sites_with_cctv) + ' ' + L('sites, February count','موقع، حصر فبراير') : ''],[has(tt.stock_value_sar) ? money(tt.stock_value_sar) : null, L('stock value','قيمة المخزون'), has(tt.stock_as_of) ? dt(tt.stock_as_of) : '']].filter(x => x[0]).map(x => `<div class="tile"><div class="v" style="font-size:24px">${x[0]}</div><div class="l">${x[1]}</div>${x[2] ? `<div class="n">${x[2]}</div>` : ''}</div>`).join('')}</div>
     ${regs.length ? `<div class="split" style="margin-top:14px"><div class="panel"><h3>${L('Sites by region','المواقع حسب المنطقة')}</h3><div class="bars">${rbars}</div></div><div class="panel"><h3>${L('Staff by region','الموظفون حسب المنطقة')}</h3><div class="bars">${sbars}</div></div></div>` : ''}
-  </section>
-  ${causes ? `<section class="blk"><h2>${L('Why problems come back: three causes','ليش المشاكل ترجع: ثلاثة أسباب')}</h2><div class="causes">${causes}</div></section>` : ''}
-  <section class="blk"><h2>${L('What is on this page','محتوى الصفحة')}</h2><div class="tiles" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">${links}</div></section></div>`;
+    <a class="brief-link" href="#warehouses">${L('Open warehouse records','سجلات المستودعات')}</a>
+  </div></details>
+  ${causes ? `<details><summary>${L('Causes of recurring issues','أسباب تكرار المشكلات')}</summary><div class="causes">${causes}</div></details>` : ''}
+  </section></div>`;
 }
 
 /* ---------- warehouses ---------- */
@@ -540,27 +615,36 @@ const COVERAGE = [
 ];
 function coverage() {
   const ST = {covered:[L('Covered','مغطّى'),'ok'], partial:[L('Partly covered','مغطّى جزئياً'),'warn'], missing:[L('Missing','ناقص'),'bad']};
-  return `<section class="blk"><h2>${L('What you asked for, and where it is answered','المطلوب، ووين جوابه')}</h2><div class="tw"><table class="cov"><thead><tr><th>#</th><th>${L('Point','النقطة')}</th><th>${L('What was asked','المطلوب')}</th><th>${L('Status','الحالة')}</th><th>${L('Key figure','الرقم الأساسي')}</th><th>${L('Open','افتح')}</th></tr></thead><tbody>
-  ${COVERAGE.map(c => `<tr><td><b>${c.n}</b></td><td><b style="font-weight:500">${L(c.t[0], c.t[1])}</b></td><td class="sub" style="font-size:13.5px">${L(c.ask[0], c.ask[1])}</td><td class="st">${bdg(ST[c.st][0], ST[c.st][1])}</td><td style="font-size:14px">${L(c.fig[0], c.fig[1])}</td><td><div style="display:flex;flex-wrap:wrap;gap:6px">${c.go.map(g => g[0].startsWith('ceo:') ? `<button class="pill" type="button" data-ceo="${g[0].slice(4)}">${L(g[1][0], g[1][1])}</button>` : `<button class="pill" type="button" data-go="${g[0]}">${L(g[1][0], g[1][1])}</button>`).join('')}</div></td></tr>`).join('')}</tbody></table></div></section>`;
+  return `<details class="chapter-coverage"><summary>${L('All CEO questions and supporting records','جميع أسئلة الرئيس والمستندات الداعمة')}</summary><div class="tw"><table class="cov"><thead><tr><th>#</th><th>${L('Point','النقطة')}</th><th>${L('What was asked','المطلوب')}</th><th>${L('Status','الحالة')}</th><th>${L('Key figure','الرقم الأساسي')}</th><th>${L('Open','افتح')}</th></tr></thead><tbody>
+  ${COVERAGE.map(c => `<tr><td><b>${c.n}</b></td><td><b style="font-weight:500">${L(c.t[0], c.t[1])}</b></td><td class="sub" style="font-size:13.5px">${L(c.ask[0], c.ask[1])}</td><td class="st">${bdg(ST[c.st][0], ST[c.st][1])}</td><td style="font-size:14px">${L(c.fig[0], c.fig[1])}</td><td><div style="display:flex;flex-wrap:wrap;gap:6px">${c.go.map(g => `<a class="pill" href="#${g[0].replace('ceo:', 'ceo/')}">${L(g[1][0], g[1][1])}</a>`).join('')}</div></td></tr>`).join('')}</tbody></table></div></details>`;
 }
 
 /* ---------- CEO points ---------- */
 function vCeo() {
   const c = D.ceo; if (!c) return `<div class="wrap"><div class="phead"><h1>${L('Store &amp; Warehouse Management','إدارة المخازن والمستودعات')}</h1><p style="font-size:18px;color:var(--accent);font-weight:500;margin-top:4px">${L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة')}</p></div>${empty()}</div>`;
   const secs = c.sections || [];
-  const pills = secs.map(s => `<button class="pill" type="button" data-ceo="${h(s.n)}" aria-pressed="${S.ceo === String(s.n)}">${h(s.n)}. ${T(s.title)}</button>`).join('')
-    + `<button class="pill" type="button" data-ceo="did" aria-pressed="${S.ceo === 'did'}">${L('What we did','وش سوينا')}</button><button class="pill" type="button" data-ceo="audit" aria-pressed="${S.ceo === 'audit'}">${L('Internal audit','التدقيق الداخلي')}</button>`;
+  const requested = location.hash.split('/')[1] || '1';
+  const extraChapters = [['did', L('Department actions', 'أعمال الإدارة')], ['audit', L('Internal audit', 'التدقيق الداخلي')]];
+  const chapters = secs.map(s => [String(s.n), `${h(s.n)}. ${T(s.title)}`]);
+  const options = [...chapters, ...extraChapters];
+  const selected = options.some(([id]) => id === requested) ? requested : '1';
+  const selector = `<label>${L('Choose a question or section', 'اختر سؤالًا أو قسمًا')}<select id="ceo-chapter">${options.map(([id, name]) => `<option value="${h(id)}"${id === selected ? ' selected' : ''}>${name}</option>`).join('')}</select></label>`;
+  const index = chapters.findIndex(([id]) => id === selected);
+  const prev = index > 0 ? chapters[index - 1] : null;
+  const next = index >= 0 ? chapters[index + 1] : null;
+  const paging = `<div class="chapter-pages">${prev ? `<a href="#ceo/${prev[0]}">${L('Previous question', 'السؤال السابق')} · ${prev[0]}</a>` : ''}${next ? `<a href="#ceo/${next[0]}">${L('Next question', 'السؤال التالي')} · ${next[0]}</a>` : index >= 0 ? `<a href="#plan">${L('Review decisions', 'عرض القرارات المطلوبة')}</a>` : ''}</div>`;
+  const related = extraChapters.filter(([id]) => id !== selected).map(([id, name]) => `<a href="#ceo/${id}">${name}</a>`).join('');
   let body = '';
-  if (S.ceo === 'did') {
+  if (selected === 'did') {
     body = `<section class="blk"><h2>${L('What the department did since 24 September 2025','ما أنجزه القسم منذ 24 سبتمبر 2025')}</h2><div class="docs">${(c.achievements || []).map(a => `<div class="doc"><div class="hd"><span class="code">${dt(a.date)}</span>${has(a.metric) ? bdg(h(a.metric), 'ok') : ''}</div><h3>${T(a.title)}</h3><p class="note">${T(a.detail)}</p>${evCards(a.evidence)}</div>`).join('')}</div></section>
       ${has(c.timeline) ? `<section class="blk"><h2>${L('Timeline','التسلسل الزمني')}</h2><div class="tl">${c.timeline.map(e => `<div><time>${dt(e.date)}</time>${T(e.text)}</div>`).join('')}</div></section>` : ''}`;
-  } else if (S.ceo === 'audit') {
+  } else if (selected === 'audit') {
     const a = c.audit || {};
     body = `<section class="blk"><h2>${L('Internal audit','التدقيق الداخلي')} ${h(a.code || '')}</h2><p class="answer">${T(a.state)}</p>
       <div class="tw" style="margin-top:14px"><table><thead><tr><th>#</th><th>${L('Finding','الملاحظة')}</th><th>${L('Rating','التصنيف')}</th><th>${L('Done since Sep 2025','ما تم منذ سبتمبر 2025')}</th><th>${L('Still open','ما زال مفتوح')}</th></tr></thead><tbody>
       ${(a.findings || []).map(f => `<tr><td>${h(f.n)}</td><td>${T(f.title)}</td><td>${bdg(h(f.rating || ''), /high/i.test(f.rating || '') ? 'bad' : 'warn')}</td><td>${T(f.done)}</td><td>${T(f.open)}</td></tr>`).join('')}</tbody></table></div></section>`;
   } else {
-    const s = secs.find(x => String(x.n) === S.ceo) || secs[0];
+    const s = secs.find(x => String(x.n) === selected) || secs[0];
     if (s) {
       const tb = s.table && has(s.table.rows) ? `<div class="tw"><table><thead><tr>${s.table.columns.map(x => `<th>${T(x)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(r => `<tr>${r.map(x => `<td>${T(x)}${x && Array.isArray(x.ev) && x.ev.length ? `<div style="margin-top:8px">${evBtn(x.ev)}</div>` : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
       const dr = c.decision_rights, isAcc = /account/i.test(s.id || '') || String(s.n) === '7';
@@ -577,7 +661,9 @@ function vCeo() {
         ${has(s.evidence) ? `<section class="blk"><h2>${L('Evidence','الأدلة')}</h2>${evCards(s.evidence)}</section>` : ''}`;
     }
   }
-  return `<div class="wrap"><div class="phead"><h1>${L('Store &amp; Warehouse Management','إدارة المخازن والمستودعات')}</h1><p style="font-size:18px;color:var(--accent);font-weight:500;margin-top:4px">${L('SOP Compliance and Accountability','الالتزام بالإجراءات والمساءلة')}</p></div>${coverage()}<div class="pills" style="margin-top:22px">${pills}</div>${body}</div>`;
+  return `<div class="wrap"><div class="phead"><h1>${L('CEO questions','أسئلة الرئيس التنفيذي')}</h1><p>${L('Store and warehouse management · SOP compliance and accountability','إدارة المخازن والمستودعات · الالتزام بالإجراءات والمساءلة')}</p></div>
+    <div class="chapter-tools">${selector}${paging}</div>${body}
+    <div class="chapter-extras">${related}</div>${coverage()}</div>`;
 }
 function evBtn(ids) { const all = D.ceo?.evidence || [], items = ids.map(id => all.find(e => e.id === id)).filter(Boolean); if (!items.length) return '';
   const idx = items.map(e => reg({file:e.file, title:t(e.title), kind: has(e.file) ? kindOf(e.file) : 'email', email:e.email, date:e.date}));
@@ -588,20 +674,39 @@ function vDocs() {
   const d = D.documents; if (!d) return `<div class="wrap"><div class="phead"><h1>${L('SOPs, policies and forms','الإجراءات والسياسات والنماذج')}</h1></div>${empty()}</div>`;
   const docs = d.documents || [], f = S.df, q = f.q.trim().toLowerCase();
   const byId = Object.fromEntries(docs.map(x => [x.id, x]));
-  const list = docs.filter(x => !(x.earlier_of && byId[x.earlier_of])).filter(x => (f.status === 'all' || x.status === f.status) && (f.group === 'all' || x.group === f.group) && (!q || [x.code, x.title?.en, x.title?.ar, x.note?.en, x.note?.ar].join(' ').toLowerCase().includes(q)));
+  const matches = docs.filter(x => (f.status === 'all' || x.status === f.status) && (f.group === 'all' || x.group === f.group) && (!q || [x.code, x.title?.en, x.title?.ar, x.note?.en, x.note?.ar].join(' ').toLowerCase().includes(q)));
+  const parentByRevision = new Map();
+  for (const doc of docs) {
+    for (const id of doc.earlier || []) parentByRevision.set(id, doc.id);
+  }
+  const families = new Map();
+  for (const doc of matches) {
+    const parent = byId[doc.earlier_of] || byId[parentByRevision.get(doc.id)] || doc;
+    if (!families.has(parent.id)) families.set(parent.id, []);
+    families.get(parent.id).push(doc);
+  }
+  const list = docs.filter(doc => families.has(doc.id));
   const pills = `<button class="pill" type="button" data-df="status" data-val="all" aria-pressed="${f.status === 'all'}">${L('All','الكل')}<small>${docs.length}</small></button>` + Object.keys(DST).filter(k => docs.some(x => x.status === k)).map(k => `<button class="pill" type="button" data-df="status" data-val="${k}" aria-pressed="${f.status === k}">${lab(DST,k)}<small>${docs.filter(x => x.status === k).length}</small></button>`).join('');
   const card = x => { const s = DST[x.status] || [x.status, x.status, '']; const c = x.circulated || {};
-    return `<div class="doc"><div class="hd"><span class="code">${h(x.code || '')}${has(x.rev) ? ' · Rev ' + h(x.rev) : ''}</span>${bdg(L(s[0], s[1]), s[2])}</div><h3>${T(x.title)}</h3>
+    const versions = families.get(x.id);
+    return `<div class="doc">${versions.includes(x) ? '' : `<p class="sub">${L('Match in an earlier version','التطابق في نسخة سابقة')}</p>`}<div class="hd"><span class="code">${h(x.code || '')}${has(x.rev) ? ' · Rev ' + h(x.rev) : ''}</span>${bdg(L(s[0], s[1]), s[2])}</div><h3>${T(x.title)}</h3>
       ${has(x.governs) ? `<p class="sub">${T(x.governs)}</p>` : ''}${has(x.note) ? `<p class="note">${T(x.note)}</p>` : ''}
       <div class="meta">${has(x.created) ? `<span>${L('Created','تاريخ الإنشاء')}: ${dt(x.created)}</span>` : ''}${has(x.prepared_by) ? `<span>${L('Prepared by','أعدّه')}: ${h(x.prepared_by)}</span>` : ''}${has(x.approved_by) ? `<span>${L('Approved by','اعتمده')}: ${h(x.approved_by)}${has(x.approved_on) ? ' · ' + dt(x.approved_on) : ''}</span>` : ''}${has(c.on) ? `<span>${L('Circulated','عُمّم')}: ${dt(c.on)}${has(c.by) ? ' · ' + h(c.by) : ''}</span>` : ''}${has(x.used_in_practice) && x.used_in_practice !== 'unknown' ? `<span>${L('Used in practice','مستخدم فعلياً')}: ${({yes:L('yes','نعم'), partly:L('partly','جزئياً'), no:L('no','لا')})[x.used_in_practice] || h(x.used_in_practice)}</span>` : ''}</div>
       ${openBtn(x.file, t(x.title), L('Open the document','فتح المستند'))}
-      ${(x.earlier || []).map(id => byId[id]).filter(Boolean).map(e => `<div style="margin-top:6px;border-top:1px dashed var(--line);padding-top:10px;display:grid;gap:6px"><div class="hd"><span class="code">${L('Earlier version','نسخة سابقة')} · ${h(e.code || '')}${has(e.rev) ? ' · Rev ' + h(e.rev) : ''}</span>${bdg(L('Earlier version','نسخة سابقة'), '')}</div><b style="font-weight:500">${T(e.title)}</b><p class="sub">${T(e.version_note) || T(e.note)}</p>${openBtn(e.file, t(e.title), L('Open the earlier version','فتح النسخة السابقة'))}</div>`).join('')}</div>`; };
+      ${versions.filter(e => e !== x).map(e => `<div style="margin-top:6px;border-top:1px dashed var(--line);padding-top:10px;display:grid;gap:6px"><div class="hd"><span class="code">${L('Earlier version','نسخة سابقة')} · ${h(e.code || '')}${has(e.rev) ? ' · Rev ' + h(e.rev) : ''}</span>${bdg(L('Earlier version','نسخة سابقة'), '')}</div><b style="font-weight:500">${T(e.title)}</b><p class="sub">${T(e.version_note) || T(e.note)}</p>${openBtn(e.file, t(e.title), L('Open the earlier version','فتح النسخة السابقة'))}</div>`).join('')}</div>`; };
   const groups = (d.groups || []).filter(g => list.some(x => x.group === g.id));
-  const body = groups.length ? groups.map(g => `<div class="region-h"><h2>${T(g.name)}</h2><span class="count"><b>${list.filter(x => x.group === g.id).length}</b></span></div><div class="docs">${list.filter(x => x.group === g.id).map(card).join('')}</div>`).join('') + (list.some(x => !groups.find(g => g.id === x.group)) ? `<div class="docs" style="margin-top:16px">${list.filter(x => !groups.find(g => g.id === x.group)).map(card).join('')}</div>` : '') : `<div class="docs">${list.map(card).join('')}</div>`;
+  const groupSections = groups.map(g => {
+    const members = list.filter(x => x.group === g.id);
+    const count = members.reduce((total, x) => total + families.get(x.id).length, 0);
+    return `<div class="region-h"><h2>${T(g.name)}</h2><span class="count"><b>${count}</b></span></div><div class="docs">${members.map(card).join('')}</div>`;
+  });
+  const ungrouped = list.filter(x => !groups.some(g => g.id === x.group));
+  if (ungrouped.length) groupSections.push(`<div class="docs">${ungrouped.map(card).join('')}</div>`);
+  const body = groupSections.join('') || `<p class="empty">${L('No documents match your search or filters.','لا توجد مستندات تطابق البحث أو التصفية.')}</p>`;
   return `<div class="wrap"><div class="phead"><h1>${L('SOPs, policies and forms','الإجراءات والسياسات والنماذج')}</h1><p>${L('Every document that governs stores and warehouses, with its real status: signed, approved by email, used without signature, draft or proposed.','كل مستند يحكم المخازن والمستودعات مع حالته الفعلية: موقّع، أو معتمد بالإيميل، أو مستخدم بدون توقيع، أو مسودة، أو مقترح.')}</p></div>
   <div class="pills">${pills}</div>
-  <div class="toolbar"><label>${L('Search code or title','بحث بالرمز أو العنوان')}<input id="df-q" type="search" value="${h(f.q)}"></label><span class="count"><b>${list.length}</b> ${L('documents','مستند')}</span></div>
-  ${body || empty()}
+  <div class="toolbar"><label>${L('Search code or title','بحث بالرمز أو العنوان')}<input id="df-q" type="search" value="${h(f.q)}"></label><span class="count" aria-live="polite"><b>${matches.length}</b> ${L(matches.length === 1 ? 'document' : 'documents','مستند')}</span></div>
+  ${body}
   ${has(d.timeline) ? `<section class="blk"><h2>${L('How the documents came about','تسلسل صدور المستندات')}</h2><div class="tl">${d.timeline.map(e => `<div><time>${dt(e.date)}</time>${T(e.text)}</div>`).join('')}</div></section>` : ''}</div>`;
 }
 
@@ -966,21 +1071,40 @@ async function renderPdf(file, st) {
 function closeLayer(which) { $(which === 'viewer' ? '#viewer-host' : '#sheet-host').innerHTML = ''; if (!$('#viewer-host').innerHTML && !$('#sheet-host').innerHTML) document.body.style.overflow = ''; }
 
 /* ---------- shell ---------- */
-const VIEWS = {scrapsales:vScrapSales, thefts:vThefts, damage:vDamage, overview:vOverview, warehouses:vWarehouses, ceo:vCeo, documents:vDocs, reports:vReports, processes:vProc, plan:vPlan, staff:vStaff};
+const MAIN_NAV = [
+  ['overview','overview','Executive summary','الملخص التنفيذي'],
+  ['ceo','ceo/1','CEO questions','أسئلة الرئيس التنفيذي'],
+  ['plan','plan','Decisions and actions','القرارات والإجراءات'],
+  ['library','library','Evidence library','مكتبة الأدلة']
+];
+function vLibrary() {
+  const sections = GROUPS.map(([group, en, ar, ids]) => {
+    const pages = ids.filter(id => !MAIN_NAV.some(([page]) => page === id) && avail(id));
+    if (!pages.length) return '';
+    const title = group === 'review' ? L('Incident and status reports','تقارير الحوادث والمستجدات') : L(en, ar);
+    return `<section class="library-group"><h2>${title}</h2><ul class="library-links">${pages.map(id => `<li><a href="#${id}">${L(...PAGES[id])}</a></li>`).join('')}</ul></section>`;
+  }).join('');
+  return `<div class="wrap"><div class="phead"><h1>${L('Evidence library','مكتبة الأدلة')}</h1></div><div class="library-grid">${sections}</div></div>`;
+}
+const VIEWS = {library:vLibrary,scrapsales:vScrapSales, thefts:vThefts, damage:vDamage, overview:vOverview, warehouses:vWarehouses, ceo:vCeo, documents:vDocs, reports:vReports, processes:vProc, plan:vPlan, staff:vStaff};
 OPS.forEach(id => VIEWS[id] = () => vOps(id));
 const avail = id => id === 'scrapsales' ? !!D.scrapsales : id === 'thefts' ? !!D.thefts : id === 'damage' ? !!D.damage : id === 'oracle' ? !!(D['ops-oracle'] || D['oracle-deep']) : OPS.includes(id) ? !!D['ops-' + id] : id === 'staff' ? !!D.staff : true;
-const groupOf = id => GROUPS.find(g => g[3].includes(id)) || GROUPS[0];
-function route() { const r = (location.hash || '').replace('#', ''); return VIEWS[r] && avail(r) ? r : 'overview'; }
+function route() {
+  const hash = location.hash.slice(1);
+  if (/^ceo(?:\/[^/]*)?$/.test(hash)) return 'ceo';
+  return Object.hasOwn(VIEWS, hash) && avail(hash) ? hash : 'overview';
+}
 function draw(keepScroll) {
   const r = route(); document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   if (!$('#sheet-host').innerHTML && !$('#viewer-host').innerHTML) REG_ITEMS = [];
-  const g = groupOf(r);
-  $('#tabs').innerHTML = GROUPS.filter(x => x[3].some(avail)).map(x => `<button type="button" data-go="${x[3].find(avail)}" ${x === g ? 'aria-current="page"' : ''}>${L(x[1], x[2])}</button>`).join('');
-  const subs = g[3].filter(avail); $('#subnav').hidden = subs.length < 2;
-  $('#subnav-in').innerHTML = subs.map(id => `<button type="button" data-go="${id}" ${id === r ? 'aria-current="page"' : ''}>${L(PAGES[id][0], PAGES[id][1])}</button>`).join('');
+  const inLibrary = !MAIN_NAV.some(([page]) => page === r);
+  const active = inLibrary ? 'library' : r;
+  $('#tabs').setAttribute('aria-label', L('Report navigation','التنقل في التقرير'));
+  $('#tabs').innerHTML = MAIN_NAV.map(([id, hash, en, ar]) => `<a href="#${hash}"${id === active ? ` aria-current="${inLibrary ? 'location' : 'page'}"` : ''}>${L(en, ar)}</a>`).join('');
   $('#lang').textContent = lang === 'ar' ? 'English' : 'العربية';
   ($('#dash')||{}).textContent = L('Full department dashboard ↗','لوحة القسم الكاملة ↗');
-  const y = window.scrollY; $('#main').innerHTML = VIEWS[r](); if (r === 'processes') loadFlow(); if (keepScroll) window.scrollTo(0, y);
+  const back = inLibrary ? `<div class="wrap"><a class="library-back" href="#library">${L('Back to evidence library','العودة إلى مكتبة الأدلة')}</a></div>` : '';
+  const y = window.scrollY; $('#main').innerHTML = back + VIEWS[r](); if (r === 'processes') loadFlow(); if (keepScroll) window.scrollTo(0, y);
 }
 function refocus(id) { const el = document.getElementById(id); if (el) { el.focus(); const v = el.value; el.value = ''; el.value = v; } }
 document.addEventListener('click', e => {
@@ -995,7 +1119,6 @@ document.addEventListener('click', e => {
   if (d.site) { siteSheet(d.site); return; }
   if (d.go) { if (d.type) S.wf = {region:'all', type:d.type, status:'all', city:'all', q:''}; if (route() === d.go) draw(); else location.hash = d.go; window.scrollTo(0, 0); return; }
   if (d.wf) { if (d.wf === 'status') S.wf.status = S.wf.status === d.val ? 'all' : d.val; else S.wf[d.wf] = d.val; if (d.wf === 'region') S.wf.city = 'all'; draw(true); return; }
-  if (d.ceo) { S.ceo = d.ceo; draw(true); return; }
   if (d.df) { S.df[d.df] = d.val; draw(true); return; }
   if (d.rf) { S.rf.status = d.rf; draw(true); return; }
   if (d.proc) { S.proc = d.proc; draw(true); return; }
@@ -1003,12 +1126,12 @@ document.addEventListener('click', e => {
   if (d.dmg) { S.dmg = d.dmg; draw(true); return; }
   if (d.sf) { S.sf[d.sf] = d.val; draw(true); return; }
 });
-document.addEventListener('change', e => { if (e.target.id === 'wf-city') { S.wf.city = e.target.value; draw(true); } });
+document.addEventListener('change', e => { if (e.target.id === 'ceo-chapter') { location.hash = 'ceo/' + e.target.value; return; } if (e.target.id === 'wf-city') { S.wf.city = e.target.value; draw(true); } });
 document.addEventListener('input', e => { if (e.target.id === 'wf-q') { S.wf.q = e.target.value; draw(true); refocus('wf-q'); } if (e.target.id === 'df-q') { S.df.q = e.target.value; draw(true); refocus('df-q'); } if (e.target.id === 'sf-q') { S.sf.q = e.target.value; draw(true); refocus('sf-q'); } });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('#viewer-host').innerHTML) closeLayer('viewer'); else if ($('#sheet-host').innerHTML) closeLayer('sheet'); }
   if ($('#viewer-host').innerHTML && VW.set.length > 1 && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { VW.i = (VW.i + (e.key === 'ArrowRight' ? 1 : -1) + VW.set.length) % VW.set.length; drawViewer(); } });
 $('#lang').addEventListener('click', () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('nit-lang', lang); } catch (e) {} closeLayer('viewer'); closeLayer('sheet'); draw(true); });
-window.addEventListener('hashchange', () => { closeLayer('viewer'); closeLayer('sheet'); draw(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { closeLayer('viewer'); closeLayer('sheet'); draw(); $('#main').focus({preventScroll:true}); window.scrollTo(0, 0); });
 async function boot() { draw();
   await Promise.all(FILES.map(async f => { try { const r = await fetch('data/' + f + '.json'); D[f] = r.ok ? await r.json() : null; } catch (e) { D[f] = null; } }));
   const W = D.warehouses;
